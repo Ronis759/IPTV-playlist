@@ -1,5 +1,5 @@
 #EXTM3U
-# Разное В· 2026-11-28 В· РєР°РЅР°Р»РѕРІ: 233
+# Разное В· 2026-11-29 В· РєР°РЅР°Р»РѕРІ: 232
 #EXTINF:-1 tvg-id="MasPerfil.ar" tvg-logo="https://i.imgur.com/3wZdPwN.png" group-title="Разное" tvg-name="+Perfil",+Perfil
 https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/perfiltv/livestream2/chunks.m3u8
 #EXTINF:-1 tvg-id="111-tv" tvg-logo="https://i.imgur.com/4jY8yAI.png" group-title="Разное" tvg-name="111 Tv",111 Tv
@@ -366,8 +366,6 @@ https://playerssl.telemia.tv/fileadmin/hls/TelemiaExtra/telemiaextra_mediachunks
 https://live.mariatvcdn.com/telemistretta/8fbcd205ada81b295ee6c211c3a80dde.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="tele-nord-genova" tvg-logo="https://i.imgur.com/I6yegEK.png" group-title="Разное" tvg-name="Tele Nord Genova",Tele Nord Genova
 https://64b16f23efbee.streamlock.net/telenord/telenord/playlist.m3u8
-#EXTINF:-1 tvg-id="tele-one" tvg-logo="https://i.imgur.com/9trB6mj.png" group-title="Разное" tvg-name="Tele One",Tele One
-https://648026e87a75e.streamlock.net/teleone/teleone/playlist.m3u8
 #EXTINF:-1 tvg-id="tele-pace-trento" tvg-logo="https://i.imgur.com/o5sQCpF.png" group-title="Разное" tvg-name="Tele Pace Trento",Tele Pace Trento
 https://5a1178b42cc03.streamlock.net/telepacetrento/telepacetrento/playlist.m3u8
 #EXTINF:-1 tvg-id="tele-piadena" tvg-logo="https://i.imgur.com/VqaPuQN.png" group-title="Разное" tvg-name="Tele Piadena",Tele Piadena

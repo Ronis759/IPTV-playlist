@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-28T14:30:12.405Z",
-  "total": 393,
+  "updatedAt": "2026-11-29T14:27:51.054Z",
+  "total": 398,
   "withArchive": 0,
   "categories": [
     {
@@ -11,7 +11,7 @@
     {
       "id": "by",
       "title": "Беларусь",
-      "count": 2
+      "count": 7
     },
     {
       "id": "entertainment",
@@ -21,7 +21,7 @@
     {
       "id": "education",
       "title": "Познавательные",
-      "count": 20
+      "count": 21
     },
     {
       "id": "movies",
@@ -46,7 +46,7 @@
     {
       "id": "other",
       "title": "Разное",
-      "count": 233
+      "count": 232
     }
   ]
 }

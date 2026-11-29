@@ -1,107 +1,101 @@
 {
-  "updatedAt": "2026-11-28T14:30:12.405Z",
-  "checked": 406,
-  "quickAlive": 389,
-  "playingFast": 385,
+  "updatedAt": "2026-11-29T14:27:51.055Z",
+  "checked": 393,
+  "quickAlive": 392,
+  "playingFast": 389,
   "playingSlow": 0,
-  "broken": 4,
-  "replaced": 0,
+  "broken": 3,
+  "replaced": 1,
   "added": 8,
-  "removed": 4,
+  "removed": 2,
   "removedList": [
     {
-      "name": "OTV-Prim (720p)",
-      "url": "https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist.m3u8",
+      "name": "Vidusdaugavas Televīzija",
+      "url": "https://straume.vdtv.lv/vdtv2/index.m3u8",
       "why": "РЅРµС‚ СЂР°Р±РѕС‡РµРіРѕ РїРѕС‚РѕРєР°"
     },
     {
-      "name": "Dikij (576p)",
-      "url": "https://stream3.cinerama.uz/1230/tracks-v1a1/mono.m3u8",
-      "why": "РЅРµС‚ СЂР°Р±РѕС‡РµРіРѕ РїРѕС‚РѕРєР°"
-    },
-    {
-      "name": "SONGTV Russia",
-      "url": "https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8",
-      "why": "РЅРµС‚ СЂР°Р±РѕС‡РµРіРѕ РїРѕС‚РѕРєР°"
-    },
-    {
-      "name": "T13 en vivo",
-      "url": "https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/t13/t13.smil/playlist.m3u8",
+      "name": "Tele One",
+      "url": "https://648026e87a75e.streamlock.net/teleone/teleone/playlist.m3u8",
       "why": "РЅРµС‚ СЂР°Р±РѕС‡РµРіРѕ РїРѕС‚РѕРєР°"
     }
   ],
   "replacedList": [
     {
-      "name": "Dikij (576p)",
-      "newUrl": "https://stream3.cinerama.uz/1230/tracks-v1a1/mono.m3u8",
-      "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
-      "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 2398
+      "name": "RT Documentary Russian (1080p)",
+      "newUrl": "https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8",
+      "replacedUrl": "https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8",
+      "source": "iptv-org",
+      "ms": 1504
     },
     {
-      "name": "KN Music TV (1080p)",
-      "newUrl": "https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8",
+      "name": "RT Documentary Russian (1080p)",
+      "newUrl": "https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8",
       "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
       "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 1176
-    },
-    {
-      "name": "OTV-Prim (720p)",
-      "newUrl": "https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist.m3u8",
-      "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
-      "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 251
-    },
-    {
-      "name": "SONGTV Russia",
-      "newUrl": "https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8",
-      "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
-      "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 4534
+      "ms": 1919
     },
     {
       "name": "Sportivnyy (1080p)",
       "newUrl": "https://live-3.otcnet.ru/sportivny/index.m3u8",
       "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
       "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 1566
+      "ms": 1648
     },
     {
-      "name": "viju TV1000 action (1080p)",
-      "newUrl": "https://stream8.cinerama.uz/1225/tracks-v1a1/mono.m3u8",
+      "name": "YaPervyy (1080p)",
+      "newUrl": "https://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/playlist.m3u8",
       "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
       "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 1572
+      "ms": 1100
     },
     {
-      "name": "viju TV1000 russkoe (1080p)",
-      "newUrl": "https://stream8.cinerama.uz/1058/tracks-v1a1/mono.m3u8",
+      "name": "Belarus-1 (1080p)",
+      "newUrl": "https://ngtrk.dc.beltelecom.by/ngtrk/_definst_/smil:belarus1.smil/playlist.m3u8",
       "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
-      "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 597
+      "source": "Р‘РµР»Р°СЂСѓСЃСЊ",
+      "ms": 651
     },
     {
-      "name": "Zhivaya Planeta (576p)",
-      "newUrl": "https://stream8.cinerama.uz/1250/tracks-v1a1/mono.m3u8",
+      "name": "Belarus-1 HD (1080p)",
+      "newUrl": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus1.smil/playlist.m3u8",
       "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
-      "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 1574
+      "source": "Р‘РµР»Р°СЂСѓСЃСЊ",
+      "ms": 650
+    },
+    {
+      "name": "Belarus-2 HD (1080p)",
+      "newUrl": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus2.smil/playlist.m3u8",
+      "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
+      "source": "Р‘РµР»Р°СЂСѓСЃСЊ",
+      "ms": 650
+    },
+    {
+      "name": "Belarus-3 HD (1080p)",
+      "newUrl": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus3.smil/playlist.m3u8",
+      "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
+      "source": "Р‘РµР»Р°СЂСѓСЃСЊ",
+      "ms": 650
+    },
+    {
+      "name": "Belarus-4 Gomel (1080p)",
+      "newUrl": "https://live.dc.beltelecom.by/trkgomel/trkgomel.stream/playlist.m3u8",
+      "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
+      "source": "Р‘РµР»Р°СЂСѓСЃСЊ",
+      "ms": 645
     }
   ],
   "slowList": [],
   "brokenList": [
     {
-      "name": "OTV-Prim (720p)"
+      "name": "Vidusdaugavas Televīzija"
     },
     {
-      "name": "Dikij (576p)"
+      "name": "RT Documentary Russian (1080p)"
     },
     {
-      "name": "SONGTV Russia"
-    },
-    {
-      "name": "T13 en vivo"
+      "name": "Tele One"
     }
   ],
-  "durationSec": 1008
+  "durationSec": 748
 }
