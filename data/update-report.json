@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-11-30T17:12:59.715Z",
-  "checked": 398,
-  "quickAlive": 378,
-  "playingFast": 374,
+  "updatedAt": "2026-12-02T00:03:53.666Z",
+  "checked": 380,
+  "quickAlive": 379,
+  "playingFast": 375,
   "playingSlow": 0,
   "broken": 4,
   "replaced": 1,
-  "added": 5,
+  "added": 18,
   "removed": 3,
   "removedList": [
     {
-      "name": "OTV-Prim (720p)",
-      "url": "https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist.m3u8",
+      "name": "NTV Sledstviye veli (1080p)",
+      "url": "https://mhd116.iptv2022.com/x/t4hRFz1R89Q6kjp3CL3WVQ,1792610109/streaming/sledstvie_veli_hd/324/1/index.m3u8",
       "why": "РЅРµС‚ СЂР°Р±РѕС‡РµРіРѕ РїРѕС‚РѕРєР°"
     },
     {
-      "name": "Botflix Radioo",
-      "url": "https://hls.botflix.tv/radioo/index.m3u8",
+      "name": "RT Documentary Russian (1080p)",
+      "url": "https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8",
       "why": "РЅРµС‚ СЂР°Р±РѕС‡РµРіРѕ РїРѕС‚РѕРєР°"
     },
     {
@@ -27,62 +27,153 @@
   ],
   "replacedList": [
     {
-      "name": "Москва 24",
-      "newUrl": "https://stream.smotrim.ru/hls2/givc9/playlist_4.m3u8",
-      "replacedUrl": "https://stream.smotrim.ru/hls/givc8/playlist.m3u8?entity=channel&id=798&sign=37881ef2e289f062ceff0dca6c24dc58",
+      "name": "Prima (Russia) (1080p)",
+      "newUrl": "https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R11_OTT_SIB_KRSK_STS/variant.m3u8",
+      "replacedUrl": "https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8",
       "source": "iptv-org",
-      "ms": 1369
+      "ms": 401
     },
     {
-      "name": "City Eden KinoDetektiv",
-      "newUrl": "https://cityeden.catcast.tv/content/41327/index.m3u8",
+      "name": "360° (1080p)",
+      "newUrl": "https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8",
       "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
       "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 5690
+      "ms": 917
     },
     {
-      "name": "City Eden KinoFantastika",
-      "newUrl": "https://cityeden.catcast.tv/content/45268/index.m3u8",
+      "name": "360° News (1080p)",
+      "newUrl": "https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8",
       "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
       "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 4082
+      "ms": 621
     },
     {
-      "name": "OTV-Prim (720p)",
-      "newUrl": "https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist.m3u8",
+      "name": "City Eden KinoDok",
+      "newUrl": "https://cityeden.catcast.tv/content/38354/index.m3u8",
       "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
       "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 261
+      "ms": 2232
     },
     {
-      "name": "Sever (1080p)",
-      "newUrl": "https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8",
+      "name": "City Eden KinoDrama",
+      "newUrl": "https://cityeden.catcast.tv/content/45269/index.m3u8",
       "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
       "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 2647
+      "ms": 1434
+    },
+    {
+      "name": "City Eden KinoKlassika",
+      "newUrl": "https://cityeden.catcast.tv/content/34185/index.m3u8",
+      "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
+      "source": "Р РѕСЃСЃРёСЏ",
+      "ms": 1847
+    },
+    {
+      "name": "City Eden KinoKomediya",
+      "newUrl": "https://cityeden.catcast.tv/content/41331/index.m3u8",
+      "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
+      "source": "Р РѕСЃСЃРёСЏ",
+      "ms": 1073
+    },
+    {
+      "name": "City Eden KinoMistika",
+      "newUrl": "https://cityeden.catcast.tv/content/40783/index.m3u8",
+      "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
+      "source": "Р РѕСЃСЃРёСЏ",
+      "ms": 1480
+    },
+    {
+      "name": "Istoki (1080p)",
+      "newUrl": "https://istoki.tv/live/stream1/playlist.m3u8",
+      "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
+      "source": "Р РѕСЃСЃРёСЏ",
+      "ms": 1260
+    },
+    {
+      "name": "Muzhskoy HD (1080p)",
+      "newUrl": "https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8",
+      "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
+      "source": "Р РѕСЃСЃРёСЏ",
+      "ms": 748
+    },
+    {
+      "name": "NTV Sledstviye veli (1080p)",
+      "newUrl": "https://mhd116.iptv2022.com/x/t4hRFz1R89Q6kjp3CL3WVQ,1792610109/streaming/sledstvie_veli_hd/324/1/index.m3u8",
+      "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
+      "source": "Р РѕСЃСЃРёСЏ",
+      "ms": 1049
+    },
+    {
+      "name": "Otkritiy mir. Zdorove (576p)",
+      "newUrl": "https://v4.proofix.ru/0mir/index.m3u8",
+      "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
+      "source": "Р РѕСЃСЃРёСЏ",
+      "ms": 1101
+    },
+    {
+      "name": "Prima (Russia) (1080p)",
+      "newUrl": "https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8",
+      "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
+      "source": "Р РѕСЃСЃРёСЏ",
+      "ms": 805
+    },
+    {
+      "name": "Pro Business (720p)",
+      "newUrl": "https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8",
+      "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
+      "source": "Р РѕСЃСЃРёСЏ",
+      "ms": 1083
+    },
+    {
+      "name": "Radio 1 (Russia) (720p)",
+      "newUrl": "https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8",
+      "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
+      "source": "Р РѕСЃСЃРёСЏ",
+      "ms": 1257
+    },
+    {
+      "name": "S1 (1080p)",
+      "newUrl": "https://sitv.ru/hls/stv.m3u8",
+      "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
+      "source": "Р РѕСЃСЃРёСЏ",
+      "ms": 497
+    },
+    {
+      "name": "Salyam (576p)",
+      "newUrl": "https://bsttv.bonus-tv.ru/cdn/salyam/playlist.m3u8",
+      "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
+      "source": "Р РѕСЃСЃРёСЏ",
+      "ms": 916
     },
     {
       "name": "SONGTV Russia",
       "newUrl": "https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8",
       "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
       "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 5437
+      "ms": 4500
+    },
+    {
+      "name": "Surgut 24",
+      "newUrl": "https://sitv.ru/vgtrk/stv.m3u8",
+      "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
+      "source": "Р РѕСЃСЃРёСЏ",
+      "ms": 497
     }
   ],
   "slowList": [],
   "brokenList": [
     {
-      "name": "Москва 24"
+      "name": "Prima (Russia) (1080p)"
     },
     {
-      "name": "OTV-Prim (720p)"
+      "name": "NTV Sledstviye veli (1080p)"
     },
     {
-      "name": "Botflix Radioo"
+      "name": "RT Documentary Russian (1080p)"
     },
     {
       "name": "SONGTV Russia"
     }
   ],
-  "durationSec": 992
+  "durationSec": 614
 }
