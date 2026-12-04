@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-03T05:13:25.885Z",
-  "total": 400,
+  "updatedAt": "2026-12-04T06:11:39.160Z",
+  "total": 398,
   "withArchive": 0,
   "categories": [
     {
       "id": "basic",
       "title": "Базовые",
-      "count": 52
+      "count": 54
     },
     {
       "id": "by",
       "title": "Беларусь",
-      "count": 11
+      "count": 10
     },
     {
       "id": "entertainment",
@@ -46,7 +46,7 @@
     {
       "id": "other",
       "title": "Разное",
-      "count": 223
+      "count": 220
     }
   ]
 }

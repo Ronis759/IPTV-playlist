@@ -1,5 +1,5 @@
 #EXTM3U
-# Разное В· 2026-12-03 В· РєР°РЅР°Р»РѕРІ: 223
+# Разное В· 2026-12-04 В· РєР°РЅР°Р»РѕРІ: 220
 #EXTINF:-1 tvg-id="MasPerfil.ar" tvg-logo="https://i.imgur.com/3wZdPwN.png" group-title="Разное" tvg-name="+Perfil",+Perfil
 https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/perfiltv/livestream2/chunks.m3u8
 #EXTINF:-1 tvg-id="111-tv" tvg-logo="https://i.imgur.com/4jY8yAI.png" group-title="Разное" tvg-name="111 Tv",111 Tv
@@ -68,8 +68,6 @@ https://59d7d6f47d7fc.streamlock.net/canale8/canale8/playlist.m3u8
 https://router.xdevel.com/video0s975911-633/stream/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="Cheddar.us" tvg-logo="https://graph.facebook.com/cheddar/picture?width=200&height=200" group-title="Разное" tvg-name="Cheddar",Cheddar
 https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8
-#EXTINF:-1 tvg-id="cittaceleste-tv" tvg-logo="https://i.imgur.com/9RVriNK.jpeg" group-title="Разное" tvg-name="Cittaceleste Tv",Cittaceleste Tv
-https://sportitaliaamd.akamaized.net/live/Cittaceleste/hls/A990687F506536598442FC5CD12C97CB78873FBA/index.m3u8
 #EXTINF:-1 tvg-id="City.bg" tvg-logo="https://i.imgur.com/BjRTbrU.png" group-title="Разное" tvg-name="City TV Ⓢ",City TV Ⓢ
 https://tv.city.bg/play/tshls/citytv/index.m3u8
 #EXTINF:-1 tvg-id="cnbc-mgl" tvg-logo="" group-title="Разное" tvg-name="CNBC MGL",CNBC MGL
@@ -308,10 +306,6 @@ https://hls.savoir.media/live/stream.m3u8
 https://stream1.aswifi.it/settv/live/index.m3u8
 #EXTINF:-1 tvg-id="sicilia-24-tv" tvg-logo="https://i.imgur.com/GhQX36O.png" group-title="Разное" tvg-name="Sicilia 24 Tv",Sicilia 24 Tv
 https://5f22d76e220e1.streamlock.net/sicilia24/sicilia24/playlist.m3u8
-#EXTINF:-1 tvg-id="SlagrMuzika.cz" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/slagr-muzika-cz.png" group-title="Разное" tvg-name="Šlágr Muzika Ⓢ",Šlágr Muzika Ⓢ
-https://stream-23.mazana.tv/slagrmuzika.m3u8s
-#EXTINF:-1 tvg-id="SlagrOriginal.cz" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/slagr-original-cz.png" group-title="Разное" tvg-name="Šlágr Originál Ⓢ",Šlágr Originál Ⓢ
-https://stream-13.mazana.tv/slagroriginal.m3u8s
 #EXTINF:-1 tvg-id="stiletv" tvg-logo="https://i.imgur.com/ZP3cJi7.png" group-title="Разное" tvg-name="Stiletv",Stiletv
 https://proxy.media.convergenze.it/stiletv/streams/oQOFd7JglHjO1631525551097.m3u8
 #EXTINF:-1 tvg-id="studio-100" tvg-logo="https://i.imgur.com/z84qFXd.png" group-title="Разное" tvg-name="Studio 100",Studio 100
