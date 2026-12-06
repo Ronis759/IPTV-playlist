@@ -1,17 +1,22 @@
 {
-  "updatedAt": "2026-12-05T14:36:23.048Z",
-  "checked": 398,
-  "quickAlive": 384,
-  "playingFast": 381,
+  "updatedAt": "2026-12-06T14:38:52.144Z",
+  "checked": 386,
+  "quickAlive": 382,
+  "playingFast": 375,
   "playingSlow": 0,
-  "broken": 3,
+  "broken": 7,
   "replaced": 0,
-  "added": 5,
-  "removed": 3,
+  "added": 7,
+  "removed": 7,
   "removedList": [
     {
       "name": "Pervyy Respublikanskiy (576p)",
       "url": "https://streaming.televizor-24-tochka.ru/live/27.m3u8",
+      "why": "РЅРµС‚ СЂР°Р±РѕС‡РµРіРѕ РїРѕС‚РѕРєР°"
+    },
+    {
+      "name": "Pro Business (720p)",
+      "url": "https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8",
       "why": "РЅРµС‚ СЂР°Р±РѕС‡РµРіРѕ РїРѕС‚РѕРєР°"
     },
     {
@@ -20,46 +25,75 @@
       "why": "РЅРµС‚ СЂР°Р±РѕС‡РµРіРѕ РїРѕС‚РѕРєР°"
     },
     {
-      "name": "Astrahan.Ru Sport (720p)",
-      "url": "https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8",
+      "name": "Balapan International (1080p)",
+      "url": "https://live-3.otcnet.ru/Balapan/index.m3u8",
+      "why": "РЅРµС‚ СЂР°Р±РѕС‡РµРіРѕ РїРѕС‚РѕРєР°"
+    },
+    {
+      "name": "Casa Sanremo Tv",
+      "url": "https://router.xdevel.com/video0s975911-633/stream/playlist_dvr.m3u8",
+      "why": "РЅРµС‚ СЂР°Р±РѕС‡РµРіРѕ РїРѕС‚РѕРєР°"
+    },
+    {
+      "name": "Tele Boario",
+      "url": "https://stream7.xdevel.com/video0s976425-1244/stream/playlist_dvr.m3u8",
+      "why": "РЅРµС‚ СЂР°Р±РѕС‡РµРіРѕ РїРѕС‚РѕРєР°"
+    },
+    {
+      "name": "TLC Finland",
+      "url": "https://live-fi.tvkaista.net/tlc/live.m3u8?src=freetv",
       "why": "РЅРµС‚ СЂР°Р±РѕС‡РµРіРѕ РїРѕС‚РѕРєР°"
     }
   ],
   "replacedList": [
     {
-      "name": "Astrahan.Ru Sport (720p)",
-      "newUrl": "https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8",
+      "name": "City Eden Classic Music",
+      "newUrl": "https://cityeden.catcast.tv/content/47400/index.m3u8",
       "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
       "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 1534
+      "ms": 1302
     },
     {
-      "name": "Pervyy Respublikanskiy (576p)",
-      "newUrl": "https://streaming.televizor-24-tochka.ru/live/27.m3u8",
+      "name": "City Eden KinoAction",
+      "newUrl": "https://cityeden.catcast.tv/content/41333/index.m3u8",
       "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
       "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 883
+      "ms": 1208
     },
     {
-      "name": "SONGTV Russia",
-      "newUrl": "https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8",
+      "name": "City Eden KinoArt",
+      "newUrl": "https://cityeden.catcast.tv/content/38398/index.m3u8",
       "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
       "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 4485
+      "ms": 2231
     },
     {
-      "name": "YaPervyy (1080p)",
-      "newUrl": "https://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/playlist.m3u8",
+      "name": "City Eden KinoAsia",
+      "newUrl": "https://cityeden.catcast.tv/content/34393/index.m3u8",
       "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
       "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 867
+      "ms": 1353
     },
     {
-      "name": "Soyuzny (576p)",
-      "newUrl": "https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8",
+      "name": "City Eden KinoDetektiv",
+      "newUrl": "https://cityeden.catcast.tv/content/41327/index.m3u8",
       "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
-      "source": "Р‘РµР»Р°СЂСѓСЃСЊ",
-      "ms": 831
+      "source": "Р РѕСЃСЃРёСЏ",
+      "ms": 1206
+    },
+    {
+      "name": "City Eden KinoDok",
+      "newUrl": "https://cityeden.catcast.tv/content/38354/index.m3u8",
+      "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
+      "source": "Р РѕСЃСЃРёСЏ",
+      "ms": 971
+    },
+    {
+      "name": "Sportivnyy (1080p)",
+      "newUrl": "https://live-3.otcnet.ru/sportivny/index.m3u8",
+      "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
+      "source": "Р РѕСЃСЃРёСЏ",
+      "ms": 1426
     }
   ],
   "slowList": [],
@@ -68,11 +102,23 @@
       "name": "Pervyy Respublikanskiy (576p)"
     },
     {
+      "name": "Pro Business (720p)"
+    },
+    {
       "name": "SONGTV Russia"
     },
     {
-      "name": "Astrahan.Ru Sport (720p)"
+      "name": "Balapan International (1080p)"
+    },
+    {
+      "name": "Casa Sanremo Tv"
+    },
+    {
+      "name": "Tele Boario"
+    },
+    {
+      "name": "TLC Finland"
     }
   ],
-  "durationSec": 802
+  "durationSec": 773
 }
