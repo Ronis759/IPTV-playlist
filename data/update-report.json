@@ -1,123 +1,126 @@
 {
-  "updatedAt": "2026-12-07T17:17:05.415Z",
-  "checked": 382,
-  "quickAlive": 377,
-  "playingFast": 371,
+  "updatedAt": "2026-12-08T16:54:56.335Z",
+  "checked": 379,
+  "quickAlive": 374,
+  "playingFast": 367,
   "playingSlow": 0,
-  "broken": 6,
-  "replaced": 0,
-  "added": 8,
+  "broken": 7,
+  "replaced": 1,
+  "added": 7,
   "removed": 6,
   "removedList": [
     {
-      "name": "Jibek Joly HD (1080p)",
-      "url": "https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8",
+      "name": "Pervyy Respublikanskiy (576p)",
+      "url": "https://streaming.televizor-24-tochka.ru/live/27.m3u8",
       "why": "РЅРµС‚ СЂР°Р±РѕС‡РµРіРѕ РїРѕС‚РѕРєР°"
     },
     {
-      "name": "Sever (1080p)",
-      "url": "https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8",
+      "name": "Kinoseriya (576p)",
+      "url": "https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv",
       "why": "РЅРµС‚ СЂР°Р±РѕС‡РµРіРѕ РїРѕС‚РѕРєР°"
     },
     {
-      "name": "Muzhskoy HD (1080p)",
-      "url": "https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8",
+      "name": "Sportivnyy (1080p)",
+      "url": "https://live-3.otcnet.ru/sportivny/index.m3u8",
       "why": "РЅРµС‚ СЂР°Р±РѕС‡РµРіРѕ РїРѕС‚РѕРєР°"
     },
     {
-      "name": "City Eden KinoAction",
-      "url": "https://cityeden.catcast.tv/content/41333/index.m3u8",
+      "name": "24h",
+      "url": "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8",
       "why": "РЅРµС‚ СЂР°Р±РѕС‡РµРіРѕ РїРѕС‚РѕРєР°"
     },
     {
-      "name": "City Eden KinoArt",
-      "url": "https://cityeden.catcast.tv/content/38398/index.m3u8",
+      "name": "TRT Kurdî",
+      "url": "https://tv-trtkurdi.medya.trt.com.tr/master.m3u8",
       "why": "РЅРµС‚ СЂР°Р±РѕС‡РµРіРѕ РїРѕС‚РѕРєР°"
     },
     {
-      "name": "TV7 Békéscsaba",
-      "url": "https://stream.y5.hu/stream/stream_bekescsaba/stream.m3u8",
+      "name": "TRT Müzik",
+      "url": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
       "why": "РЅРµС‚ СЂР°Р±РѕС‡РµРіРѕ РїРѕС‚РѕРєР°"
     }
   ],
   "replacedList": [
     {
-      "name": "Dikij (576p)",
-      "newUrl": "https://stream3.cinerama.uz/1230/tracks-v1a1/mono.m3u8",
-      "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
-      "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 1796
+      "name": "TRT Türk",
+      "newUrl": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/trt_turk/live.livx/playlist.m3u8",
+      "replacedUrl": "https://tv-trtturk.medya.trt.com.tr/master.m3u8",
+      "source": "iptv-org",
+      "ms": 1428
     },
     {
-      "name": "Muzhskoy HD (1080p)",
-      "newUrl": "https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8",
+      "name": "Carousel (1080p)",
+      "newUrl": "https://stream.russian-tv.com/stream?channel=karusel",
       "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
       "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 863
+      "ms": 431
     },
     {
-      "name": "NTV Sledstviye veli (1080p)",
-      "newUrl": "https://mhd116.iptv2022.com/x/t4hRFz1R89Q6kjp3CL3WVQ,1792610109/streaming/sledstvie_veli_hd/324/1/index.m3u8",
+      "name": "FON Music (576p)",
+      "newUrl": "https://stream8.cinerama.uz/1272/tracks-v1a1/mono.m3u8",
       "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
       "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 1273
+      "ms": 1659
+    },
+    {
+      "name": "Kinoseriya (576p)",
+      "newUrl": "https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv",
+      "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
+      "source": "Р РѕСЃСЃРёСЏ",
+      "ms": 1550
     },
     {
       "name": "Pervyy Respublikanskiy (576p)",
       "newUrl": "https://streaming.televizor-24-tochka.ru/live/27.m3u8",
       "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
       "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 1751
+      "ms": 4934
     },
     {
-      "name": "Pro Business (720p)",
-      "newUrl": "https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8",
+      "name": "SONGTV Russia",
+      "newUrl": "https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8",
       "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
       "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 1293
+      "ms": 1016
     },
     {
-      "name": "Sever (1080p)",
-      "newUrl": "https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8",
+      "name": "Sportivnyy (1080p)",
+      "newUrl": "https://live-3.otcnet.ru/sportivny/index.m3u8",
       "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
       "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 528
+      "ms": 1432
     },
     {
-      "name": "Univer TV (1080p)",
-      "newUrl": "https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8",
+      "name": "Star Cinema",
+      "newUrl": "https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8",
       "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
       "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 2394
-    },
-    {
-      "name": "Belsat TV (576i)",
-      "newUrl": "https://iptv.prosto.tv/ch171/index.m3u8",
-      "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
-      "source": "Р‘РµР»Р°СЂСѓСЃСЊ",
-      "ms": 2036
+      "ms": 1405
     }
   ],
   "slowList": [],
   "brokenList": [
     {
-      "name": "Jibek Joly HD (1080p)"
+      "name": "Pervyy Respublikanskiy (576p)"
     },
     {
-      "name": "Sever (1080p)"
+      "name": "Kinoseriya (576p)"
     },
     {
-      "name": "Muzhskoy HD (1080p)"
+      "name": "Sportivnyy (1080p)"
     },
     {
-      "name": "City Eden KinoAction"
+      "name": "24h"
     },
     {
-      "name": "City Eden KinoArt"
+      "name": "TRT Kurdî"
     },
     {
-      "name": "TV7 Békéscsaba"
+      "name": "TRT Müzik"
+    },
+    {
+      "name": "TRT Türk"
     }
   ],
-  "durationSec": 1007
+  "durationSec": 680
 }

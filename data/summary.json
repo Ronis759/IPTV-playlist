@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-07T17:17:05.414Z",
-  "total": 379,
+  "updatedAt": "2026-12-08T16:54:56.335Z",
+  "total": 375,
   "withArchive": 0,
   "categories": [
     {
@@ -26,17 +26,17 @@
     {
       "id": "movies",
       "title": "Кино",
-      "count": 16
+      "count": 14
     },
     {
       "id": "music",
       "title": "Музыка",
-      "count": 45
+      "count": 46
     },
     {
       "id": "kids",
       "title": "Детские",
-      "count": 5
+      "count": 6
     },
     {
       "id": "sport",
@@ -46,7 +46,7 @@
     {
       "id": "other",
       "title": "Разное",
-      "count": 210
+      "count": 206
     }
   ]
 }
