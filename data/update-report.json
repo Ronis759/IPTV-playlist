@@ -1,126 +1,69 @@
 {
-  "updatedAt": "2026-12-08T16:54:56.335Z",
-  "checked": 379,
+  "updatedAt": "2026-12-09T19:06:23.617Z",
+  "checked": 375,
   "quickAlive": 374,
-  "playingFast": 367,
+  "playingFast": 373,
   "playingSlow": 0,
-  "broken": 7,
-  "replaced": 1,
-  "added": 7,
-  "removed": 6,
+  "broken": 1,
+  "replaced": 0,
+  "added": 6,
+  "removed": 1,
   "removedList": [
-    {
-      "name": "Pervyy Respublikanskiy (576p)",
-      "url": "https://streaming.televizor-24-tochka.ru/live/27.m3u8",
-      "why": "РЅРµС‚ СЂР°Р±РѕС‡РµРіРѕ РїРѕС‚РѕРєР°"
-    },
-    {
-      "name": "Kinoseriya (576p)",
-      "url": "https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv",
-      "why": "РЅРµС‚ СЂР°Р±РѕС‡РµРіРѕ РїРѕС‚РѕРєР°"
-    },
     {
       "name": "Sportivnyy (1080p)",
       "url": "https://live-3.otcnet.ru/sportivny/index.m3u8",
-      "why": "РЅРµС‚ СЂР°Р±РѕС‡РµРіРѕ РїРѕС‚РѕРєР°"
-    },
-    {
-      "name": "24h",
-      "url": "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8",
-      "why": "РЅРµС‚ СЂР°Р±РѕС‡РµРіРѕ РїРѕС‚РѕРєР°"
-    },
-    {
-      "name": "TRT Kurdî",
-      "url": "https://tv-trtkurdi.medya.trt.com.tr/master.m3u8",
-      "why": "РЅРµС‚ СЂР°Р±РѕС‡РµРіРѕ РїРѕС‚РѕРєР°"
-    },
-    {
-      "name": "TRT Müzik",
-      "url": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
       "why": "РЅРµС‚ СЂР°Р±РѕС‡РµРіРѕ РїРѕС‚РѕРєР°"
     }
   ],
   "replacedList": [
     {
-      "name": "TRT Türk",
-      "newUrl": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/trt_turk/live.livx/playlist.m3u8",
-      "replacedUrl": "https://tv-trtturk.medya.trt.com.tr/master.m3u8",
-      "source": "iptv-org",
-      "ms": 1428
-    },
-    {
-      "name": "Carousel (1080p)",
-      "newUrl": "https://stream.russian-tv.com/stream?channel=karusel",
+      "name": "City Eden KinoAction",
+      "newUrl": "https://cityeden.catcast.tv/content/41333/index.m3u8",
       "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
       "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 431
+      "ms": 425
     },
     {
-      "name": "FON Music (576p)",
-      "newUrl": "https://stream8.cinerama.uz/1272/tracks-v1a1/mono.m3u8",
+      "name": "City Eden KinoAsia",
+      "newUrl": "https://cityeden.catcast.tv/content/34393/index.m3u8",
       "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
       "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 1659
+      "ms": 320
     },
     {
-      "name": "Kinoseriya (576p)",
-      "newUrl": "https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv",
+      "name": "City Eden KinoDok",
+      "newUrl": "https://cityeden.catcast.tv/content/38354/index.m3u8",
       "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
       "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 1550
+      "ms": 222
     },
     {
-      "name": "Pervyy Respublikanskiy (576p)",
-      "newUrl": "https://streaming.televizor-24-tochka.ru/live/27.m3u8",
+      "name": "City Eden KinoKlassika",
+      "newUrl": "https://cityeden.catcast.tv/content/34185/index.m3u8",
       "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
       "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 4934
+      "ms": 232
     },
     {
-      "name": "SONGTV Russia",
-      "newUrl": "https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8",
+      "name": "City Eden KinoMistika",
+      "newUrl": "https://cityeden.catcast.tv/content/40783/index.m3u8",
       "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
       "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 1016
+      "ms": 222
     },
     {
       "name": "Sportivnyy (1080p)",
       "newUrl": "https://live-3.otcnet.ru/sportivny/index.m3u8",
       "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
       "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 1432
-    },
-    {
-      "name": "Star Cinema",
-      "newUrl": "https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8",
-      "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
-      "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 1405
+      "ms": 1487
     }
   ],
   "slowList": [],
   "brokenList": [
     {
-      "name": "Pervyy Respublikanskiy (576p)"
-    },
-    {
-      "name": "Kinoseriya (576p)"
-    },
-    {
       "name": "Sportivnyy (1080p)"
-    },
-    {
-      "name": "24h"
-    },
-    {
-      "name": "TRT Kurdî"
-    },
-    {
-      "name": "TRT Müzik"
-    },
-    {
-      "name": "TRT Türk"
     }
   ],
-  "durationSec": 680
+  "durationSec": 483
 }
