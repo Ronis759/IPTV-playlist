@@ -1,19 +1,19 @@
 ﻿/**
- * РћР±РЅРѕРІР»РµРЅРёРµ РїР»РµР№Р»РёСЃС‚Р°: РїСЂРѕРІРµСЂРєР° РєР°РЅР°Р»РѕРІ Рё Р·Р°РјРµРЅР° РѕС‚РІР°Р»РёРІС€РёС…СЃСЏ.
+ * Обновление плейлиста: проверка каналов и замена отвалившихся.
  *
- * РџРѕС‡РµРјСѓ РїСЂРѕРІРµСЂРєР° РґРІСѓС…С€Р°РіРѕРІР°СЏ:
- *   1. Р‘С‹СЃС‚СЂС‹Р№ HTTP-С‚РµСЃС‚ (РјР°РЅРёС„РµСЃС‚ в†’ РІР°СЂРёР°РЅС‚ в†’ РїРµСЂРІС‹Р№ С„СЂР°РіРјРµРЅС‚, CORS) РѕС‚СЃРµРєР°РµС‚ РјС‘СЂС‚РІРѕРµ.
- *   2. РџСЂРѕРІРµСЂРєР° В«СЂРµР°Р»СЊРЅРѕРіРѕ Р·Р°РїСѓСЃРєР°В» РІ Р±СЂР°СѓР·РµСЂРµ (hls.js РІ Node): РєР°РЅР°Р» РґРѕР»Р¶РµРЅ РѕС‚РґР°С‚СЊ РІРёРґРµРѕ.
- *      РљР°РЅР°Р»С‹ РїСЂРѕРІРµСЂСЏСЋС‚СЃСЏ РїРѕ РѕС‡РµСЂРµРґРё вЂ” С‡С‚РѕР±С‹ Р·Р°РјРµСЂ СЃРєРѕСЂРѕСЃС‚Рё Р±С‹Р» С‡РµСЃС‚РЅС‹Рј.
- *      РћС‚РєР»РёРє Р±РѕР»СЊС€Рµ MAX_START_MS СЃС‡РёС‚Р°РµС‚СЃСЏ РјРµРґР»РµРЅРЅС‹Рј Рё РёС‰РµС‚СЃСЏ Р·Р°РјРµРЅР°.
+ * Почему проверка двухшаговая:
+ *   1. Быстрый HTTP-тест (манифест → вариант → первый фрагмент, CORS) отсекает мёртвое.
+ *   2. Проверка «реального запуска» в браузере (hls.js в Node): канал должен отдать видео.
+ *      Каналы проверяются по очереди — чтобы замер скорости был честным.
+ *      Отклик больше MAX_START_MS считается медленным и ищется замена.
  *
- * 1. Р§РёС‚Р°РµС‚ IPTV-playlist.m3u (С‡С‚Рѕ СЃРµР№С‡Р°СЃ Сѓ РїРѕР»СЊР·РѕРІР°С‚РµР»РµР№).
- * 2. РџСЂРѕРІРµСЂСЏРµС‚ РєР°Р¶РґС‹Р№ РєР°РЅР°Р».
- * 3. РћС‚РІР°Р»РёРІС€РёРµСЃСЏ Рё РјРµРґР»РµРЅРЅС‹Рµ: СЃРЅР°С‡Р°Р»Р° РґСЂСѓРіРѕР№ РїРѕС‚РѕРє С‚РѕРіРѕ Р¶Рµ РєР°РЅР°Р»Р°, Р·Р°С‚РµРј Р°РЅР°Р»РѕРіРёС‡РЅС‹Р№ РєР°РЅР°Р»
- *    РёР· С‚РѕР№ Р¶Рµ РєР°С‚РµРіРѕСЂРёРё РёР· РґСЂСѓРіРёС… РѕС‚РєСЂС‹С‚С‹С… РёСЃС‚РѕС‡РЅРёРєРѕРІ.
- * 4. РџРёС€РµС‚ РЅРѕРІС‹Рµ С„Р°Р№Р»С‹ Рё data/update-report.json (С‡С‚Рѕ СѓР±СЂР°РЅРѕ, С‡С‚Рѕ РїРѕСЃС‚Р°РІР»РµРЅРѕ РЅР° Р·Р°РјРµРЅСѓ).
+ * 1. Читает IPTV-playlist.m3u (что сейчас у пользователей).
+ * 2. Проверяет каждый канал.
+ * 3. Отвалившиеся и медленные: сначала другой поток того же канала, затем аналогичный канал
+ *    из той же категории из других открытых источников.
+ * 4. Пишет новые файлы и data/update-report.json (что убрано, что поставлено на замену).
  *
- * Р—Р°РїСѓСЃРє: node scripts/refresh.mjs
+ * Запуск: node scripts/refresh.mjs
  */
 
 import path from 'node:path';
@@ -32,18 +32,18 @@ const MIN_PER_CATEGORY = 3;
 const MAX_EXTRAS = 40;
 
 const SOURCES = [
-  { id: 'ru', name: 'Р РѕСЃСЃРёСЏ', url: 'https://iptv-org.github.io/iptv/countries/ru.m3u' },
-  { id: 'by', name: 'Р‘РµР»Р°СЂСѓСЃСЊ', url: 'https://iptv-org.github.io/iptv/countries/by.m3u' },
-  { id: 'kz', name: 'РљР°Р·Р°С…СЃС‚Р°РЅ', url: 'https://iptv-org.github.io/iptv/countries/kz.m3u' },
-  { id: 'rus', name: 'Р СѓСЃСЃРєРѕСЏР·С‹С‡РЅС‹Рµ', url: 'https://iptv-org.github.io/iptv/languages/rus.m3u' },
+  { id: 'ru', name: 'Россия', url: 'https://iptv-org.github.io/iptv/countries/ru.m3u' },
+  { id: 'by', name: 'Беларусь', url: 'https://iptv-org.github.io/iptv/countries/by.m3u' },
+  { id: 'kz', name: 'Казахстан', url: 'https://iptv-org.github.io/iptv/countries/kz.m3u' },
+  { id: 'rus', name: 'Русскоязычные', url: 'https://iptv-org.github.io/iptv/languages/rus.m3u' },
   { id: 'free-tv', name: 'Free-TV', url: 'https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8' },
 ];
 
-/* ---------- РџСЂРѕРІРµСЂРєР° Р·Р°РїСѓСЃРєР° РІРёРґРµРѕ ---------- */
+/* ---------- Проверка запуска видео ---------- */
 
 import { loadHls, playbackTest } from './playback.mjs';
 
-/* ---------- Р§С‚РµРЅРёРµ С‚РµРєСѓС‰РµРіРѕ РїР»РµР№Р»РёСЃС‚Р° ---------- */
+/* ---------- Чтение текущего плейлиста ---------- */
 
 function readCurrent() {
   const file = path.join(ROOT, 'IPTV-playlist.m3u');
@@ -69,28 +69,28 @@ function readCurrent() {
   }));
 }
 
-/* ---------- РћСЃРЅРѕРІРЅРѕР№ СЃС†РµРЅР°СЂРёР№ ---------- */
+/* ---------- Основной сценарий ---------- */
 
 async function main() {
   const started = Date.now();
   const current = readCurrent();
   if (!current.length) {
-    console.log('РќРµС‚ IPTV-playlist.m3u вЂ” СЃРЅР°С‡Р°Р»Р° Р·Р°РїСѓСЃС‚РёС‚Рµ node scripts/build.mjs');
+    console.log('Нет IPTV-playlist.m3u — сначала запустите node scripts/build.mjs');
     process.exit(1);
   }
-  console.log(`РЁР°Рі 1/2. Р‘С‹СЃС‚СЂР°СЏ РїСЂРѕРІРµСЂРєР°: ${current.length} РєР°РЅР°Р»РѕРІвЂ¦`);
+  console.log(`Шаг 1/2. Быстрая проверка: ${current.length} каналов…`);
 
   const quick = await mapLimit(current, CONCURRENCY, async (channel) => ({
     channel,
     probe: await probeStream(channel.url, { timeoutMs: TIMEOUT_MS, maxTotalMs: CHECK.maxTotalMs }),
   }));
   const aliveQuick = quick.filter((item) => item.probe.alive).map((item) => item.channel);
-  console.log(`  РїСЂРѕС€Р»Рё Р±С‹СЃС‚СЂС‹Р№ С‚РµСЃС‚: ${aliveQuick.length}, РѕС‚СЃРµСЏРЅРѕ: ${quick.length - aliveQuick.length}`);
+  console.log(`  прошли быстрый тест: ${aliveQuick.length}, отсеяно: ${quick.length - aliveQuick.length}`);
   for (const item of quick.filter((i) => !i.probe.alive).slice(0, 15)) {
-    console.log(`    вњ• ${item.channel.name} вЂ” ${item.probe.why}`);
+    console.log(`    ✕ ${item.channel.name} — ${item.probe.why}`);
   }
 
-  console.log(`\nРЁР°Рі 2/2. РџСЂРѕРІРµСЂРєР° СЂРµР°Р»СЊРЅРѕРіРѕ Р·Р°РїСѓСЃРєР° (РїРѕ РѕС‡РµСЂРµРґРё, РґРѕ ${MAX_START_MS} РјСЃ): ${aliveQuick.length}`);
+  console.log(`\nШаг 2/2. Проверка реального запуска (по очереди, до ${MAX_START_MS} мс): ${aliveQuick.length}`);
   const Hls = await loadHls();
   const playback = [];
   for (let i = 0; i < aliveQuick.length; i++) {
@@ -104,9 +104,9 @@ async function main() {
   const good = playback.filter((p) => p.result.ok && p.result.ms <= MAX_START_MS).map((p) => ({ ...p.channel, ms: p.result.ms }));
   const slow = playback.filter((p) => p.result.ok && p.result.ms > MAX_START_MS);
   const broken = playback.filter((p) => !p.result.ok);
-  console.log(`  Р·Р°РїСѓСЃРєР°СЋС‚СЃСЏ Р±С‹СЃС‚СЂРѕ: ${good.length}, РјРµРґР»РµРЅРЅС‹Рµ: ${slow.length}, РЅРµ Р·Р°РїСѓСЃРєР°СЋС‚СЃСЏ: ${broken.length}`);
+  console.log(`  запускаются быстро: ${good.length}, медленные: ${slow.length}, не запускаются: ${broken.length}`);
   for (const item of [...slow, ...broken].slice(0, 20)) {
-    console.log(`    вњ• ${item.channel.name} вЂ” ${item.result.note} (${item.result.ms} РјСЃ)`);
+    console.log(`    ✕ ${item.channel.name} — ${item.result.note} (${item.result.ms} мс)`);
   }
 
   const needReplace = [...slow.map((p) => p.channel), ...broken.map((p) => p.channel)];
@@ -115,7 +115,7 @@ async function main() {
   const removed = [];
 
   if (needReplace.length) {
-    console.log(`\nРС‰Сѓ Р·Р°РјРµРЅС‹ (${needReplace.length}):`);
+    console.log(`\nИщу замены (${needReplace.length}):`);
   }
   try {
     const [channelsApi, streamsApi, logos] = await Promise.all([
@@ -152,25 +152,25 @@ async function main() {
       if (found) {
         usedUrls.add(found.url);
         replacements.push(found);
-        console.log(`    в†’ ${channel.name}: Р·Р°РјРµРЅР° (${found.ms} РјСЃ)`);
+        console.log(`    → ${channel.name}: замена (${found.ms} мс)`);
       } else {
-        removed.push({ name: channel.name, url: channel.url, why: 'РЅРµС‚ СЂР°Р±РѕС‡РµРіРѕ РїРѕС‚РѕРєР°' });
-        console.log(`    вњ• ${channel.name}: Р·Р°РјРµРЅС‹ РЅРµС‚`);
+        removed.push({ name: channel.name, url: channel.url, why: 'нет рабочего потока' });
+        console.log(`    ✕ ${channel.name}: замены нет`);
       }
     }
   } catch (error) {
-    console.log(`  РѕС€РёР±РєР° РєР°С‚Р°Р»РѕРіР°: ${error.message}`);
-    removed.push(...needReplace.map((channel) => ({ name: channel.name, url: channel.url, why: 'РєР°С‚Р°Р»РѕРі РЅРµРґРѕСЃС‚СѓРїРµРЅ' })));
+    console.log(`  ошибка каталога: ${error.message}`);
+    removed.push(...needReplace.map((channel) => ({ name: channel.name, url: channel.url, why: 'каталог недоступен' })));
   }
 
-  // Р‘Р°Р»Р°РЅСЃ РєР°С‚РµРіРѕСЂРёР№: С‡РµРіРѕ РјР°Р»Рѕ вЂ” РґРѕР±РёСЂР°РµРј РёР· РѕС‚РєСЂС‹С‚С‹С… РїР»РµР№Р»РёСЃС‚РѕРІ.
+  // Баланс категорий: чего мало — добираем из открытых плейлистов.
   const counts = new Map(CATEGORIES.map((c) => [c.id, 0]));
   for (const channel of [...good, ...replacements]) {
     counts.set(channel.category, (counts.get(channel.category) || 0) + 1);
   }
   const low = CATEGORIES.filter((c) => c.id !== 'other' && (counts.get(c.id) || 0) < MIN_PER_CATEGORY);
   if (low.length) {
-    console.log(`\nР”РѕР±РёСЂР°СЋ РєР°РЅР°Р»С‹ РґР»СЏ РєР°С‚РµРіРѕСЂРёР№: ${low.map((c) => c.title).join(', ')}`);
+    console.log(`\nДобираю каналы для категорий: ${low.map((c) => c.title).join(', ')}`);
     const extras = [];
     for (const source of SOURCES) {
       if (extras.length >= MAX_EXTRAS || low.every((c) => (counts.get(c.id) || 0) >= MIN_PER_CATEGORY)) break;
@@ -185,13 +185,13 @@ async function main() {
           extras.push({
             name, url: item.url, logo: item.attrs['tvg-logo'] || '', group: categoryTitle(category),
             catchup: Boolean(item.catchup), category, channelKey: item.attrs['tvg-id'] || slugify(name), source: source.name,
-            replaced: 'РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№',
+            replaced: 'добор для баланса категорий',
           });
           usedUrls.add(item.url);
           if (extras.length >= MAX_EXTRAS) break;
         }
       } catch (error) {
-        console.log(`  ${source.name}: РѕС€РёР±РєР° (${error.message})`);
+        console.log(`  ${source.name}: ошибка (${error.message})`);
       }
     }
 
@@ -206,7 +206,7 @@ async function main() {
     }
   }
 
-  // РС‚РѕРі: Р¶РёРІС‹Рµ + Р·Р°РјРµРЅС‹, Р±РµР· РґСѓР±Р»РµР№, РїРѕ РєР°С‚РµРіРѕСЂРёСЏРј.
+  // Итог: живые + замены, без дублей, по категориям.
   const merged = [...good, ...replacements].map((channel) => {
     const category = CATEGORIES.find((c) => c.title === channel.group)?.id
       || channel.category
@@ -231,8 +231,8 @@ async function main() {
     playingFast: good.length,
     playingSlow: slow.length,
     broken: broken.length,
-    replaced: replacements.filter((r) => r.replaced && r.replaced !== 'РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№').length,
-    added: replacements.filter((r) => r.replaced === 'РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№').length,
+    replaced: replacements.filter((r) => r.replaced && r.replaced !== 'добор для баланса категорий').length,
+    added: replacements.filter((r) => r.replaced === 'добор для баланса категорий').length,
     removed: removed.length,
     removedList: removed,
     replacedList: replacements.map((r) => ({ name: r.name, newUrl: r.url, replacedUrl: r.replaced, source: r.source || 'iptv-org', ms: r.ms })),
@@ -242,8 +242,8 @@ async function main() {
   };
   writeFile(path.join(ROOT, 'data', 'update-report.json'), JSON.stringify(report, null, 2));
 
-  console.log(`\nРС‚РѕРі: Р±С‹Р»Рѕ ${report.checked}, Р±С‹СЃС‚СЂРѕ РёРіСЂР°СЋС‚ ${report.playingFast}, Р·Р°РјРµРЅРµРЅРѕ ${report.replaced}, РґРѕР±Р°РІР»РµРЅРѕ ${report.added}, СѓР±СЂР°РЅРѕ ${report.removed}`);
-  console.log(`Р’СЃРµРіРѕ РІ РїР»РµР№Р»РёСЃС‚Рµ: ${unique.length} (${Math.round((Date.now() - started) / 1000)} СЃ)`);
+  console.log(`\nИтог: было ${report.checked}, быстро играют ${report.playingFast}, заменено ${report.replaced}, добавлено ${report.added}, убрано ${report.removed}`);
+  console.log(`Всего в плейлисте: ${unique.length} (${Math.round((Date.now() - started) / 1000)} с)`);
 }
 
 function m3uEntry(channel) {
@@ -266,7 +266,7 @@ function writeOutputs(channels) {
     slug: channel.slug && /^[a-z0-9-]+$/.test(channel.slug) ? channel.slug : slugify(channel.channelKey || channel.name),
   }));
 
-  const main = ['#EXTM3U', '#EXT-X-TVG-URL:https://epgx.net/epg.xml.gz', `# IPTV-playlist В· ${date} В· РєР°РЅР°Р»РѕРІ: ${list.length} В· РїСЂРѕРІРµСЂРµРЅРѕ Р°РІС‚РѕРјР°С‚РёС‡РµСЃРєРё`];
+  const main = ['#EXTM3U url-tvg="https://epgx.net/epg.xml.gz"', `# IPTV-playlist · ${date} · каналов: ${list.length} · проверено автоматически`];
   for (const category of CATEGORIES) {
     const group = list.filter((channel) => channel.category === category.id);
     if (!group.length) continue;
@@ -278,7 +278,7 @@ function writeOutputs(channels) {
   for (const category of CATEGORIES) {
     const group = list.filter((channel) => channel.category === category.id);
     if (!group.length) continue;
-    const lines = ['#EXTM3U', `# ${category.title} В· ${date} В· РєР°РЅР°Р»РѕРІ: ${group.length}`];
+    const lines = ['#EXTM3U', `# ${category.title} · ${date} · каналов: ${group.length}`];
     for (const channel of group) lines.push(...m3uEntry(channel));
     writeFile(path.join(ROOT, 'playlists', `${category.id}.m3u`), lines.join('\n'));
   }

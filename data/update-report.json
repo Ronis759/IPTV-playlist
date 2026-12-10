@@ -1,69 +1,115 @@
 {
-  "updatedAt": "2026-12-09T19:06:23.617Z",
-  "checked": 375,
-  "quickAlive": 374,
+  "updatedAt": "2026-12-10T21:00:19.630Z",
+  "checked": 394,
+  "quickAlive": 376,
   "playingFast": 373,
   "playingSlow": 0,
-  "broken": 1,
-  "replaced": 0,
-  "added": 6,
-  "removed": 1,
+  "broken": 3,
+  "replaced": 1,
+  "added": 10,
+  "removed": 2,
   "removedList": [
     {
-      "name": "Sportivnyy (1080p)",
-      "url": "https://live-3.otcnet.ru/sportivny/index.m3u8",
-      "why": "РЅРµС‚ СЂР°Р±РѕС‡РµРіРѕ РїРѕС‚РѕРєР°"
+      "name": "Смотрим: Честный Детектив",
+      "url": "https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8",
+      "why": "нет рабочего потока"
+    },
+    {
+      "name": "Mongolia Music",
+      "url": "https://cdn4.skygo.mn/live/disk1/Khugjim/HLSv3-FTA/Khugjim.m3u8",
+      "why": "нет рабочего потока"
     }
   ],
   "replacedList": [
     {
-      "name": "City Eden KinoAction",
-      "newUrl": "https://cityeden.catcast.tv/content/41333/index.m3u8",
-      "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
-      "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 425
-    },
-    {
-      "name": "City Eden KinoAsia",
-      "newUrl": "https://cityeden.catcast.tv/content/34393/index.m3u8",
-      "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
-      "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 320
-    },
-    {
-      "name": "City Eden KinoDok",
-      "newUrl": "https://cityeden.catcast.tv/content/38354/index.m3u8",
-      "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
-      "source": "Р РѕСЃСЃРёСЏ",
+      "name": "Prima (Russia) (1080p)",
+      "newUrl": "https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R11_OTT_SIB_KRSK_STS/variant.m3u8",
+      "replacedUrl": "https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8",
+      "source": "iptv-org",
       "ms": 222
+    },
+    {
+      "name": "Carousel (1080p)",
+      "newUrl": "https://stream.russian-tv.com/stream?channel=karusel",
+      "replacedUrl": "добор для баланса категорий",
+      "source": "Россия",
+      "ms": 572
+    },
+    {
+      "name": "City Eden KinoDrama",
+      "newUrl": "https://cityeden.catcast.tv/content/45269/index.m3u8",
+      "replacedUrl": "добор для баланса категорий",
+      "source": "Россия",
+      "ms": 224
+    },
+    {
+      "name": "City Eden KinoFantastika",
+      "newUrl": "https://cityeden.catcast.tv/content/45268/index.m3u8",
+      "replacedUrl": "добор для баланса категорий",
+      "source": "Россия",
+      "ms": 130
     },
     {
       "name": "City Eden KinoKlassika",
       "newUrl": "https://cityeden.catcast.tv/content/34185/index.m3u8",
-      "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
-      "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 232
+      "replacedUrl": "добор для баланса категорий",
+      "source": "Россия",
+      "ms": 122
+    },
+    {
+      "name": "City Eden KinoKomediya",
+      "newUrl": "https://cityeden.catcast.tv/content/41331/index.m3u8",
+      "replacedUrl": "добор для баланса категорий",
+      "source": "Россия",
+      "ms": 106
     },
     {
       "name": "City Eden KinoMistika",
       "newUrl": "https://cityeden.catcast.tv/content/40783/index.m3u8",
-      "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
-      "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 222
+      "replacedUrl": "добор для баланса категорий",
+      "source": "Россия",
+      "ms": 111
     },
     {
-      "name": "Sportivnyy (1080p)",
-      "newUrl": "https://live-3.otcnet.ru/sportivny/index.m3u8",
-      "replacedUrl": "РґРѕР±РѕСЂ РґР»СЏ Р±Р°Р»Р°РЅСЃР° РєР°С‚РµРіРѕСЂРёР№",
-      "source": "Р РѕСЃСЃРёСЏ",
-      "ms": 1487
+      "name": "Nizhniy Novgorod 24 (1080p)",
+      "newUrl": "https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/nigniynovgorod24-hd/index.m3u8",
+      "replacedUrl": "добор для баланса категорий",
+      "source": "Россия",
+      "ms": 651
+    },
+    {
+      "name": "Prima (Russia) (1080p)",
+      "newUrl": "https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8",
+      "replacedUrl": "добор для баланса категорий",
+      "source": "Россия",
+      "ms": 131
+    },
+    {
+      "name": "Samara 24 (1080p)",
+      "newUrl": "https://live-gtrk.smotrim.ru/vgtrk/samara/samara24-hd/index.m3u8",
+      "replacedUrl": "добор для баланса категорий",
+      "source": "Россия",
+      "ms": 149
+    },
+    {
+      "name": "Shopping Live (720p)",
+      "newUrl": "https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8",
+      "replacedUrl": "добор для баланса категорий",
+      "source": "Россия",
+      "ms": 140
     }
   ],
   "slowList": [],
   "brokenList": [
     {
-      "name": "Sportivnyy (1080p)"
+      "name": "Prima (Russia) (1080p)"
+    },
+    {
+      "name": "Смотрим: Честный Детектив"
+    },
+    {
+      "name": "Mongolia Music"
     }
   ],
-  "durationSec": 483
+  "durationSec": 432
 }
