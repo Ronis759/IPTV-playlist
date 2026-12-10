@@ -266,7 +266,7 @@ function writeOutputs(channels) {
     slug: channel.slug && /^[a-z0-9-]+$/.test(channel.slug) ? channel.slug : slugify(channel.channelKey || channel.name),
   }));
 
-  const main = ['#EXTM3U', `# IPTV-playlist В· ${date} В· РєР°РЅР°Р»РѕРІ: ${list.length} В· РїСЂРѕРІРµСЂРµРЅРѕ Р°РІС‚РѕРјР°С‚РёС‡РµСЃРєРё`];
+  const main = ['#EXTM3U', '#EXT-X-TVG-URL:https://epgx.net/epg.xml.gz', `# IPTV-playlist В· ${date} В· РєР°РЅР°Р»РѕРІ: ${list.length} В· РїСЂРѕРІРµСЂРµРЅРѕ Р°РІС‚РѕРјР°С‚РёС‡РµСЃРєРё`];
   for (const category of CATEGORIES) {
     const group = list.filter((channel) => channel.category === category.id);
     if (!group.length) continue;

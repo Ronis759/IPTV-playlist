@@ -283,7 +283,7 @@ function writeOutputs(channels, stats) {
   const date = new Date().toISOString().slice(0, 10);
 
   // 1) РћР±С‰РёР№ РїР»РµР№Р»РёСЃС‚ РїРѕ РєР°С‚РµРіРѕСЂРёСЏРј.
-  const main = ['#EXTM3U', `# IPTV-playlist В· ${date} В· РєР°РЅР°Р»РѕРІ: ${channels.length} В· РїСЂРѕРІРµСЂРµРЅРѕ Р°РІС‚РѕРјР°С‚РёС‡РµСЃРєРё`];
+  const main = ['#EXTM3U', '#EXT-X-TVG-URL:https://epgx.net/epg.xml.gz', `# IPTV-playlist В· ${date} В· РєР°РЅР°Р»РѕРІ: ${channels.length} В· РїСЂРѕРІРµСЂРµРЅРѕ Р°РІС‚РѕРјР°С‚РёС‡РµСЃРєРё`];
   for (const category of CATEGORIES) {
     const list = channels.filter((channel) => channel.category === category.id);
     if (!list.length) continue;
