@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-10T21:00:19.630Z",
-  "total": 384,
+  "updatedAt": "2026-12-11T22:08:27.860Z",
+  "total": 398,
   "withArchive": 0,
   "categories": [
     {
       "id": "basic",
       "title": "Базовые",
-      "count": 48
+      "count": 52
     },
     {
       "id": "by",
@@ -16,17 +16,17 @@
     {
       "id": "entertainment",
       "title": "Развлекательные",
-      "count": 8
+      "count": 9
     },
     {
       "id": "education",
       "title": "Познавательные",
-      "count": 12
+      "count": 15
     },
     {
       "id": "movies",
       "title": "Кино",
-      "count": 14
+      "count": 19
     },
     {
       "id": "music",
@@ -41,12 +41,12 @@
     {
       "id": "sport",
       "title": "Спорт",
-      "count": 6
+      "count": 8
     },
     {
       "id": "other",
       "title": "Разное",
-      "count": 245
+      "count": 244
     }
   ]
 }
