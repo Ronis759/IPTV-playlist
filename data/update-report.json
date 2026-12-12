@@ -1,146 +1,101 @@
 {
-  "updatedAt": "2026-12-11T22:08:27.861Z",
-  "checked": 384,
-  "quickAlive": 382,
-  "playingFast": 381,
+  "updatedAt": "2026-12-12T20:57:59.827Z",
+  "checked": 398,
+  "quickAlive": 394,
+  "playingFast": 389,
   "playingSlow": 0,
-  "broken": 1,
+  "broken": 5,
   "replaced": 0,
-  "added": 17,
-  "removed": 1,
+  "added": 6,
+  "removed": 5,
   "removedList": [
     {
-      "name": "Radio Libertà",
-      "url": "https://router.xdevel.com/video0s975360-67/stream/playlist_dvr.m3u8",
+      "name": "СТВ",
+      "url": "https://ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8",
+      "why": "нет рабочего потока"
+    },
+    {
+      "name": "Pro Business (720p)",
+      "url": "https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8",
+      "why": "нет рабочего потока"
+    },
+    {
+      "name": "City Eden KinoAction",
+      "url": "https://cityeden.catcast.tv/content/41333/index.m3u8",
+      "why": "нет рабочего потока"
+    },
+    {
+      "name": "Strana FM (720p)",
+      "url": "https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8",
+      "why": "нет рабочего потока"
+    },
+    {
+      "name": "3/24",
+      "url": "https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8",
       "why": "нет рабочего потока"
     }
   ],
   "replacedList": [
     {
-      "name": "360° News (1080p)",
-      "newUrl": "https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/index.m3u8",
+      "name": "RTVi (576p)",
+      "newUrl": "https://shift03.isp.bg/RTVi/index.m3u8",
       "replacedUrl": "добор для баланса категорий",
       "source": "Россия",
-      "ms": 870
+      "ms": 1430
     },
     {
-      "name": "Astrahan.Ru Sport (720p)",
-      "newUrl": "https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8",
+      "name": "Vesti FM (720p)",
+      "newUrl": "https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8",
       "replacedUrl": "добор для баланса категорий",
       "source": "Россия",
-      "ms": 1377
+      "ms": 496
     },
     {
-      "name": "Dorama (576p)",
-      "newUrl": "https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv",
+      "name": "Vitrina TV (720p)",
+      "newUrl": "https://live-11cinema.cdnvideo.ru/11cinema/11cinema/playlist.m3u8",
       "replacedUrl": "добор для баланса категорий",
       "source": "Россия",
-      "ms": 764
+      "ms": 1274
     },
     {
-      "name": "Kinoseriya (576p)",
-      "newUrl": "https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv",
+      "name": "VIVA Russia (1080p)",
+      "newUrl": "https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8",
       "replacedUrl": "добор для баланса категорий",
       "source": "Россия",
-      "ms": 381
+      "ms": 347
     },
     {
-      "name": "NTV Sledstviye veli (1080p)",
-      "newUrl": "https://mhd116.iptv2022.com/x/t4hRFz1R89Q6kjp3CL3WVQ,1792610109/streaming/sledstvie_veli_hd/324/1/index.m3u8",
+      "name": "Vmeste-RF (1080p)",
+      "newUrl": "https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8",
       "replacedUrl": "добор для баланса категорий",
       "source": "Россия",
-      "ms": 1447
+      "ms": 743
     },
     {
-      "name": "Pervyy Respublikanskiy (576p)",
-      "newUrl": "https://streaming.televizor-24-tochka.ru/live/27.m3u8",
+      "name": "Volleyball (1080p)",
+      "newUrl": "https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8",
       "replacedUrl": "добор для баланса категорий",
       "source": "Россия",
-      "ms": 899
-    },
-    {
-      "name": "Pro Business (720p)",
-      "newUrl": "https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Россия",
-      "ms": 1399
-    },
-    {
-      "name": "Radio 1 (Russia) (720p)",
-      "newUrl": "https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Россия",
-      "ms": 1511
-    },
-    {
-      "name": "Salyam (576p)",
-      "newUrl": "https://bsttv.bonus-tv.ru/cdn/salyam/playlist.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Россия",
-      "ms": 840
-    },
-    {
-      "name": "Smotrim Chestnyy Detektiv (1080p)",
-      "newUrl": "https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Россия",
-      "ms": 562
-    },
-    {
-      "name": "Sportivnyy (1080p)",
-      "newUrl": "https://live-3.otcnet.ru/sportivny/index.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Россия",
-      "ms": 1336
-    },
-    {
-      "name": "Star Cinema",
-      "newUrl": "https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Россия",
-      "ms": 1480
-    },
-    {
-      "name": "Star Family (1080p)",
-      "newUrl": "https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Россия",
-      "ms": 265
-    },
-    {
-      "name": "Telplus (360p)",
-      "newUrl": "https://streaming.astrakhan.ru/telplushd/playlist.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Россия",
-      "ms": 1484
-    },
-    {
-      "name": "TV Rain (1080p)",
-      "newUrl": "https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Россия",
-      "ms": 421
-    },
-    {
-      "name": "Ugra-TV (1080p)",
-      "newUrl": "https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Россия",
-      "ms": 544
-    },
-    {
-      "name": "Univer TV (1080p)",
-      "newUrl": "https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Россия",
-      "ms": 2039
+      "ms": 1051
     }
   ],
   "slowList": [],
   "brokenList": [
     {
-      "name": "Radio Libertà"
+      "name": "СТВ"
+    },
+    {
+      "name": "Pro Business (720p)"
+    },
+    {
+      "name": "City Eden KinoAction"
+    },
+    {
+      "name": "Strana FM (720p)"
+    },
+    {
+      "name": "3/24"
     }
   ],
-  "durationSec": 600
+  "durationSec": 803
 }
