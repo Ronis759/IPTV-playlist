@@ -1,5 +1,5 @@
 #EXTM3U
-# Разное · 2026-12-13 · каналов: 239
+# Разное · 2026-12-14 · каналов: 233
 #EXTINF:-1 tvg-id="MasPerfil.ar" tvg-logo="https://i.imgur.com/3wZdPwN.png" group-title="Разное" tvg-name="+Perfil",+Perfil
 https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/perfiltv/livestream2/chunks.m3u8
 #EXTINF:-1 tvg-id="111-tv" tvg-logo="https://i.imgur.com/4jY8yAI.png" group-title="Разное" tvg-name="111 Tv",111 Tv
@@ -64,8 +64,6 @@ https://cloudfront44.lexanetwork.com:1344/freerelay/bpetv.sdp/playlist.m3u8
 https://srvx1.selftv.video/cafe/live/playlist.m3u8
 #EXTINF:-1 tvg-id="calabria-tv" tvg-logo="https://i.imgur.com/qWirucd.png" group-title="Разное" tvg-name="Calabria tv",Calabria tv
 https://64b16f23efbee.streamlock.net/calabriatv/calabriatv/playlist.m3u8
-#EXTINF:-1 tvg-id="canale-10" tvg-logo="https://i.imgur.com/KuQcjYV.png" group-title="Разное" tvg-name="Canale 10",Canale 10
-https://nrvideo1.newradio.it:1936/desxcerbht/desxcerbht/playlist.m3u8
 #EXTINF:-1 tvg-id="canale-2" tvg-logo="https://i.imgur.com/ETqDkS1.png" group-title="Разное" tvg-name="Canale 2",Canale 2
 https://59d7d6f47d7fc.streamlock.net/canale2/canale2/playlist.m3u8
 #EXTINF:-1 tvg-id="canale-8-campania" tvg-logo="https://i.imgur.com/ElAS2WC.png" group-title="Разное" tvg-name="Canale 8 Campania",Canale 8 Campania
@@ -76,8 +74,6 @@ https://router.xdevel.com/video0s975911-633/stream/playlist_dvr.m3u8
 https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8
 #EXTINF:-1 tvg-id="cittaceleste-tv" tvg-logo="https://i.imgur.com/9RVriNK.jpeg" group-title="Разное" tvg-name="Cittaceleste Tv",Cittaceleste Tv
 https://sportitaliaamd.akamaized.net/live/Cittaceleste/hls/A990687F506536598442FC5CD12C97CB78873FBA/index.m3u8
-#EXTINF:-1 tvg-id="City.bg" tvg-logo="https://i.imgur.com/BjRTbrU.png" group-title="Разное" tvg-name="City TV Ⓢ",City TV Ⓢ
-https://tv.city.bg/play/tshls/citytv/index.m3u8
 #EXTINF:-1 tvg-id="cnbc-mgl" tvg-logo="" group-title="Разное" tvg-name="CNBC MGL",CNBC MGL
 https://cdn4.skygo.mn/live/disk1/CNBC/HLSv3-FTA/CNBC.m3u8
 #EXTINF:-1 tvg-id="company-tv" tvg-logo="https://i.imgur.com/IbabUDd.png" group-title="Разное" tvg-name="Company Tv",Company Tv
@@ -116,8 +112,6 @@ https://5f22d76e220e1.streamlock.net/eurotv/eurotv/playlist.m3u8
 https://rst2.saiuzwebnetwork.it:8081/extratvlive/index.m3u8
 #EXTINF:-1 tvg-id="fano-tv" tvg-logo="https://i.imgur.com/orqEzJ6.png" group-title="Разное" tvg-name="Fano Tv",Fano Tv
 https://diretta.arcapuglia.it:8080/live/fanotv/index.m3u8
-#EXTINF:-1 tvg-id="fascino-tv" tvg-logo="https://i.imgur.com/4XYYY5B.png" group-title="Разное" tvg-name="Fascino Tv",Fascino Tv
-https://64b16f23efbee.streamlock.net/canale157/canale157/playlist.m3u8
 #EXTINF:-1 tvg-id="feh-rv-rtv" tvg-logo="https://www.fehervartv.hu/css/img/icon-1-2.png" group-title="Разное" tvg-name="FehérvárTV",FehérvárTV
 https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE046.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Food.Network.it" tvg-logo="https://i.imgur.com/i60OYr9.png" group-title="Разное" tvg-name="Food Network",Food Network
@@ -152,8 +146,6 @@ https://59d7d6f47d7fc.streamlock.net/icarotv/icarotv/playlist.m3u8
 https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8
 #EXTINF:-1 tvg-id="ici-t-l-hd" tvg-logo="https://i.imgur.com/HsSi3NV.png" group-title="Разное" tvg-name="ICI Télé HD Ⓖ",ICI Télé HD Ⓖ
 https://rcavlive.akamaized.net/hls/live/696615/xcancbft/master.m3u8
-#EXTINF:-1 tvg-id="interTV.ve" tvg-logo="https://intervenhosting.net/imagenes/itv.jpg" group-title="Разное" tvg-name="inter TV",inter TV
-https://streamtv.intervenhosting.net:3439/hybrid/play.m3u8
 #EXTINF:-1 tvg-id="ioniantv.gr" tvg-logo="https://i.imgur.com/ADVYeQd.png" group-title="Разное" tvg-name="Ionian Channel",Ionian Channel
 https://stream.ioniantv.gr/ionian/live_abr/playlist.m3u8
 #EXTINF:-1 tvg-id="kanizsa-tv" tvg-logo="" group-title="Разное" tvg-name="Kanizsa TV",Kanizsa TV
@@ -272,8 +264,6 @@ https://video.streams.ovh:1936/pellatv/pellatv/playlist.m3u8
 https://msh0203.stream.seeweb.it/live/flv:stream2.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="ProTV.ro" tvg-logo="https://i.imgur.com/aKAfKtW.png" group-title="Разное" tvg-name="Pro TV",Pro TV
 https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-ro-voyo-news/playlist.m3u8?offsetSeconds=0&url=0
-#EXTINF:-1 tvg-id="QatarTelevisionTheHolyQuran.qa" tvg-logo="https://i.imgur.com/N5RB4sp.png" group-title="Разное" tvg-name="Qatar Television The Holy Quran",Qatar Television The Holy Quran
-https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master1080p.m3u8
 #EXTINF:-1 tvg-id="rai-italia-asia-e-australia" tvg-logo="https://i.imgur.com/riXPOTh.png" group-title="Разное" tvg-name="Rai Italia Asia e Australia",Rai Italia Asia e Australia
 https://d3k8wzt41aflvx.cloudfront.net/RAIHD/Live.m3u8
 #EXTINF:-1 tvg-id="rai-italia-europa-e-africa" tvg-logo="https://i.imgur.com/riXPOTh.png" group-title="Разное" tvg-name="Rai Italia Europa e Africa",Rai Italia Europa e Africa
@@ -420,8 +410,6 @@ https://stream9.xdevel.com/video1s975436-830/stream/playlist.m3u8
 https://play.kringvarp.fo/redirect/tingvarp/_definst_/smil:tingvarp.smil?type=m3u8
 #EXTINF:-1 tvg-id="TLCFinland.fi" tvg-logo="https://i.imgur.com/0d5hP3A.png" group-title="Разное" tvg-name="TLC Finland",TLC Finland
 https://live-fi.tvkaista.net/tlc/live.m3u8?src=freetv
-#EXTINF:-1 tvg-id="tlt-molise" tvg-logo="https://i.imgur.com/wgwD7gh.png" group-title="Разное" tvg-name="TLT Molise",TLT Molise
-https://5f22d76e220e1.streamlock.net/tltmolise/tltmolise/playlist.m3u8
 #EXTINF:-1 tvg-id="trc-santeramo" tvg-logo="https://i.imgur.com/VbYdS8P.jpg" group-title="Разное" tvg-name="TRC Santeramo",TRC Santeramo
 https://stream7.livinlive.it/trc/trc/playlist.m3u8
 #EXTINF:-1 tvg-id="trg-media" tvg-logo="https://hostux.pics/images/2026/09/11/30_trg_media50fbce3fd42ecedb.png" group-title="Разное" tvg-name="TRG Media",TRG Media
