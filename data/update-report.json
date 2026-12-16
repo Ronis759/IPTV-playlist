@@ -1,38 +1,42 @@
 {
-  "updatedAt": "2026-12-16T01:21:14.011Z",
-  "checked": 397,
-  "quickAlive": 373,
-  "playingFast": 373,
+  "updatedAt": "2026-12-16T16:10:40.450Z",
+  "checked": 376,
+  "quickAlive": 361,
+  "playingFast": 359,
   "playingSlow": 0,
-  "broken": 0,
+  "broken": 2,
   "replaced": 0,
-  "added": 3,
-  "removed": 0,
-  "removedList": [],
+  "added": 1,
+  "removed": 2,
+  "removedList": [
+    {
+      "name": "Pro Business (720p)",
+      "url": "https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8",
+      "why": "нет рабочего потока"
+    },
+    {
+      "name": "Sportivnyy (1080p)",
+      "url": "https://live-3.otcnet.ru/sportivny/index.m3u8",
+      "why": "нет рабочего потока"
+    }
+  ],
   "replacedList": [
     {
-      "name": "360° (1080p)",
-      "newUrl": "https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8",
+      "name": "Sportivnyy (1080p)",
+      "newUrl": "https://live-3.otcnet.ru/sportivny/index.m3u8",
       "replacedUrl": "добор для баланса категорий",
       "source": "Россия",
-      "ms": 634
-    },
-    {
-      "name": "Kinoseriya (576p)",
-      "newUrl": "https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Россия",
-      "ms": 694
-    },
-    {
-      "name": "Pervyy Respublikanskiy (576p)",
-      "newUrl": "https://streaming.televizor-24-tochka.ru/live/27.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Россия",
-      "ms": 1261
+      "ms": 1512
     }
   ],
   "slowList": [],
-  "brokenList": [],
-  "durationSec": 513
+  "brokenList": [
+    {
+      "name": "Pro Business (720p)"
+    },
+    {
+      "name": "Sportivnyy (1080p)"
+    }
+  ],
+  "durationSec": 698
 }

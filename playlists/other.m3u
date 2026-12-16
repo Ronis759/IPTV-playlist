@@ -1,9 +1,7 @@
 #EXTM3U
-# Разное · 2026-12-16 · каналов: 227
+# Разное · 2026-12-16 · каналов: 224
 #EXTINF:-1 tvg-id="MasPerfil.ar" tvg-logo="https://i.imgur.com/3wZdPwN.png" group-title="Разное" tvg-name="+Perfil",+Perfil
 https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/perfiltv/livestream2/chunks.m3u8
-#EXTINF:-1 tvg-id="111-tv" tvg-logo="https://i.imgur.com/4jY8yAI.png" group-title="Разное" tvg-name="111 Tv",111 Tv
-https://5db313b643fd8.streamlock.net/111/111/playlist.m3u8
 #EXTINF:-1 tvg-id="24h.es" tvg-logo="https://i.imgur.com/ZKR2jKr.png" group-title="Разное" tvg-name="24h",24h
 https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8
 #EXTINF:-1 tvg-id="4-you-tv" tvg-logo="https://i.imgur.com/NN0cSbz.png" group-title="Разное" tvg-name="4 You Tv",4 You Tv
@@ -354,8 +352,6 @@ https://5ce9406b73c33.streamlock.net/TeleMantova/livestream/playlist.m3u8
 https://playerssl.telemia.tv/fileadmin/hls/TelemiaHD/telemia85_mediachunks.m3u8
 #EXTINF:-1 tvg-id="tele-mia-extra" tvg-logo="https://i.imgur.com/upzBG32.png" group-title="Разное" tvg-name="Tele Mia Extra",Tele Mia Extra
 https://playerssl.telemia.tv/fileadmin/hls/TelemiaExtra/telemiaextra_mediachunks.m3u8
-#EXTINF:-1 tvg-id="tele-mistretta" tvg-logo="https://i.imgur.com/OJ3zUS0.png" group-title="Разное" tvg-name="Tele Mistretta",Tele Mistretta
-https://live.mariatvcdn.com/telemistretta/8fbcd205ada81b295ee6c211c3a80dde.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="tele-nord-genova" tvg-logo="https://i.imgur.com/I6yegEK.png" group-title="Разное" tvg-name="Tele Nord Genova",Tele Nord Genova
 https://64b16f23efbee.streamlock.net/telenord/telenord/playlist.m3u8
 #EXTINF:-1 tvg-id="tele-one" tvg-logo="https://i.imgur.com/9trB6mj.png" group-title="Разное" tvg-name="Tele One",Tele One
@@ -416,8 +412,6 @@ https://tv-trtturk.medya.trt.com.tr/master.m3u8
 https://stream.mariatvcdn.com/tsd/7c59373bfdb38201b9215ff86f0ce6af.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="Motor.Trend.it" tvg-logo="https://i.imgur.com/TjjVjV0.png" group-title="Разное" tvg-name="Turbo",Turbo
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
-#EXTINF:-1 tvg-id="TV2000.va" tvg-logo="https://i.imgur.com/x7RaK3a.png" group-title="Разное" tvg-name="TV 2000",TV 2000
-https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8
 #EXTINF:-1 tvg-id="tv-luna-napoli" tvg-logo="https://i.imgur.com/jxhuoyE.png" group-title="Разное" tvg-name="Tv Luna Napoli",Tv Luna Napoli
 https://diretta.arcapuglia.it:8080/live/teleluna/index.m3u8
 #EXTINF:-1 tvg-id="tv-prato" tvg-logo="https://i.imgur.com/zDeVpZd.png" group-title="Разное" tvg-name="Tv Prato",Tv Prato
