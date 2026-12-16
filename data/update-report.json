@@ -1,84 +1,38 @@
 {
-  "updatedAt": "2026-12-14T22:52:24.244Z",
-  "checked": 399,
-  "quickAlive": 392,
-  "playingFast": 390,
+  "updatedAt": "2026-12-16T01:21:14.011Z",
+  "checked": 397,
+  "quickAlive": 373,
+  "playingFast": 373,
   "playingSlow": 0,
-  "broken": 2,
+  "broken": 0,
   "replaced": 0,
-  "added": 7,
-  "removed": 2,
-  "removedList": [
-    {
-      "name": "Horoshee Kino (720p)",
-      "url": "https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8",
-      "why": "нет рабочего потока"
-    },
-    {
-      "name": "TLT Molise",
-      "url": "https://5f22d76e220e1.streamlock.net/tltmolise/tltmolise/playlist.m3u8",
-      "why": "нет рабочего потока"
-    }
-  ],
+  "added": 3,
+  "removed": 0,
+  "removedList": [],
   "replacedList": [
     {
-      "name": "Horoshee Kino (720p)",
-      "newUrl": "https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8",
+      "name": "360° (1080p)",
+      "newUrl": "https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8",
       "replacedUrl": "добор для баланса категорий",
       "source": "Россия",
-      "ms": 800
+      "ms": 634
     },
     {
-      "name": "YaPervyy (1080p)",
-      "newUrl": "https://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/playlist.m3u8",
+      "name": "Kinoseriya (576p)",
+      "newUrl": "https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv",
       "replacedUrl": "добор для баланса категорий",
       "source": "Россия",
-      "ms": 834
+      "ms": 694
     },
     {
-      "name": "Belarus-4 Gomel (1080p)",
-      "newUrl": "https://live.dc.beltelecom.by/trkgomel/trkgomel.stream/playlist.m3u8",
+      "name": "Pervyy Respublikanskiy (576p)",
+      "newUrl": "https://streaming.televizor-24-tochka.ru/live/27.m3u8",
       "replacedUrl": "добор для баланса категорий",
-      "source": "Беларусь",
-      "ms": 1803
-    },
-    {
-      "name": "Belarus-5 (1080p)",
-      "newUrl": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Беларусь",
-      "ms": 2229
-    },
-    {
-      "name": "Belarus-24 HD (1080p)",
-      "newUrl": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Беларусь",
-      "ms": 1886
-    },
-    {
-      "name": "Soyuzny (576p)",
-      "newUrl": "https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Беларусь",
-      "ms": 827
-    },
-    {
-      "name": "STV (Belarus) HD (720p)",
-      "newUrl": "https://ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Беларусь",
-      "ms": 1883
+      "source": "Россия",
+      "ms": 1261
     }
   ],
   "slowList": [],
-  "brokenList": [
-    {
-      "name": "Horoshee Kino (720p)"
-    },
-    {
-      "name": "TLT Molise"
-    }
-  ],
-  "durationSec": 691
+  "brokenList": [],
+  "durationSec": 513
 }

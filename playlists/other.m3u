@@ -1,5 +1,5 @@
 #EXTM3U
-# Разное · 2026-12-14 · каналов: 233
+# Разное · 2026-12-16 · каналов: 227
 #EXTINF:-1 tvg-id="MasPerfil.ar" tvg-logo="https://i.imgur.com/3wZdPwN.png" group-title="Разное" tvg-name="+Perfil",+Perfil
 https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/perfiltv/livestream2/chunks.m3u8
 #EXTINF:-1 tvg-id="111-tv" tvg-logo="https://i.imgur.com/4jY8yAI.png" group-title="Разное" tvg-name="111 Tv",111 Tv
@@ -86,8 +86,6 @@ https://router.xdevel.com/video0s975363-69/stream/playlist.m3u8
 https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8
 #EXTINF:-1 tvg-id="deluxe-139" tvg-logo="https://i.imgur.com/kRexw3w.png" group-title="Разное" tvg-name="Deluxe 139",Deluxe 139
 https://59d7d6f47d7fc.streamlock.net/pierstyle/pierstyle/playlist.m3u8
-#EXTINF:-1 tvg-id="di-tv-80" tvg-logo="https://i.imgur.com/kHxTsJw.png" group-title="Разное" tvg-name="Di.Tv 80",Di.Tv 80
-https://5f22d76e220e1.streamlock.net/ditv80/ditv80/playlist.m3u8
 #EXTINF:-1 tvg-id="DWEnglish.de" tvg-logo="https://i.imgur.com/A1xzjOI.png" group-title="Разное" tvg-name="DW",DW
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 #EXTINF:-1 tvg-id="e-live-brescia-tv" tvg-logo="https://i.imgur.com/bZ3B7pi.png" group-title="Разное" tvg-name="E'live Brescia Tv",E'live Brescia Tv
@@ -98,8 +96,6 @@ https://diretta.arcapuglia.it:8080/live/easytv/index.m3u8
 https://d2epgk1fomaa1g.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9n8y4tw0bk3an/live/fast-channel-el-pais/fast-channel-el-pais.m3u8
 #EXTINF:-1 tvg-id="enjoy-television" tvg-logo="https://hostux.pics/images/2026/09/11/04_enjoy_television1ad11f59484e0115.png" group-title="Разное" tvg-name="Enjoy Television",Enjoy Television
 https://str27.fluid.stream/EnjoyTelevision/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="entella-tv" tvg-logo="https://i.imgur.com/1VPXKrW.png" group-title="Разное" tvg-name="Entella Tv",Entella Tv
-https://5f22d76e220e1.streamlock.net:443/EntellaTV/EntellaTV/playlist.m3u8
 #EXTINF:-1 tvg-id="epsilon.gr" tvg-logo="https://i.imgur.com/vUQSDvZ.png" group-title="Разное" tvg-name="Epsilon",Epsilon
 https://neon.streams.gr:8081/epsilontv/index.m3u8
 #EXTINF:-1 tvg-id="esperia-tv" tvg-logo="https://patbuweb.com/tivustream/chanlogoz/ita/esperiatv.png" group-title="Разное" tvg-name="Esperia Tv",Esperia Tv
@@ -172,8 +168,6 @@ https://d1chghleocc9sm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://customer-yzibk50951uq418a.cloudflarestream.com/a58893dee4b9922a75e41b4ec4243f84/manifest/video.m3u8
 #EXTINF:-1 tvg-id="lac-tv-calabria" tvg-logo="https://i.imgur.com/2Ef6crS.png" group-title="Разное" tvg-name="LaC Tv Calabria",LaC Tv Calabria
 https://f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S47282891/JWjL3xqPf4bX/playlist.m3u8
-#EXTINF:-1 tvg-id="lepantortv.gr" tvg-logo="https://i.imgur.com/h6Tqe0k.png" group-title="Разное" tvg-name="Lepanto",Lepanto
-https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8
 #EXTINF:-1 tvg-id="LifeTVEurope.ee" tvg-logo="https://i.imgur.com/JhrTB82.png" group-title="Разное" tvg-name="Life TV Europe",Life TV Europe
 https://lifetv.bitflip.ee/live/stream1.m3u8
 #EXTINF:-1 tvg-id="lira-tv" tvg-logo="https://i.imgur.com/S0ReVEo.png" group-title="Разное" tvg-name="Lira Tv",Lira Tv
@@ -198,8 +192,6 @@ https://d3k8wzt41aflvx.cloudfront.net/MediasetUSA/Live.m3u8
 https://d3k8wzt41aflvx.cloudfront.net/Mediaset_AU/Live.m3u8
 #EXTINF:-1 tvg-id="Mediaset.Italia.-.Europa.e.Africa.it" tvg-logo="https://i.imgur.com/oh8ihqr.png" group-title="Разное" tvg-name="Mediaset Italia - Europa e Africa",Mediaset Italia - Europa e Africa
 https://d3k8wzt41aflvx.cloudfront.net/MediasetEU/Live.m3u8
-#EXTINF:-1 tvg-id="medjugorje-italia-tv" tvg-logo="https://i.imgur.com/hkZScXf.png" group-title="Разное" tvg-name="Medjugorje Italia Tv",Medjugorje Italia Tv
-https://5f22d76e220e1.streamlock.net/medjugorjeitaliatv/medjugorjeitaliatv/playlist.m3u8
 #EXTINF:-1 tvg-id="minformo-tv" tvg-logo="https://i.imgur.com/VJNtnZM.jpg" group-title="Разное" tvg-name="Minformo Tv",Minformo Tv
 https://5db313b643fd8.streamlock.net:443/MinformoTV/MinformoTV/playlist.m3u8
 #EXTINF:-1 tvg-id="mnb-ger-b-l" tvg-logo="" group-title="Разное" tvg-name="MNB Гэр бүл",MNB Гэр бүл
@@ -226,8 +218,6 @@ https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
 https://n11.stv.livebox.sk/stv-tv/stv4.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="nti-canale-271" tvg-logo="https://i.imgur.com/zlmcUe0.jpg" group-title="Разное" tvg-name="NTI Canale 271",NTI Canale 271
 https://www.ntimedia.it/video/S0B/S0B_master.m3u8
-#EXTINF:-1 tvg-id="nuova-tv-1" tvg-logo="https://i.imgur.com/1yqTZhR.png" group-title="Разное" tvg-name="Nuova Tv 1",Nuova Tv 1
-https://nuovatv.net:8443/tv/stream.m3u8
 #EXTINF:-1 tvg-id="OckoExpres.cz" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ocko-expres-cz.png" group-title="Разное" tvg-name="Óčko Expres Ⓢ",Óčko Expres Ⓢ
 https://ocko-live.ssl.cdn.cra.cz/channels/ocko_expres/playlist.m3u8
 #EXTINF:-1 tvg-id="Ocko.cz" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/czech-republic/ocko-cz.png" group-title="Разное" tvg-name="Óčko Ⓢ",Óčko Ⓢ
@@ -440,8 +430,6 @@ https://stream.y5.hu/stream/stream_bekescsaba/stream.m3u8
 https://oj7lnw79lg82-hls-live.mariatvcdn.it/mariatvcdn/70564e1c6884c007c76f0c128d679eed.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="tvrs-tv" tvg-logo="https://i.imgur.com/6p7hTmY.jpg" group-title="Разное" tvg-name="Tvrs Tv",Tvrs Tv
 https://cdn8.streamshow.it/cloud-tvrs/tvrs/playlist.m3u8
-#EXTINF:-1 tvg-id="UBCTV.kr" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Ubc_logo2.svg/500px-Ubc_logo2.svg.png" group-title="Разное" tvg-name="UBC TV",UBC TV
-https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8
 #EXTINF:-1 tvg-id="umbria-tv" tvg-logo="https://i.imgur.com/XKCVEmK.png" group-title="Разное" tvg-name="Umbria Tv",Umbria Tv
 https://umbriatv.stream.rubidia.it:8083/live/umbriatv/playlist.m3u8
 #EXTINF:-1 tvg-id="uno4-tv" tvg-logo="https://i.imgur.com/wfPPpBA.png" group-title="Разное" tvg-name="Uno4 Tv",Uno4 Tv
