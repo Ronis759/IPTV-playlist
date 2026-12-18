@@ -1,5 +1,5 @@
 #EXTM3U
-# Разное · 2026-12-17 · каналов: 215
+# Разное · 2026-12-18 · каналов: 214
 #EXTINF:-1 tvg-id="MasPerfil.ar" tvg-logo="https://i.imgur.com/3wZdPwN.png" group-title="Разное" tvg-name="+Perfil",+Perfil
 https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/perfiltv/livestream2/chunks.m3u8
 #EXTINF:-1 tvg-id="24h.es" tvg-logo="https://i.imgur.com/ZKR2jKr.png" group-title="Разное" tvg-name="24h",24h
@@ -384,8 +384,6 @@ https://play.kringvarp.fo/redirect/tingvarp/_definst_/smil:tingvarp.smil?type=m3
 https://live-fi.tvkaista.net/tlc/live.m3u8?src=freetv
 #EXTINF:-1 tvg-id="trc-santeramo" tvg-logo="https://i.imgur.com/VbYdS8P.jpg" group-title="Разное" tvg-name="TRC Santeramo",TRC Santeramo
 https://stream7.livinlive.it/trc/trc/playlist.m3u8
-#EXTINF:-1 tvg-id="trg-media" tvg-logo="https://hostux.pics/images/2026/09/11/30_trg_media50fbce3fd42ecedb.png" group-title="Разное" tvg-name="TRG Media",TRG Media
-https://www.trgmedia.it/hls/livestreamHD.m3u8
 #EXTINF:-1 tvg-id="trt-eba-ortaokul" tvg-logo="https://i.imgur.com/yfPTvRx.png" group-title="Разное" tvg-name="TRT EBA Ortaokul",TRT EBA Ortaokul
 https://tv-e-okul01.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTKurdi.tr" tvg-logo="https://i.imgur.com/6BpymfB.png" group-title="Разное" tvg-name="TRT Kurdî",TRT Kurdî

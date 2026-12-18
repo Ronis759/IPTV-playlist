@@ -1,97 +1,42 @@
 {
-  "updatedAt": "2026-12-17T11:52:18.902Z",
-  "checked": 360,
+  "updatedAt": "2026-12-18T11:28:14.475Z",
+  "checked": 358,
   "quickAlive": 349,
-  "playingFast": 348,
+  "playingFast": 347,
   "playingSlow": 0,
-  "broken": 1,
+  "broken": 2,
   "replaced": 0,
-  "added": 10,
-  "removed": 1,
+  "added": 1,
+  "removed": 2,
   "removedList": [
     {
-      "name": "Pervyy Respublikanskiy (576p)",
-      "url": "https://streaming.televizor-24-tochka.ru/live/27.m3u8",
+      "name": "Vitrina TV (720p)",
+      "url": "https://live-11cinema.cdnvideo.ru/11cinema/11cinema/playlist.m3u8",
+      "why": "нет рабочего потока"
+    },
+    {
+      "name": "Sportivnyy (1080p)",
+      "url": "https://live-3.otcnet.ru/sportivny/index.m3u8",
       "why": "нет рабочего потока"
     }
   ],
   "replacedList": [
     {
-      "name": "Astrahan.Ru Sport (720p)",
-      "newUrl": "https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8",
+      "name": "Strana FM (720p)",
+      "newUrl": "https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8",
       "replacedUrl": "добор для баланса категорий",
       "source": "Россия",
-      "ms": 1556
-    },
-    {
-      "name": "City Eden Classic Music",
-      "newUrl": "https://cityeden.catcast.tv/content/47400/index.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Россия",
-      "ms": 856
-    },
-    {
-      "name": "City Eden KinoAction",
-      "newUrl": "https://cityeden.catcast.tv/content/41333/index.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Россия",
-      "ms": 437
-    },
-    {
-      "name": "City Eden KinoArt",
-      "newUrl": "https://cityeden.catcast.tv/content/38398/index.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Россия",
-      "ms": 530
-    },
-    {
-      "name": "City Eden KinoAsia",
-      "newUrl": "https://cityeden.catcast.tv/content/34393/index.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Россия",
-      "ms": 302
-    },
-    {
-      "name": "City Eden KinoDetektiv",
-      "newUrl": "https://cityeden.catcast.tv/content/41327/index.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Россия",
-      "ms": 310
-    },
-    {
-      "name": "City Eden KinoDok",
-      "newUrl": "https://cityeden.catcast.tv/content/38354/index.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Россия",
-      "ms": 318
-    },
-    {
-      "name": "Otkritiy mir. Zdorove (576p)",
-      "newUrl": "https://v4.proofix.ru/0mir/index.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Россия",
-      "ms": 1566
-    },
-    {
-      "name": "Pervyy Respublikanskiy (576p)",
-      "newUrl": "https://streaming.televizor-24-tochka.ru/live/27.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Россия",
-      "ms": 1089
-    },
-    {
-      "name": "Pro Business (720p)",
-      "newUrl": "https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Россия",
-      "ms": 1843
+      "ms": 1147
     }
   ],
   "slowList": [],
   "brokenList": [
     {
-      "name": "Pervyy Respublikanskiy (576p)"
+      "name": "Vitrina TV (720p)"
+    },
+    {
+      "name": "Sportivnyy (1080p)"
     }
   ],
-  "durationSec": 650
+  "durationSec": 499
 }
