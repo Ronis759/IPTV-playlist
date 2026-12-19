@@ -1,5 +1,5 @@
 #EXTM3U
-# Разное · 2026-12-18 · каналов: 214
+# Разное · 2026-12-19 · каналов: 212
 #EXTINF:-1 tvg-id="MasPerfil.ar" tvg-logo="https://i.imgur.com/3wZdPwN.png" group-title="Разное" tvg-name="+Perfil",+Perfil
 https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/perfiltv/livestream2/chunks.m3u8
 #EXTINF:-1 tvg-id="24h.es" tvg-logo="https://i.imgur.com/ZKR2jKr.png" group-title="Разное" tvg-name="24h",24h
@@ -66,8 +66,6 @@ https://64b16f23efbee.streamlock.net/calabriatv/calabriatv/playlist.m3u8
 https://59d7d6f47d7fc.streamlock.net/canale2/canale2/playlist.m3u8
 #EXTINF:-1 tvg-id="canale-8-campania" tvg-logo="https://i.imgur.com/ElAS2WC.png" group-title="Разное" tvg-name="Canale 8 Campania",Canale 8 Campania
 https://59d7d6f47d7fc.streamlock.net/canale8/canale8/playlist.m3u8
-#EXTINF:-1 tvg-id="casa-sanremo-tv" tvg-logo="https://i.imgur.com/WL3SFTs.png" group-title="Разное" tvg-name="Casa Sanremo Tv",Casa Sanremo Tv
-https://router.xdevel.com/video0s975911-633/stream/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="Cheddar.us" tvg-logo="https://graph.facebook.com/cheddar/picture?width=200&height=200" group-title="Разное" tvg-name="Cheddar",Cheddar
 https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8
 #EXTINF:-1 tvg-id="cittaceleste-tv" tvg-logo="https://i.imgur.com/9RVriNK.jpeg" group-title="Разное" tvg-name="Cittaceleste Tv",Cittaceleste Tv
@@ -86,8 +84,6 @@ https://m1b2.worldcast.tv/dancetelevisionone/2/dancetelevisionone.m3u8
 https://59d7d6f47d7fc.streamlock.net/pierstyle/pierstyle/playlist.m3u8
 #EXTINF:-1 tvg-id="DWEnglish.de" tvg-logo="https://i.imgur.com/A1xzjOI.png" group-title="Разное" tvg-name="DW",DW
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
-#EXTINF:-1 tvg-id="e-live-brescia-tv" tvg-logo="https://i.imgur.com/bZ3B7pi.png" group-title="Разное" tvg-name="E'live Brescia Tv",E'live Brescia Tv
-https://59d7d6f47d7fc.streamlock.net/elivebresciatv/elivebresciatv/playlist.m3u8
 #EXTINF:-1 tvg-id="easy-tv-canale-190" tvg-logo="https://i.imgur.com/LKrVuRR.jpg" group-title="Разное" tvg-name="Easy Tv Canale 190",Easy Tv Canale 190
 https://diretta.arcapuglia.it:8080/live/easytv/index.m3u8
 #EXTINF:-1 tvg-id="ElPaisTV.es" tvg-logo="https://graph.facebook.com/elpais/picture?width=200&height=200" group-title="Разное" tvg-name="El País",El País
