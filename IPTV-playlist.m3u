@@ -1,5 +1,5 @@
 #EXTM3U url-tvg="https://epgx.net/epg.xml.gz"
-# IPTV-playlist · 2026-12-19 · каналов: 349 · проверено автоматически
+# IPTV-playlist · 2026-12-20 · каналов: 348 · проверено автоматически
 
 # ===== Базовые (48) =====
 #EXTINF:-1 tvg-id="360.ru" tvg-logo="https://i.imgur.com/VTJqdoX.png" group-title="Базовые" tvg-name="360° (1080p)",360° (1080p)
@@ -291,7 +291,7 @@ https://64b16f23efbee.streamlock.net/rete8sport/rete8sport/playlist.m3u8
 #EXTINF:-1 tvg-id="Sportivnyy.ru@SD" tvg-logo="https://i.imgur.com/ujS6mMo.png" group-title="Спорт" tvg-name="Sportivnyy (1080p)",Sportivnyy (1080p)
 https://live-3.otcnet.ru/sportivny/index.m3u8
 
-# ===== Разное (212) =====
+# ===== Разное (211) =====
 #EXTINF:-1 tvg-id="MasPerfil.ar" tvg-logo="https://i.imgur.com/3wZdPwN.png" group-title="Разное" tvg-name="+Perfil",+Perfil
 https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/perfiltv/livestream2/chunks.m3u8
 #EXTINF:-1 tvg-id="24h.es" tvg-logo="https://i.imgur.com/ZKR2jKr.png" group-title="Разное" tvg-name="24h",24h
@@ -444,8 +444,6 @@ https://w-live-edge1.kringvarp.fo/uttanlands/_definst_/smil:uttanlands.smil/play
 https://2-fss-1.streamhoster.com/pl_148/206202-2980948-1/playlist.m3u8
 #EXTINF:-1 tvg-id="la-tr3-marsala" tvg-logo="https://i.imgur.com/XlxpfEx.png" group-title="Разное" tvg-name="La tr3 Marsala",La tr3 Marsala
 https://tsw.streamingwebtv24.it:1936/eslife1/eslife1/playlist.m3u8
-#EXTINF:-1 tvg-id="LA7.HD.it" tvg-logo="https://i.imgur.com/F90mpSa.png" group-title="Разное" tvg-name="La7",La7
-https://d1chghleocc9sm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-evfku205gqrtf/Live.m3u8
 #EXTINF:-1 tvg-id="lab-tv" tvg-logo="https://i.imgur.com/OpRS6Fl.png" group-title="Разное" tvg-name="Lab Tv",Lab Tv
 https://customer-yzibk50951uq418a.cloudflarestream.com/a58893dee4b9922a75e41b4ec4243f84/manifest/video.m3u8
 #EXTINF:-1 tvg-id="lac-tv-calabria" tvg-logo="https://i.imgur.com/2Ef6crS.png" group-title="Разное" tvg-name="LaC Tv Calabria",LaC Tv Calabria

@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T10:57:32.269Z",
-  "total": 349,
+  "updatedAt": "2026-12-20T11:02:03.348Z",
+  "total": 348,
   "withArchive": 0,
   "categories": [
     {
@@ -46,7 +46,7 @@
     {
       "id": "other",
       "title": "Разное",
-      "count": 212
+      "count": 211
     }
   ]
 }

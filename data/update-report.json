@@ -1,45 +1,34 @@
 {
-  "updatedAt": "2026-12-19T10:57:32.270Z",
-  "checked": 348,
-  "quickAlive": 345,
-  "playingFast": 345,
+  "updatedAt": "2026-12-20T11:02:03.349Z",
+  "checked": 349,
+  "quickAlive": 348,
+  "playingFast": 347,
   "playingSlow": 0,
-  "broken": 0,
+  "broken": 1,
   "replaced": 0,
-  "added": 4,
-  "removed": 0,
-  "removedList": [],
+  "added": 1,
+  "removed": 1,
+  "removedList": [
+    {
+      "name": "Pervyy Respublikanskiy (576p)",
+      "url": "https://streaming.televizor-24-tochka.ru/live/27.m3u8",
+      "why": "нет рабочего потока"
+    }
+  ],
   "replacedList": [
     {
-      "name": "Muzyka Kino",
-      "newUrl": "https://kino-1.catcast.tv/content/37739/index.m3u8",
+      "name": "Pervyy Respublikanskiy (576p)",
+      "newUrl": "https://streaming.televizor-24-tochka.ru/live/27.m3u8",
       "replacedUrl": "добор для баланса категорий",
       "source": "Россия",
-      "ms": 985
-    },
-    {
-      "name": "NTV Sledstviye veli (1080p)",
-      "newUrl": "https://mhd116.iptv2022.com/x/t4hRFz1R89Q6kjp3CL3WVQ,1792610109/streaming/sledstvie_veli_hd/324/1/index.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Россия",
-      "ms": 1436
-    },
-    {
-      "name": "Sportivnyy (1080p)",
-      "newUrl": "https://live-3.otcnet.ru/sportivny/index.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Россия",
-      "ms": 1812
-    },
-    {
-      "name": "Univer TV (1080p)",
-      "newUrl": "https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Россия",
-      "ms": 2282
+      "ms": 4229
     }
   ],
   "slowList": [],
-  "brokenList": [],
-  "durationSec": 643
+  "brokenList": [
+    {
+      "name": "Pervyy Respublikanskiy (576p)"
+    }
+  ],
+  "durationSec": 692
 }
