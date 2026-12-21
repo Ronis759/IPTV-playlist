@@ -1,34 +1,24 @@
 {
-  "updatedAt": "2026-12-20T11:02:03.349Z",
-  "checked": 349,
-  "quickAlive": 348,
-  "playingFast": 347,
+  "updatedAt": "2026-12-21T13:07:53.950Z",
+  "checked": 348,
+  "quickAlive": 343,
+  "playingFast": 343,
   "playingSlow": 0,
-  "broken": 1,
+  "broken": 0,
   "replaced": 0,
   "added": 1,
-  "removed": 1,
-  "removedList": [
-    {
-      "name": "Pervyy Respublikanskiy (576p)",
-      "url": "https://streaming.televizor-24-tochka.ru/live/27.m3u8",
-      "why": "нет рабочего потока"
-    }
-  ],
+  "removed": 0,
+  "removedList": [],
   "replacedList": [
     {
-      "name": "Pervyy Respublikanskiy (576p)",
-      "newUrl": "https://streaming.televizor-24-tochka.ru/live/27.m3u8",
+      "name": "RTVi (576p)",
+      "newUrl": "https://shift03.isp.bg/RTVi/index.m3u8",
       "replacedUrl": "добор для баланса категорий",
       "source": "Россия",
-      "ms": 4229
+      "ms": 1504
     }
   ],
   "slowList": [],
-  "brokenList": [
-    {
-      "name": "Pervyy Respublikanskiy (576p)"
-    }
-  ],
-  "durationSec": 692
+  "brokenList": [],
+  "durationSec": 533
 }
