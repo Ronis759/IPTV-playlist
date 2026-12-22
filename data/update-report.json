@@ -1,24 +1,77 @@
 {
-  "updatedAt": "2026-12-21T13:07:53.950Z",
-  "checked": 348,
+  "updatedAt": "2026-12-22T12:50:13.183Z",
+  "checked": 344,
   "quickAlive": 343,
-  "playingFast": 343,
+  "playingFast": 341,
   "playingSlow": 0,
-  "broken": 0,
+  "broken": 2,
   "replaced": 0,
-  "added": 1,
-  "removed": 0,
-  "removedList": [],
+  "added": 6,
+  "removed": 2,
+  "removedList": [
+    {
+      "name": "Muzhskoy HD (1080p)",
+      "url": "https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8",
+      "why": "нет рабочего потока"
+    },
+    {
+      "name": "Sportivnyy (1080p)",
+      "url": "https://live-3.otcnet.ru/sportivny/index.m3u8",
+      "why": "нет рабочего потока"
+    }
+  ],
   "replacedList": [
     {
-      "name": "RTVi (576p)",
-      "newUrl": "https://shift03.isp.bg/RTVi/index.m3u8",
+      "name": "Vitrina TV (720p)",
+      "newUrl": "https://live-11cinema.cdnvideo.ru/11cinema/11cinema/playlist.m3u8",
       "replacedUrl": "добор для баланса категорий",
       "source": "Россия",
-      "ms": 1504
+      "ms": 1246
+    },
+    {
+      "name": "City Eden KinoAsia",
+      "newUrl": "https://cityeden.catcast.tv/content/34393/index.m3u8",
+      "replacedUrl": "добор для баланса категорий",
+      "source": "Россия",
+      "ms": 738
+    },
+    {
+      "name": "City Eden KinoArt",
+      "newUrl": "https://cityeden.catcast.tv/content/38398/index.m3u8",
+      "replacedUrl": "добор для баланса категорий",
+      "source": "Россия",
+      "ms": 507
+    },
+    {
+      "name": "City Eden KinoDetektiv",
+      "newUrl": "https://cityeden.catcast.tv/content/41327/index.m3u8",
+      "replacedUrl": "добор для баланса категорий",
+      "source": "Россия",
+      "ms": 732
+    },
+    {
+      "name": "City Eden KinoDok",
+      "newUrl": "https://cityeden.catcast.tv/content/38354/index.m3u8",
+      "replacedUrl": "добор для баланса категорий",
+      "source": "Россия",
+      "ms": 503
+    },
+    {
+      "name": "City Eden KinoDrama",
+      "newUrl": "https://cityeden.catcast.tv/content/45269/index.m3u8",
+      "replacedUrl": "добор для баланса категорий",
+      "source": "Россия",
+      "ms": 380
     }
   ],
   "slowList": [],
-  "brokenList": [],
-  "durationSec": 533
+  "brokenList": [
+    {
+      "name": "Muzhskoy HD (1080p)"
+    },
+    {
+      "name": "Sportivnyy (1080p)"
+    }
+  ],
+  "durationSec": 476
 }

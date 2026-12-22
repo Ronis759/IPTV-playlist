@@ -1,5 +1,5 @@
 #EXTM3U
-# Разное · 2026-12-21 · каналов: 208
+# Разное · 2026-12-22 · каналов: 207
 #EXTINF:-1 tvg-id="MasPerfil.ar" tvg-logo="https://i.imgur.com/3wZdPwN.png" group-title="Разное" tvg-name="+Perfil",+Perfil
 https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/perfiltv/livestream2/chunks.m3u8
 #EXTINF:-1 tvg-id="24h.es" tvg-logo="https://i.imgur.com/ZKR2jKr.png" group-title="Разное" tvg-name="24h",24h
@@ -324,8 +324,6 @@ https://64b16f23efbee.streamlock.net/teleliguriasud/teleliguriasud/playlist.m3u8
 https://5ce9406b73c33.streamlock.net/TeleMantova/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="tele-mia" tvg-logo="https://i.imgur.com/SdXpCwL.png" group-title="Разное" tvg-name="Tele Mia",Tele Mia
 https://playerssl.telemia.tv/fileadmin/hls/TelemiaHD/telemia85_mediachunks.m3u8
-#EXTINF:-1 tvg-id="tele-mia-extra" tvg-logo="https://i.imgur.com/upzBG32.png" group-title="Разное" tvg-name="Tele Mia Extra",Tele Mia Extra
-https://playerssl.telemia.tv/fileadmin/hls/TelemiaExtra/telemiaextra_mediachunks.m3u8
 #EXTINF:-1 tvg-id="tele-nord-genova" tvg-logo="https://i.imgur.com/I6yegEK.png" group-title="Разное" tvg-name="Tele Nord Genova",Tele Nord Genova
 https://64b16f23efbee.streamlock.net/telenord/telenord/playlist.m3u8
 #EXTINF:-1 tvg-id="tele-one" tvg-logo="https://i.imgur.com/9trB6mj.png" group-title="Разное" tvg-name="Tele One",Tele One
