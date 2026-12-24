@@ -1,118 +1,112 @@
 {
-  "updatedAt": "2026-12-23T12:28:42.168Z",
-  "checked": 347,
-  "quickAlive": 343,
-  "playingFast": 342,
+  "updatedAt": "2026-12-24T12:40:16.697Z",
+  "checked": 355,
+  "quickAlive": 347,
+  "playingFast": 345,
   "playingSlow": 0,
-  "broken": 1,
+  "broken": 2,
   "replaced": 0,
-  "added": 13,
-  "removed": 1,
+  "added": 11,
+  "removed": 2,
   "removedList": [
     {
-      "name": "Kinoseriya (576p)",
-      "url": "https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv",
+      "name": "City Eden KinoArt",
+      "url": "https://cityeden.catcast.tv/content/38398/index.m3u8",
+      "why": "нет рабочего потока"
+    },
+    {
+      "name": "City Eden KinoDok",
+      "url": "https://cityeden.catcast.tv/content/38354/index.m3u8",
       "why": "нет рабочего потока"
     }
   ],
   "replacedList": [
     {
-      "name": "City Eden Classic Music",
-      "newUrl": "https://cityeden.catcast.tv/content/47400/index.m3u8",
+      "name": "City Eden KinoArt",
+      "newUrl": "https://cityeden.catcast.tv/content/38398/index.m3u8",
       "replacedUrl": "добор для баланса категорий",
       "source": "Россия",
-      "ms": 768
+      "ms": 5602
     },
     {
-      "name": "City Eden KinoAction",
-      "newUrl": "https://cityeden.catcast.tv/content/41333/index.m3u8",
+      "name": "City Eden KinoDok",
+      "newUrl": "https://cityeden.catcast.tv/content/38354/index.m3u8",
       "replacedUrl": "добор для баланса категорий",
       "source": "Россия",
-      "ms": 368
+      "ms": 5986
     },
     {
-      "name": "City Eden KinoFantastika",
-      "newUrl": "https://cityeden.catcast.tv/content/45268/index.m3u8",
+      "name": "Kinoseriya (576p)",
+      "newUrl": "https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv",
       "replacedUrl": "добор для баланса категорий",
       "source": "Россия",
-      "ms": 404
+      "ms": 1322
     },
     {
-      "name": "City Eden KinoKlassika",
-      "newUrl": "https://cityeden.catcast.tv/content/34185/index.m3u8",
+      "name": "NTV Sledstviye veli (1080p)",
+      "newUrl": "https://mhd116.iptv2022.com/x/t4hRFz1R89Q6kjp3CL3WVQ,1792610109/streaming/sledstvie_veli_hd/324/1/index.m3u8",
       "replacedUrl": "добор для баланса категорий",
       "source": "Россия",
-      "ms": 262
+      "ms": 1155
     },
     {
-      "name": "City Eden KinoKomediya",
-      "newUrl": "https://cityeden.catcast.tv/content/41331/index.m3u8",
+      "name": "Sportivnyy (1080p)",
+      "newUrl": "https://live-3.otcnet.ru/sportivny/index.m3u8",
       "replacedUrl": "добор для баланса категорий",
       "source": "Россия",
-      "ms": 292
+      "ms": 1561
     },
     {
-      "name": "City Eden KinoMistika",
-      "newUrl": "https://cityeden.catcast.tv/content/40783/index.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Россия",
-      "ms": 259
-    },
-    {
-      "name": "Muzhskoy HD (1080p)",
-      "newUrl": "https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Россия",
-      "ms": 1096
-    },
-    {
-      "name": "Volleyball (1080p)",
-      "newUrl": "https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Россия",
-      "ms": 725
-    },
-    {
-      "name": "Belarus-2 HD (1080p)",
-      "newUrl": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus2.smil/playlist.m3u8",
+      "name": "Vitebsk (720p)",
+      "newUrl": "https://live.dc.beltelecom.by/vtv/vitebsk.stream/playlist.m3u8",
       "replacedUrl": "добор для баланса категорий",
       "source": "Беларусь",
-      "ms": 669
+      "ms": 1587
     },
     {
-      "name": "Belarus-3 HD (1080p)",
-      "newUrl": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus3.smil/playlist.m3u8",
+      "name": "Balapan HD (1080p)",
+      "newUrl": "https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8",
       "replacedUrl": "добор для баланса категорий",
-      "source": "Беларусь",
-      "ms": 668
+      "source": "Казахстан",
+      "ms": 882
     },
     {
-      "name": "Belarus-5 (1080p)",
-      "newUrl": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8",
+      "name": "Balapan International (1080p)",
+      "newUrl": "https://live-3.otcnet.ru/Balapan/index.m3u8",
       "replacedUrl": "добор для баланса категорий",
-      "source": "Беларусь",
-      "ms": 668
+      "source": "Казахстан",
+      "ms": 1161
     },
     {
-      "name": "Belarus-24 HD (1080p)",
-      "newUrl": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8",
+      "name": "Jibek Joly HD (1080p)",
+      "newUrl": "https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8",
       "replacedUrl": "добор для баланса категорий",
-      "source": "Беларусь",
-      "ms": 668
+      "source": "Казахстан",
+      "ms": 1936
     },
     {
-      "name": "Perviy Informationniy HD (1080p)",
-      "newUrl": "https://ngtrk.dc.beltelecom.by/ngtrk/smil:informacionnyy.smil/playlist.m3u8",
+      "name": "QazSport (480p)",
+      "newUrl": "https://qazsporttv-stream.qazcdn.com/qazsporttv/qazsporttv/playlist.m3u8",
       "replacedUrl": "добор для баланса категорий",
-      "source": "Беларусь",
-      "ms": 668
+      "source": "Казахстан",
+      "ms": 1030
+    },
+    {
+      "name": "Silk Way Cinema (1080p)",
+      "newUrl": "https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8",
+      "replacedUrl": "добор для баланса категорий",
+      "source": "Казахстан",
+      "ms": 1920
     }
   ],
   "slowList": [],
   "brokenList": [
     {
-      "name": "Kinoseriya (576p)"
+      "name": "City Eden KinoArt"
+    },
+    {
+      "name": "City Eden KinoDok"
     }
   ],
-  "durationSec": 550
+  "durationSec": 705
 }

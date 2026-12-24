@@ -1,5 +1,5 @@
 #EXTM3U
-# Разное · 2026-12-23 · каналов: 206
+# Разное · 2026-12-24 · каналов: 204
 #EXTINF:-1 tvg-id="MasPerfil.ar" tvg-logo="https://i.imgur.com/3wZdPwN.png" group-title="Разное" tvg-name="+Perfil",+Perfil
 https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/perfiltv/livestream2/chunks.m3u8
 #EXTINF:-1 tvg-id="24h.es" tvg-logo="https://i.imgur.com/ZKR2jKr.png" group-title="Разное" tvg-name="24h",24h
@@ -302,8 +302,6 @@ https://stream10.xdevel.com/video1s977294-1864/stream/playlist.m3u8
 https://w1.mediastreaming.it/telebari/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="tele-belluno" tvg-logo="https://i.imgur.com/YiM2Z7E.png" group-title="Разное" tvg-name="Tele Belluno",Tele Belluno
 https://g2qd3exzy7an-hls-live.mariatvcdn.it/livetelebelluno/be0e3154b820953ce1a94a937bb2bb5d.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="tele-boario" tvg-logo="https://i.imgur.com/LlLD3L6.png" group-title="Разное" tvg-name="Tele Boario",Tele Boario
-https://stream7.xdevel.com/video0s976425-1244/stream/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="tele-bruzzano" tvg-logo="https://i.imgur.com/7TWbCDt.jpg" group-title="Разное" tvg-name="Tele Bruzzano",Tele Bruzzano
 https://playerssl.telemia.tv/fileadmin/hls/Telebruzzano/telebruzzano_mediachunks.m3u8
 #EXTINF:-1 tvg-id="tele-foggia" tvg-logo="https://i.imgur.com/M7tqBu9.jpg" group-title="Разное" tvg-name="Tele Foggia",Tele Foggia
@@ -364,8 +362,6 @@ https://d3k8wzt41aflvx.cloudfront.net/TGCOM24/Live.m3u8
 https://stream9.xdevel.com/video1s975436-830/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Tingvarp.fo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/90/Logo_-_L%C3%B8gting.png" group-title="Разное" tvg-name="Tingvarp",Tingvarp
 https://play.kringvarp.fo/redirect/tingvarp/_definst_/smil:tingvarp.smil?type=m3u8
-#EXTINF:-1 tvg-id="TLCFinland.fi" tvg-logo="https://i.imgur.com/0d5hP3A.png" group-title="Разное" tvg-name="TLC Finland",TLC Finland
-https://live-fi.tvkaista.net/tlc/live.m3u8?src=freetv
 #EXTINF:-1 tvg-id="trc-santeramo" tvg-logo="https://i.imgur.com/VbYdS8P.jpg" group-title="Разное" tvg-name="TRC Santeramo",TRC Santeramo
 https://stream7.livinlive.it/trc/trc/playlist.m3u8
 #EXTINF:-1 tvg-id="trt-eba-ortaokul" tvg-logo="https://i.imgur.com/yfPTvRx.png" group-title="Разное" tvg-name="TRT EBA Ortaokul",TRT EBA Ortaokul

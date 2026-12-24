@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T12:28:42.168Z",
-  "total": 355,
+  "updatedAt": "2026-12-24T12:40:16.697Z",
+  "total": 356,
   "withArchive": 0,
   "categories": [
     {
@@ -11,12 +11,12 @@
     {
       "id": "by",
       "title": "Беларусь",
-      "count": 7
+      "count": 3
     },
     {
       "id": "entertainment",
       "title": "Развлекательные",
-      "count": 9
+      "count": 10
     },
     {
       "id": "education",
@@ -26,7 +26,7 @@
     {
       "id": "movies",
       "title": "Кино",
-      "count": 19
+      "count": 21
     },
     {
       "id": "music",
@@ -36,17 +36,17 @@
     {
       "id": "kids",
       "title": "Детские",
-      "count": 4
+      "count": 6
     },
     {
       "id": "sport",
       "title": "Спорт",
-      "count": 8
+      "count": 10
     },
     {
       "id": "other",
       "title": "Разное",
-      "count": 206
+      "count": 204
     }
   ]
 }
