@@ -1,112 +1,52 @@
 {
-  "updatedAt": "2026-12-24T12:40:16.697Z",
-  "checked": 355,
+  "updatedAt": "2026-12-25T12:24:42.181Z",
+  "checked": 356,
   "quickAlive": 347,
-  "playingFast": 345,
+  "playingFast": 347,
   "playingSlow": 0,
-  "broken": 2,
+  "broken": 0,
   "replaced": 0,
-  "added": 11,
-  "removed": 2,
-  "removedList": [
-    {
-      "name": "City Eden KinoArt",
-      "url": "https://cityeden.catcast.tv/content/38398/index.m3u8",
-      "why": "нет рабочего потока"
-    },
-    {
-      "name": "City Eden KinoDok",
-      "url": "https://cityeden.catcast.tv/content/38354/index.m3u8",
-      "why": "нет рабочего потока"
-    }
-  ],
+  "added": 5,
+  "removed": 0,
+  "removedList": [],
   "replacedList": [
     {
-      "name": "City Eden KinoArt",
-      "newUrl": "https://cityeden.catcast.tv/content/38398/index.m3u8",
+      "name": "Friday! (576p)",
+      "newUrl": "https://vod.tuva.ru/friday/index.m3u8",
       "replacedUrl": "добор для баланса категорий",
       "source": "Россия",
-      "ms": 5602
+      "ms": 2154
     },
     {
-      "name": "City Eden KinoDok",
-      "newUrl": "https://cityeden.catcast.tv/content/38354/index.m3u8",
+      "name": "Radio 1 (Russia) (720p)",
+      "newUrl": "https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8",
       "replacedUrl": "добор для баланса категорий",
       "source": "Россия",
-      "ms": 5986
+      "ms": 1465
     },
     {
-      "name": "Kinoseriya (576p)",
-      "newUrl": "https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv",
+      "name": "RTVi (576p)",
+      "newUrl": "https://shift03.isp.bg/RTVi/index.m3u8",
       "replacedUrl": "добор для баланса категорий",
       "source": "Россия",
-      "ms": 1322
+      "ms": 1756
     },
     {
-      "name": "NTV Sledstviye veli (1080p)",
-      "newUrl": "https://mhd116.iptv2022.com/x/t4hRFz1R89Q6kjp3CL3WVQ,1792610109/streaming/sledstvie_veli_hd/324/1/index.m3u8",
+      "name": "Smotrim 100% Detskoe (1080p)",
+      "newUrl": "https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8",
       "replacedUrl": "добор для баланса категорий",
       "source": "Россия",
-      "ms": 1155
+      "ms": 378
     },
     {
-      "name": "Sportivnyy (1080p)",
-      "newUrl": "https://live-3.otcnet.ru/sportivny/index.m3u8",
+      "name": "ANTENNA 70s Movies",
+      "newUrl": "https://live.antenna-tv.com/70s/index.m3u8",
       "replacedUrl": "добор для баланса категорий",
-      "source": "Россия",
-      "ms": 1561
-    },
-    {
-      "name": "Vitebsk (720p)",
-      "newUrl": "https://live.dc.beltelecom.by/vtv/vitebsk.stream/playlist.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Беларусь",
-      "ms": 1587
-    },
-    {
-      "name": "Balapan HD (1080p)",
-      "newUrl": "https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Казахстан",
-      "ms": 882
-    },
-    {
-      "name": "Balapan International (1080p)",
-      "newUrl": "https://live-3.otcnet.ru/Balapan/index.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Казахстан",
-      "ms": 1161
-    },
-    {
-      "name": "Jibek Joly HD (1080p)",
-      "newUrl": "https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Казахстан",
-      "ms": 1936
-    },
-    {
-      "name": "QazSport (480p)",
-      "newUrl": "https://qazsporttv-stream.qazcdn.com/qazsporttv/qazsporttv/playlist.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Казахстан",
-      "ms": 1030
-    },
-    {
-      "name": "Silk Way Cinema (1080p)",
-      "newUrl": "https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Казахстан",
-      "ms": 1920
+      "source": "Русскоязычные",
+      "ms": 5146
     }
   ],
   "slowList": [],
-  "brokenList": [
-    {
-      "name": "City Eden KinoArt"
-    },
-    {
-      "name": "City Eden KinoDok"
-    }
-  ],
-  "durationSec": 705
+  "brokenList": [],
+  "durationSec": 633
 }
