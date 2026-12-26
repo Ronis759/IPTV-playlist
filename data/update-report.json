@@ -1,52 +1,81 @@
 {
-  "updatedAt": "2026-12-25T12:24:42.181Z",
-  "checked": 356,
-  "quickAlive": 347,
-  "playingFast": 347,
+  "updatedAt": "2026-12-26T11:53:07.373Z",
+  "checked": 352,
+  "quickAlive": 350,
+  "playingFast": 346,
   "playingSlow": 0,
-  "broken": 0,
-  "replaced": 0,
-  "added": 5,
-  "removed": 0,
-  "removedList": [],
+  "broken": 4,
+  "replaced": 1,
+  "added": 4,
+  "removed": 3,
+  "removedList": [
+    {
+      "name": "Pro Business (720p)",
+      "url": "https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8",
+      "why": "нет рабочего потока"
+    },
+    {
+      "name": "City Eden Classic Music",
+      "url": "https://cityeden.catcast.tv/content/47400/index.m3u8",
+      "why": "нет рабочего потока"
+    },
+    {
+      "name": "Epsilon",
+      "url": "https://neon.streams.gr:8081/epsilontv/index.m3u8",
+      "why": "нет рабочего потока"
+    }
+  ],
   "replacedList": [
     {
-      "name": "Friday! (576p)",
-      "newUrl": "https://vod.tuva.ru/friday/index.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Россия",
-      "ms": 2154
+      "name": "Архыз 24",
+      "newUrl": "https://live.mediacdn.ru/sr1/arhis24/playlist.m3u8",
+      "replacedUrl": "https://live.mediacdn.ru/sr1/arhis24/playlist_hdhigh.m3u8",
+      "source": "iptv-org",
+      "ms": 1024
     },
     {
-      "name": "Radio 1 (Russia) (720p)",
-      "newUrl": "https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8",
+      "name": "City Eden Classic Music",
+      "newUrl": "https://cityeden.catcast.tv/content/47400/index.m3u8",
       "replacedUrl": "добор для баланса категорий",
       "source": "Россия",
-      "ms": 1465
+      "ms": 5827
     },
     {
-      "name": "RTVi (576p)",
-      "newUrl": "https://shift03.isp.bg/RTVi/index.m3u8",
+      "name": "Muzhskoy HD (1080p)",
+      "newUrl": "https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8",
       "replacedUrl": "добор для баланса категорий",
       "source": "Россия",
-      "ms": 1756
+      "ms": 1146
     },
     {
-      "name": "Smotrim 100% Detskoe (1080p)",
-      "newUrl": "https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Россия",
-      "ms": 378
-    },
-    {
-      "name": "ANTENNA 70s Movies",
-      "newUrl": "https://live.antenna-tv.com/70s/index.m3u8",
+      "name": "ANTENNA 80s Movies",
+      "newUrl": "https://live.antenna-tv.com/80s/index.m3u8",
       "replacedUrl": "добор для баланса категорий",
       "source": "Русскоязычные",
-      "ms": 5146
+      "ms": 2295
+    },
+    {
+      "name": "ANTENNA 2000s Movies",
+      "newUrl": "https://live.antenna-tv.com/2000s/index.m3u8",
+      "replacedUrl": "добор для баланса категорий",
+      "source": "Русскоязычные",
+      "ms": 478
     }
   ],
   "slowList": [],
-  "brokenList": [],
-  "durationSec": 633
+  "brokenList": [
+    {
+      "name": "Pro Business (720p)"
+    },
+    {
+      "name": "City Eden Classic Music"
+    },
+    {
+      "name": "Архыз 24"
+    },
+    {
+      "name": "Epsilon"
+    }
+  ],
+  "durationSec": 702
 }
