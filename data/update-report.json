@@ -1,81 +1,78 @@
 {
-  "updatedAt": "2026-12-26T11:53:07.373Z",
-  "checked": 352,
-  "quickAlive": 350,
-  "playingFast": 346,
+  "updatedAt": "2026-12-27T11:57:59.691Z",
+  "checked": 351,
+  "quickAlive": 347,
+  "playingFast": 344,
   "playingSlow": 0,
-  "broken": 4,
-  "replaced": 1,
-  "added": 4,
+  "broken": 3,
+  "replaced": 0,
+  "added": 5,
   "removed": 3,
   "removedList": [
     {
-      "name": "Pro Business (720p)",
-      "url": "https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8",
+      "name": "Pervyy Respublikanskiy (576p)",
+      "url": "https://streaming.televizor-24-tochka.ru/live/27.m3u8",
       "why": "нет рабочего потока"
     },
     {
-      "name": "City Eden Classic Music",
-      "url": "https://cityeden.catcast.tv/content/47400/index.m3u8",
+      "name": "Muzhskoy HD (1080p)",
+      "url": "https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8",
       "why": "нет рабочего потока"
     },
     {
-      "name": "Epsilon",
-      "url": "https://neon.streams.gr:8081/epsilontv/index.m3u8",
+      "name": "Соловьёв Live",
+      "url": "https://stream.smotrim.ru/hls/solovievlive/playlist.m3u8?entity=channel&id=292&sign=83652f1317ad220efe74a7606d9a7f37",
       "why": "нет рабочего потока"
     }
   ],
   "replacedList": [
     {
-      "name": "Архыз 24",
-      "newUrl": "https://live.mediacdn.ru/sr1/arhis24/playlist.m3u8",
-      "replacedUrl": "https://live.mediacdn.ru/sr1/arhis24/playlist_hdhigh.m3u8",
-      "source": "iptv-org",
-      "ms": 1024
-    },
-    {
-      "name": "City Eden Classic Music",
-      "newUrl": "https://cityeden.catcast.tv/content/47400/index.m3u8",
+      "name": "Pervyy Respublikanskiy (576p)",
+      "newUrl": "https://streaming.televizor-24-tochka.ru/live/27.m3u8",
       "replacedUrl": "добор для баланса категорий",
       "source": "Россия",
-      "ms": 5827
+      "ms": 873
     },
     {
-      "name": "Muzhskoy HD (1080p)",
-      "newUrl": "https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8",
+      "name": "Pro Business (720p)",
+      "newUrl": "https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8",
       "replacedUrl": "добор для баланса категорий",
       "source": "Россия",
-      "ms": 1146
+      "ms": 1521
     },
     {
-      "name": "ANTENNA 80s Movies",
-      "newUrl": "https://live.antenna-tv.com/80s/index.m3u8",
+      "name": "TV Centr (576p)",
+      "newUrl": "https://fs.uplink.kz/tvc/mono.m3u8?token=onlinetv",
       "replacedUrl": "добор для баланса категорий",
-      "source": "Русскоязычные",
-      "ms": 2295
+      "source": "Россия",
+      "ms": 1588
     },
     {
-      "name": "ANTENNA 2000s Movies",
-      "newUrl": "https://live.antenna-tv.com/2000s/index.m3u8",
+      "name": "QazSport (480p)",
+      "newUrl": "https://qazsporttv-stream.qazcdn.com/qazsporttv/qazsporttv/playlist.m3u8",
+      "replacedUrl": "добор для баланса категорий",
+      "source": "Казахстан",
+      "ms": 654
+    },
+    {
+      "name": "ANTENNA Action Comedy",
+      "newUrl": "https://live.antenna-tv.com/komedii-boeviki/index.m3u8",
       "replacedUrl": "добор для баланса категорий",
       "source": "Русскоязычные",
-      "ms": 478
+      "ms": 1238
     }
   ],
   "slowList": [],
   "brokenList": [
     {
-      "name": "Pro Business (720p)"
+      "name": "Pervyy Respublikanskiy (576p)"
     },
     {
-      "name": "City Eden Classic Music"
+      "name": "Muzhskoy HD (1080p)"
     },
     {
-      "name": "Архыз 24"
-    },
-    {
-      "name": "Epsilon"
+      "name": "Соловьёв Live"
     }
   ],
-  "durationSec": 702
+  "durationSec": 561
 }
