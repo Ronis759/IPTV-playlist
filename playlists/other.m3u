@@ -1,5 +1,5 @@
 #EXTM3U
-# Разное · 2026-12-27 · каналов: 201
+# Разное · 2026-12-28 · каналов: 200
 #EXTINF:-1 tvg-id="MasPerfil.ar" tvg-logo="https://i.imgur.com/3wZdPwN.png" group-title="Разное" tvg-name="+Perfil",+Perfil
 https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/perfiltv/livestream2/chunks.m3u8
 #EXTINF:-1 tvg-id="24h.es" tvg-logo="https://i.imgur.com/ZKR2jKr.png" group-title="Разное" tvg-name="24h",24h
@@ -364,8 +364,6 @@ https://stream7.livinlive.it/trc/trc/playlist.m3u8
 https://tv-e-okul01.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTKurdi.tr" tvg-logo="https://i.imgur.com/6BpymfB.png" group-title="Разное" tvg-name="TRT Kurdî",TRT Kurdî
 https://tv-trtkurdi.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="trt-m-zik" tvg-logo="https://i.imgur.com/fIVFCEd.png" group-title="Разное" tvg-name="TRT Müzik",TRT Müzik
-https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="TRTTurk.tr" tvg-logo="https://i.imgur.com/OSTOQNw.png" group-title="Разное" tvg-name="TRT Türk",TRT Türk
 https://tv-trtturk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="tsd-tv-arezzo-tele-san-domenico" tvg-logo="https://i.imgur.com/WQ8eQXc.png" group-title="Разное" tvg-name="TSD Tv Arezzo(Tele San Domenico)",TSD Tv Arezzo(Tele San Domenico)
