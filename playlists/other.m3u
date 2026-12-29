@@ -1,5 +1,5 @@
 #EXTM3U
-# Разное · 2026-12-28 · каналов: 200
+# Разное · 2026-12-29 · каналов: 199
 #EXTINF:-1 tvg-id="MasPerfil.ar" tvg-logo="https://i.imgur.com/3wZdPwN.png" group-title="Разное" tvg-name="+Perfil",+Perfil
 https://unlimited1-us.dps.live/perfiltv/perfiltv.smil/perfiltv/livestream2/chunks.m3u8
 #EXTINF:-1 tvg-id="24h.es" tvg-logo="https://i.imgur.com/ZKR2jKr.png" group-title="Разное" tvg-name="24h",24h
@@ -338,8 +338,6 @@ https://64b16f23efbee.streamlock.net/telecitypiemonte/telecitypiemonte/playlist.
 https://64b16f23efbee.streamlock.net/telecityvda/telecityvda/playlist.m3u8
 #EXTINF:-1 tvg-id="telegenova" tvg-logo="https://i.imgur.com/D6HC0So.png" group-title="Разное" tvg-name="Telegenova",Telegenova
 https://64b16f23efbee.streamlock.net/telegenova/telegenova/playlist.m3u8
-#EXTINF:-1 tvg-id="teleiblea" tvg-logo="https://i.imgur.com/n1THygZ.png" group-title="Разное" tvg-name="Teleiblea",Teleiblea
-https://64b16f23efbee.streamlock.net/teleiblea/teleiblea/playlist.m3u8
 #EXTINF:-1 tvg-id="telemajg" tvg-logo="https://i.imgur.com/9tefonp.jpg" group-title="Разное" tvg-name="TeleMajg",TeleMajg
 https://59d7d6f47d7fc.streamlock.net/telemajg/telemajg/playlist.m3u8
 #EXTINF:-1 tvg-id="telerama" tvg-logo="https://i.imgur.com/enfqUlI.jpg" group-title="Разное" tvg-name="Telerama",Telerama
