@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T13:42:30.451Z",
-  "total": 349,
+  "updatedAt": "2026-12-30T13:01:54.325Z",
+  "total": 350,
   "channels": [
     {
       "n": "+Perfil",
@@ -10,7 +10,7 @@
       "g": "Разное",
       "a": false,
       "s": "masperfil-ar",
-      "ms": 829
+      "ms": 765
     },
     {
       "n": "24h",
@@ -20,7 +20,7 @@
       "g": "Разное",
       "a": false,
       "s": "24h-es",
-      "ms": 394
+      "ms": 361
     },
     {
       "n": "360° (1080p)",
@@ -30,7 +30,7 @@
       "g": "Базовые",
       "a": false,
       "s": "360-ru-sd",
-      "ms": 1216
+      "ms": 2606
     },
     {
       "n": "360° News (1080p)",
@@ -40,7 +40,7 @@
       "g": "Базовые",
       "a": false,
       "s": "360news-ru",
-      "ms": 2780
+      "ms": 2054
     },
     {
       "n": "360° News (1080p)",
@@ -50,7 +50,7 @@
       "g": "Базовые",
       "a": false,
       "s": "360news-ru-sd",
-      "ms": 1907
+      "ms": 1895
     },
     {
       "n": "4 You Tv",
@@ -60,7 +60,7 @@
       "g": "Разное",
       "a": false,
       "s": "4-you-tv",
-      "ms": 1340
+      "ms": 1554
     },
     {
       "n": "Архыз 24",
@@ -70,7 +70,7 @@
       "g": "Разное",
       "a": false,
       "s": "arkhyz24-ru",
-      "ms": 1679
+      "ms": 2177
     },
     {
       "n": "Вести ФМ",
@@ -80,7 +80,7 @@
       "g": "Разное",
       "a": false,
       "s": "vesti-fm",
-      "ms": 1363
+      "ms": 1824
     },
     {
       "n": "ДІМ",
@@ -90,7 +90,7 @@
       "g": "Базовые",
       "a": false,
       "s": "dim-ua",
-      "ms": 1367
+      "ms": 1570
     },
     {
       "n": "Звезда",
@@ -100,7 +100,7 @@
       "g": "Базовые",
       "a": false,
       "s": "telekanalzvezda-ru",
-      "ms": 1286
+      "ms": 2632
     },
     {
       "n": "Москва 24",
@@ -110,7 +110,7 @@
       "g": "Базовые",
       "a": false,
       "s": "moskva24-ru",
-      "ms": 1541
+      "ms": 1808
     },
     {
       "n": "Наша ТВ",
@@ -120,7 +120,7 @@
       "g": "Базовые",
       "a": false,
       "s": "nasatv-mk",
-      "ms": 1567
+      "ms": 1553
     },
     {
       "n": "ABP Ananda",
@@ -130,7 +130,7 @@
       "g": "Разное",
       "a": false,
       "s": "abp-ananda-https-bengali-abplive-com",
-      "ms": 756
+      "ms": 1774
     },
     {
       "n": "ABP News",
@@ -140,7 +140,7 @@
       "g": "Базовые",
       "a": false,
       "s": "abp-news-https-abplive-com",
-      "ms": 918
+      "ms": 1865
     },
     {
       "n": "Acheloos",
@@ -150,7 +150,7 @@
       "g": "Разное",
       "a": false,
       "s": "acheloostv-gr",
-      "ms": 880
+      "ms": 1124
     },
     {
       "n": "Action Hollywood Movies",
@@ -160,7 +160,7 @@
       "g": "Кино",
       "a": false,
       "s": "action-hollywood-movies",
-      "ms": 2036
+      "ms": 3617
     },
     {
       "n": "Action24",
@@ -170,7 +170,7 @@
       "g": "Разное",
       "a": false,
       "s": "action24tv-gr",
-      "ms": 1360
+      "ms": 1564
     },
     {
       "n": "Aist Global",
@@ -180,7 +180,7 @@
       "g": "Разное",
       "a": false,
       "s": "aistglobaltv-mn",
-      "ms": 2143
+      "ms": 2493
     },
     {
       "n": "Al Arabiya العربية",
@@ -190,7 +190,7 @@
       "g": "Разное",
       "a": false,
       "s": "alarabiya-ae",
-      "ms": 308
+      "ms": 250
     },
     {
       "n": "Al Jazeera",
@@ -200,7 +200,7 @@
       "g": "Разное",
       "a": false,
       "s": "aljazeeraenglish-qa",
-      "ms": 435
+      "ms": 632
     },
     {
       "n": "Al Jazeera 2",
@@ -210,7 +210,7 @@
       "g": "Разное",
       "a": false,
       "s": "aljazeerachannel2-qa",
-      "ms": 422
+      "ms": 178
     },
     {
       "n": "Al Jazeera العربية",
@@ -220,7 +220,7 @@
       "g": "Разное",
       "a": false,
       "s": "aljazeerachannel-qa",
-      "ms": 372
+      "ms": 502
     },
     {
       "n": "Alpauno",
@@ -230,7 +230,7 @@
       "g": "Разное",
       "a": false,
       "s": "alpauno",
-      "ms": 687
+      "ms": 801
     },
     {
       "n": "Antenna 2 Bergamo",
@@ -240,7 +240,7 @@
       "g": "Разное",
       "a": false,
       "s": "antenna-2-bergamo",
-      "ms": 620
+      "ms": 820
     },
     {
       "n": "ANTENNA 2000s Movies",
@@ -250,7 +250,7 @@
       "g": "Кино",
       "a": false,
       "s": "antenna2000smovies-ru-hd",
-      "ms": 2106
+      "ms": 1908
     },
     {
       "n": "ANTENNA 70s Movies",
@@ -260,7 +260,7 @@
       "g": "Кино",
       "a": false,
       "s": "antenna70smovies-ru-hd",
-      "ms": 3867
+      "ms": 952
     },
     {
       "n": "ANTENNA 80s Movies",
@@ -270,7 +270,7 @@
       "g": "Кино",
       "a": false,
       "s": "antenna80smovies-ru-hd",
-      "ms": 2335
+      "ms": 484
     },
     {
       "n": "ANTENNA Action Comedy",
@@ -280,7 +280,27 @@
       "g": "Развлекательные",
       "a": false,
       "s": "antennaactioncomedy-ru-hd",
-      "ms": 4283
+      "ms": 2176
+    },
+    {
+      "n": "ANTENNA Cartoons",
+      "u": "https://live.antenna-tv.com/multfilmy/index.m3u8",
+      "l": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/multfilmy/picon.png",
+      "c": "kids",
+      "g": "Детские",
+      "a": false,
+      "s": "antennacartoons-ru-hd",
+      "ms": 4717
+    },
+    {
+      "n": "ANTENNA Comedy",
+      "u": "https://live.antenna-tv.com/komedii/index.m3u8",
+      "l": "https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/komedii/picon.png",
+      "c": "entertainment",
+      "g": "Развлекательные",
+      "a": false,
+      "s": "antennacomedy-ru-hd",
+      "ms": 4432
     },
     {
       "n": "ANTENNA Disaster Movies",
@@ -290,7 +310,7 @@
       "g": "Кино",
       "a": false,
       "s": "antennadisastermovies-ru-hd",
-      "ms": 2226
+      "ms": 574
     },
     {
       "n": "ANTENNA German Cinema",
@@ -300,7 +320,7 @@
       "g": "Кино",
       "a": false,
       "s": "antennagermancinema-ru-hd",
-      "ms": 5705
+      "ms": 1215
     },
     {
       "n": "Arte Network Orler",
@@ -310,7 +330,7 @@
       "g": "Разное",
       "a": false,
       "s": "arte-network-orler",
-      "ms": 1118
+      "ms": 1368
     },
     {
       "n": "Astrahan.Ru Sport (720p)",
@@ -320,7 +340,7 @@
       "g": "Спорт",
       "a": false,
       "s": "astrahanrusport-ru-sd",
-      "ms": 1214
+      "ms": 1327
     },
     {
       "n": "Auto TV (720p)",
@@ -330,7 +350,7 @@
       "g": "Разное",
       "a": false,
       "s": "auto-tv-720p",
-      "ms": 787
+      "ms": 1899
     },
     {
       "n": "Balapan HD (1080p)",
@@ -340,7 +360,7 @@
       "g": "Детские",
       "a": false,
       "s": "balapan-kz-hd",
-      "ms": 1946
+      "ms": 2257
     },
     {
       "n": "Balapan International (1080p)",
@@ -350,7 +370,7 @@
       "g": "Детские",
       "a": false,
       "s": "balapaninternational-kz-sd",
-      "ms": 1420
+      "ms": 1612
     },
     {
       "n": "Bantan",
@@ -360,7 +380,7 @@
       "g": "Разное",
       "a": false,
       "s": "bantan",
-      "ms": 2349
+      "ms": 2285
     },
     {
       "n": "BeJoy.Kids",
@@ -370,7 +390,7 @@
       "g": "Детские",
       "a": false,
       "s": "bejoykids-it",
-      "ms": 900
+      "ms": 1146
     },
     {
       "n": "Belarus-4 Gomel (1080p)",
@@ -380,7 +400,7 @@
       "g": "Беларусь",
       "a": false,
       "s": "belarus4-by-gomel",
-      "ms": 1914
+      "ms": 2284
     },
     {
       "n": "Bella e Monella TV",
@@ -390,7 +410,7 @@
       "g": "Разное",
       "a": false,
       "s": "bella-e-monella-tv",
-      "ms": 738
+      "ms": 823
     },
     {
       "n": "Bergamo Tv",
@@ -400,7 +420,7 @@
       "g": "Разное",
       "a": false,
       "s": "bergamo-tv",
-      "ms": 1333
+      "ms": 1351
     },
     {
       "n": "Best TV",
@@ -410,7 +430,7 @@
       "g": "Разное",
       "a": false,
       "s": "besttv-gr",
-      "ms": 1134
+      "ms": 1275
     },
     {
       "n": "Bloomberg",
@@ -420,7 +440,7 @@
       "g": "Разное",
       "a": false,
       "s": "bloombergtelevision-us",
-      "ms": 394
+      "ms": 243
     },
     {
       "n": "Bloomberg TV",
@@ -430,7 +450,7 @@
       "g": "Разное",
       "a": false,
       "s": "bloombergtveurope-uk",
-      "ms": 298
+      "ms": 169
     },
     {
       "n": "BR Nord Ⓖ",
@@ -440,7 +460,7 @@
       "g": "Разное",
       "a": false,
       "s": "brfernsehennord-de",
-      "ms": 1130
+      "ms": 1534
     },
     {
       "n": "BR Süd Ⓖ",
@@ -450,7 +470,7 @@
       "g": "Разное",
       "a": false,
       "s": "brfernsehensud-de",
-      "ms": 424
+      "ms": 523
     },
     {
       "n": "Budapest Európa TV",
@@ -460,7 +480,7 @@
       "g": "Разное",
       "a": false,
       "s": "budapest-eur-pa-tv",
-      "ms": 2180
+      "ms": 2343
     },
     {
       "n": "Cafe Tv 24",
@@ -470,7 +490,7 @@
       "g": "Разное",
       "a": false,
       "s": "cafe-tv-24",
-      "ms": 725
+      "ms": 891
     },
     {
       "n": "Calabria tv",
@@ -480,7 +500,7 @@
       "g": "Разное",
       "a": false,
       "s": "calabria-tv",
-      "ms": 743
+      "ms": 845
     },
     {
       "n": "Canale 2",
@@ -490,7 +510,7 @@
       "g": "Разное",
       "a": false,
       "s": "canale-2",
-      "ms": 620
+      "ms": 758
     },
     {
       "n": "Canale 8 Campania",
@@ -500,7 +520,7 @@
       "g": "Разное",
       "a": false,
       "s": "canale-8-campania",
-      "ms": 726
+      "ms": 862
     },
     {
       "n": "Carousel (1080p)",
@@ -510,7 +530,7 @@
       "g": "Детские",
       "a": false,
       "s": "carousel-ru-sd",
-      "ms": 1858
+      "ms": 1647
     },
     {
       "n": "CBS News",
@@ -520,7 +540,7 @@
       "g": "Базовые",
       "a": false,
       "s": "cbsnews-us",
-      "ms": 403
+      "ms": 883
     },
     {
       "n": "Cheddar",
@@ -530,7 +550,7 @@
       "g": "Разное",
       "a": false,
       "s": "cheddar-us",
-      "ms": 141
+      "ms": 290
     },
     {
       "n": "Cinema (Russia) (1080p)",
@@ -540,7 +560,7 @@
       "g": "Кино",
       "a": false,
       "s": "cinema-ru-sd",
-      "ms": 3080
+      "ms": 2952
     },
     {
       "n": "Cittaceleste Tv",
@@ -550,7 +570,7 @@
       "g": "Разное",
       "a": false,
       "s": "cittaceleste-tv",
-      "ms": 518
+      "ms": 481
     },
     {
       "n": "City Eden Classic Music",
@@ -560,7 +580,7 @@
       "g": "Музыка",
       "a": false,
       "s": "cityedenclassicmusic-ru-hd",
-      "ms": 795
+      "ms": 858
     },
     {
       "n": "City Eden KinoAction",
@@ -570,7 +590,7 @@
       "g": "Кино",
       "a": false,
       "s": "cityedenkinoaction-ru-hd",
-      "ms": 1245
+      "ms": 858
     },
     {
       "n": "City Eden KinoDetektiv",
@@ -580,7 +600,7 @@
       "g": "Кино",
       "a": false,
       "s": "cityedenkinodetektiv-ru-hd",
-      "ms": 1583
+      "ms": 607
     },
     {
       "n": "City Eden KinoKlassika",
@@ -590,7 +610,7 @@
       "g": "Кино",
       "a": false,
       "s": "cityedenkinoklassika-ru-hd",
-      "ms": 1834
+      "ms": 369
     },
     {
       "n": "City Eden KinoMistika",
@@ -600,7 +620,7 @@
       "g": "Кино",
       "a": false,
       "s": "cityedenkinomistika-ru-hd",
-      "ms": 1391
+      "ms": 250
     },
     {
       "n": "CNBC MGL",
@@ -610,7 +630,7 @@
       "g": "Разное",
       "a": false,
       "s": "cnbc-mgl",
-      "ms": 2065
+      "ms": 2396
     },
     {
       "n": "Company Tv",
@@ -620,7 +640,7 @@
       "g": "Разное",
       "a": false,
       "s": "company-tv",
-      "ms": 757
+      "ms": 924
     },
     {
       "n": "Cremona 1",
@@ -630,7 +650,7 @@
       "g": "Разное",
       "a": false,
       "s": "cremona-1",
-      "ms": 897
+      "ms": 734
     },
     {
       "n": "Current Time TV (1080p)",
@@ -640,7 +660,7 @@
       "g": "Базовые",
       "a": false,
       "s": "currenttimetv-cz-sd",
-      "ms": 1070
+      "ms": 877
     },
     {
       "n": "Cusano Italia Tv",
@@ -650,7 +670,7 @@
       "g": "Разное",
       "a": false,
       "s": "cusano-italia-tv",
-      "ms": 1916
+      "ms": 2366
     },
     {
       "n": "Dance TV",
@@ -660,7 +680,7 @@
       "g": "Разное",
       "a": false,
       "s": "dance-tv",
-      "ms": 1862
+      "ms": 1309
     },
     {
       "n": "Deluxe 139",
@@ -670,7 +690,7 @@
       "g": "Разное",
       "a": false,
       "s": "deluxe-139",
-      "ms": 853
+      "ms": 861
     },
     {
       "n": "DELUXE MUSIC RAP",
@@ -680,7 +700,7 @@
       "g": "Музыка",
       "a": false,
       "s": "deluxemusicrap-de",
-      "ms": 697
+      "ms": 748
     },
     {
       "n": "Discovery Channel",
@@ -690,7 +710,7 @@
       "g": "Познавательные",
       "a": false,
       "s": "discovery-channel-it",
-      "ms": 439
+      "ms": 405
     },
     {
       "n": "Dorama (576p)",
@@ -700,7 +720,7 @@
       "g": "Кино",
       "a": false,
       "s": "dorama-ru-sd",
-      "ms": 2257
+      "ms": 829
     },
     {
       "n": "Dorama (576p)",
@@ -710,7 +730,7 @@
       "g": "Кино",
       "a": false,
       "s": "dorama-ru-sd",
-      "ms": 1417
+      "ms": 1284
     },
     {
       "n": "Drybar Comedy",
@@ -720,7 +740,7 @@
       "g": "Развлекательные",
       "a": false,
       "s": "drybarcomedy-us",
-      "ms": 290
+      "ms": 277
     },
     {
       "n": "DW",
@@ -730,7 +750,7 @@
       "g": "Разное",
       "a": false,
       "s": "dwenglish-de",
-      "ms": 336
+      "ms": 294
     },
     {
       "n": "DW Español Ⓢ",
@@ -740,7 +760,7 @@
       "g": "Базовые",
       "a": false,
       "s": "dwespanol-de",
-      "ms": 84
+      "ms": 37
     },
     {
       "n": "Easy Tv Canale 190",
@@ -750,7 +770,7 @@
       "g": "Разное",
       "a": false,
       "s": "easy-tv-canale-190",
-      "ms": 967
+      "ms": 1057
     },
     {
       "n": "El País",
@@ -760,7 +780,7 @@
       "g": "Разное",
       "a": false,
       "s": "elpaistv-es",
-      "ms": 692
+      "ms": 950
     },
     {
       "n": "Enjoy Television",
@@ -770,7 +790,7 @@
       "g": "Разное",
       "a": false,
       "s": "enjoy-television",
-      "ms": 659
+      "ms": 803
     },
     {
       "n": "Esperia Tv",
@@ -780,7 +800,7 @@
       "g": "Разное",
       "a": false,
       "s": "esperia-tv",
-      "ms": 368
+      "ms": 413
     },
     {
       "n": "Estrella TV",
@@ -790,7 +810,7 @@
       "g": "Разное",
       "a": false,
       "s": "estrellatv-mx",
-      "ms": 576
+      "ms": 683
     },
     {
       "n": "Euro Tv",
@@ -800,7 +820,7 @@
       "g": "Разное",
       "a": false,
       "s": "euro-tv",
-      "ms": 702
+      "ms": 851
     },
     {
       "n": "Euronews Russian (1080p)",
@@ -810,7 +830,7 @@
       "g": "Базовые",
       "a": false,
       "s": "euronewsrussian-fr-sd",
-      "ms": 2371
+      "ms": 2964
     },
     {
       "n": "Euronews Russian (720p)",
@@ -820,7 +840,7 @@
       "g": "Базовые",
       "a": false,
       "s": "euronewsrussian-fr-sd",
-      "ms": 915
+      "ms": 883
     },
     {
       "n": "Eurosport 1 Russia (1080p)",
@@ -830,7 +850,7 @@
       "g": "Спорт",
       "a": false,
       "s": "eurosport1-fr-russia",
-      "ms": 2178
+      "ms": 2338
     },
     {
       "n": "Eurosport 2 Russia (1080p)",
@@ -840,7 +860,7 @@
       "g": "Спорт",
       "a": false,
       "s": "eurosport2-fr-russia",
-      "ms": 819
+      "ms": 878
     },
     {
       "n": "Extra Tv",
@@ -850,7 +870,7 @@
       "g": "Разное",
       "a": false,
       "s": "extra-tv",
-      "ms": 1222
+      "ms": 1209
     },
     {
       "n": "Fano Tv",
@@ -860,7 +880,7 @@
       "g": "Разное",
       "a": false,
       "s": "fano-tv",
-      "ms": 898
+      "ms": 1161
     },
     {
       "n": "FehérvárTV",
@@ -870,7 +890,7 @@
       "g": "Разное",
       "a": false,
       "s": "feh-rv-rtv",
-      "ms": 2171
+      "ms": 2075
     },
     {
       "n": "Food Network",
@@ -880,7 +900,7 @@
       "g": "Разное",
       "a": false,
       "s": "food-network-it",
-      "ms": 550
+      "ms": 454
     },
     {
       "n": "France 24 Español",
@@ -890,7 +910,7 @@
       "g": "Базовые",
       "a": false,
       "s": "france24espanol-fr",
-      "ms": 666
+      "ms": 266
     },
     {
       "n": "Friday! (576p)",
@@ -900,7 +920,7 @@
       "g": "Развлекательные",
       "a": false,
       "s": "friday-ru-sd",
-      "ms": 1690
+      "ms": 2133
     },
     {
       "n": "Gambero Rosso",
@@ -910,7 +930,7 @@
       "g": "Разное",
       "a": false,
       "s": "gamberorosso-it",
-      "ms": 758
+      "ms": 667
     },
     {
       "n": "Giallo",
@@ -920,7 +940,7 @@
       "g": "Разное",
       "a": false,
       "s": "giallo-tv-it",
-      "ms": 333
+      "ms": 642
     },
     {
       "n": "Giornale Radio Tv",
@@ -930,7 +950,7 @@
       "g": "Музыка",
       "a": false,
       "s": "giornale-radio-tv",
-      "ms": 625
+      "ms": 757
     },
     {
       "n": "Glazami Turista (576i)",
@@ -940,7 +960,7 @@
       "g": "Познавательные",
       "a": false,
       "s": "glazamiturista-ru-sd",
-      "ms": 3004
+      "ms": 2680
     },
     {
       "n": "Globo Tv",
@@ -950,7 +970,7 @@
       "g": "Разное",
       "a": false,
       "s": "globo-tv",
-      "ms": 666
+      "ms": 799
     },
     {
       "n": "Gnomi",
@@ -960,7 +980,7 @@
       "g": "Разное",
       "a": false,
       "s": "gnomitv-gr",
-      "ms": 849
+      "ms": 1101
     },
     {
       "n": "GRP Televisione",
@@ -970,7 +990,7 @@
       "g": "Разное",
       "a": false,
       "s": "grp-televisione",
-      "ms": 1829
+      "ms": 1858
     },
     {
       "n": "Gulli Girl (720p)",
@@ -980,7 +1000,7 @@
       "g": "Детские",
       "a": false,
       "s": "gulligirl-ru-sd",
-      "ms": 2782
+      "ms": 2638
     },
     {
       "n": "Gyöngyös TV",
@@ -990,7 +1010,7 @@
       "g": "Разное",
       "a": false,
       "s": "gyongyositv-hu",
-      "ms": 1991
+      "ms": 2760
     },
     {
       "n": "Handicap TV",
@@ -1000,7 +1020,7 @@
       "g": "Разное",
       "a": false,
       "s": "handicaptv-fr",
-      "ms": 1333
+      "ms": 1855
     },
     {
       "n": "Héviz TV",
@@ -1010,7 +1030,7 @@
       "g": "Разное",
       "a": false,
       "s": "h-viz-tv",
-      "ms": 745
+      "ms": 846
     },
     {
       "n": "High TV",
@@ -1020,7 +1040,7 @@
       "g": "Разное",
       "a": false,
       "s": "hightv-gr",
-      "ms": 1087
+      "ms": 1380
     },
     {
       "n": "Hirshabelle TV",
@@ -1030,7 +1050,7 @@
       "g": "Разное",
       "a": false,
       "s": "hirshabelle-tv",
-      "ms": 1339
+      "ms": 1482
     },
     {
       "n": "Horoshee Kino (720p)",
@@ -1040,7 +1060,7 @@
       "g": "Кино",
       "a": false,
       "s": "horosheekino-ru-sd",
-      "ms": 1852
+      "ms": 2775
     },
     {
       "n": "HR Ⓖ",
@@ -1050,7 +1070,7 @@
       "g": "Разное",
       "a": false,
       "s": "hrfernsehen-de",
-      "ms": 1053
+      "ms": 1229
     },
     {
       "n": "Icaro Tv Rimini",
@@ -1060,7 +1080,7 @@
       "g": "Разное",
       "a": false,
       "s": "icaro-tv-rimini",
-      "ms": 614
+      "ms": 931
     },
     {
       "n": "ICI Montreal",
@@ -1070,7 +1090,7 @@
       "g": "Разное",
       "a": false,
       "s": "cbftdt-ca",
-      "ms": 227
+      "ms": 240
     },
     {
       "n": "ICI Télé HD Ⓖ",
@@ -1080,7 +1100,7 @@
       "g": "Разное",
       "a": false,
       "s": "ici-t-l-hd",
-      "ms": 355
+      "ms": 94
     },
     {
       "n": "Ionian Channel",
@@ -1090,7 +1110,7 @@
       "g": "Разное",
       "a": false,
       "s": "ioniantv-gr",
-      "ms": 2262
+      "ms": 2004
     },
     {
       "n": "Istoki (1080p)",
@@ -1100,7 +1120,7 @@
       "g": "Познавательные",
       "a": false,
       "s": "istoki-ru-sd",
-      "ms": 1703
+      "ms": 1658
     },
     {
       "n": "Jibek Joly HD (1080p)",
@@ -1110,7 +1130,7 @@
       "g": "Базовые",
       "a": false,
       "s": "jibekjoly-kz-hd",
-      "ms": 2905
+      "ms": 3226
     },
     {
       "n": "Kanizsa TV",
@@ -1120,7 +1140,7 @@
       "g": "Разное",
       "a": false,
       "s": "kanizsa-tv",
-      "ms": 1968
+      "ms": 2078
     },
     {
       "n": "KBC TV",
@@ -1130,7 +1150,7 @@
       "g": "Разное",
       "a": false,
       "s": "kbctv-kr",
-      "ms": 2868
+      "ms": 3377
     },
     {
       "n": "KiKa Ⓖ",
@@ -1140,7 +1160,7 @@
       "g": "Разное",
       "a": false,
       "s": "kika-de",
-      "ms": 1156
+      "ms": 1406
     },
     {
       "n": "Kinoseriya (576p)",
@@ -1150,7 +1170,7 @@
       "g": "Кино",
       "a": false,
       "s": "kinoseriya-ru-sd",
-      "ms": 329
+      "ms": 363
     },
     {
       "n": "Klasik",
@@ -1160,7 +1180,7 @@
       "g": "Разное",
       "a": false,
       "s": "klasik",
-      "ms": 1939
+      "ms": 1575
     },
     {
       "n": "Kriti TV",
@@ -1170,7 +1190,7 @@
       "g": "Разное",
       "a": false,
       "s": "krititv-gr",
-      "ms": 1226
+      "ms": 1361
     },
     {
       "n": "Kuban 24 SD",
@@ -1180,7 +1200,7 @@
       "g": "Базовые",
       "a": false,
       "s": "kuban24-ru-sd",
-      "ms": 1667
+      "ms": 2036
     },
     {
       "n": "KVF Sjónvarp",
@@ -1190,7 +1210,7 @@
       "g": "Разное",
       "a": false,
       "s": "kvfsjonvarp-fo",
-      "ms": 962
+      "ms": 1389
     },
     {
       "n": "La Tenda Tv",
@@ -1200,7 +1220,7 @@
       "g": "Разное",
       "a": false,
       "s": "la-tenda-tv",
-      "ms": 657
+      "ms": 621
     },
     {
       "n": "La tr3 Marsala",
@@ -1210,7 +1230,7 @@
       "g": "Разное",
       "a": false,
       "s": "la-tr3-marsala",
-      "ms": 1111
+      "ms": 1471
     },
     {
       "n": "Lab Tv",
@@ -1220,7 +1240,7 @@
       "g": "Разное",
       "a": false,
       "s": "lab-tv",
-      "ms": 393
+      "ms": 420
     },
     {
       "n": "LaC News 24",
@@ -1230,7 +1250,7 @@
       "g": "Базовые",
       "a": false,
       "s": "lac-news-24",
-      "ms": 1026
+      "ms": 1212
     },
     {
       "n": "LaC Tv Calabria",
@@ -1240,7 +1260,7 @@
       "g": "Разное",
       "a": false,
       "s": "lac-tv-calabria",
-      "ms": 1123
+      "ms": 1234
     },
     {
       "n": "Life TV Europe",
@@ -1250,7 +1270,7 @@
       "g": "Разное",
       "a": false,
       "s": "lifetveurope-ee",
-      "ms": 1523
+      "ms": 1424
     },
     {
       "n": "Lira Tv",
@@ -1260,7 +1280,7 @@
       "g": "Разное",
       "a": false,
       "s": "lira-tv",
-      "ms": 1069
+      "ms": 1425
     },
     {
       "n": "Made in BO",
@@ -1270,7 +1290,7 @@
       "g": "Разное",
       "a": false,
       "s": "made-in-bo",
-      "ms": 928
+      "ms": 855
     },
     {
       "n": "MAN-GA",
@@ -1280,7 +1300,7 @@
       "g": "Разное",
       "a": false,
       "s": "manga-it",
-      "ms": 1467
+      "ms": 1677
     },
     {
       "n": "Maria Vision",
@@ -1290,7 +1310,7 @@
       "g": "Разное",
       "a": false,
       "s": "maria-vision",
-      "ms": 237
+      "ms": 347
     },
     {
       "n": "Markíza",
@@ -1300,7 +1320,7 @@
       "g": "Разное",
       "a": false,
       "s": "markiza-sk",
-      "ms": 1429
+      "ms": 1542
     },
     {
       "n": "MBC Masr 1",
@@ -1310,7 +1330,7 @@
       "g": "Разное",
       "a": false,
       "s": "mbcmasr1-eg",
-      "ms": 681
+      "ms": 250
     },
     {
       "n": "MBSニュース",
@@ -1320,7 +1340,7 @@
       "g": "Разное",
       "a": false,
       "s": "rch-115",
-      "ms": 417
+      "ms": 384
     },
     {
       "n": "Mediaset Italia - America",
@@ -1330,7 +1350,7 @@
       "g": "Разное",
       "a": false,
       "s": "mediaset-italia-america-it",
-      "ms": 271
+      "ms": 196
     },
     {
       "n": "Mediaset Italia - Australia e Asia",
@@ -1340,7 +1360,7 @@
       "g": "Разное",
       "a": false,
       "s": "mediaset-italia-australia-e-asia-it",
-      "ms": 280
+      "ms": 333
     },
     {
       "n": "Mediaset Italia - Europa e Africa",
@@ -1350,7 +1370,7 @@
       "g": "Разное",
       "a": false,
       "s": "mediaset-italia-europa-e-africa-it",
-      "ms": 267
+      "ms": 452
     },
     {
       "n": "México Travel TV",
@@ -1360,7 +1380,7 @@
       "g": "Познавательные",
       "a": false,
       "s": "mexicotraveltv-mx",
-      "ms": 434
+      "ms": 499
     },
     {
       "n": "MMA-TV.com (1080p)",
@@ -1370,7 +1390,7 @@
       "g": "Спорт",
       "a": false,
       "s": "mmatvcom-ru-sd",
-      "ms": 873
+      "ms": 1034
     },
     {
       "n": "MMA-TV.com (1080p)",
@@ -1380,7 +1400,7 @@
       "g": "Спорт",
       "a": false,
       "s": "mmatvcom-ru-sd",
-      "ms": 1761
+      "ms": 2153
     },
     {
       "n": "MNB Гэр бүл",
@@ -1390,7 +1410,7 @@
       "g": "Разное",
       "a": false,
       "s": "mnb-ger-b-l",
-      "ms": 2735
+      "ms": 1698
     },
     {
       "n": "MNB Монголын Мэдээ",
@@ -1400,7 +1420,7 @@
       "g": "Разное",
       "a": false,
       "s": "mnbmongoliinmedee-mn",
-      "ms": 1770
+      "ms": 1754
     },
     {
       "n": "Mongolian Plus1",
@@ -1410,7 +1430,7 @@
       "g": "Базовые",
       "a": false,
       "s": "volplus-mn",
-      "ms": 2722
+      "ms": 2829
     },
     {
       "n": "Motori Tv",
@@ -1420,7 +1440,7 @@
       "g": "Разное",
       "a": false,
       "s": "motori-tv",
-      "ms": 724
+      "ms": 791
     },
     {
       "n": "MTV Lebanon",
@@ -1430,7 +1450,7 @@
       "g": "Музыка",
       "a": false,
       "s": "mtv-lb",
-      "ms": 193
+      "ms": 508
     },
     {
       "n": "Muz Soyuz (576p)",
@@ -1440,7 +1460,7 @@
       "g": "Музыка",
       "a": false,
       "s": "muzsoyuz-ru-sd",
-      "ms": 803
+      "ms": 1026
     },
     {
       "n": "Muzhskoy HD (1080p)",
@@ -1450,7 +1470,7 @@
       "g": "Развлекательные",
       "a": false,
       "s": "muzhskoy-ru-hd",
-      "ms": 1188
+      "ms": 2069
     },
     {
       "n": "Muzyka 1",
@@ -1460,7 +1480,7 @@
       "g": "Музыка",
       "a": false,
       "s": "muzyka1-ru-international",
-      "ms": 687
+      "ms": 813
     },
     {
       "n": "Muzyka Kino",
@@ -1470,7 +1490,7 @@
       "g": "Музыка",
       "a": false,
       "s": "muzykakino-ru-international",
-      "ms": 512
+      "ms": 618
     },
     {
       "n": "Muzyka Pervogo (1080p)",
@@ -1480,7 +1500,7 @@
       "g": "Музыка",
       "a": false,
       "s": "muzykapervogo-ru-sd",
-      "ms": 2664
+      "ms": 2694
     },
     {
       "n": "När-TV Ⓢ",
@@ -1490,7 +1510,7 @@
       "g": "Разное",
       "a": false,
       "s": "nartv-fi",
-      "ms": 1567
+      "ms": 1527
     },
     {
       "n": "NBC News",
@@ -1500,7 +1520,7 @@
       "g": "Базовые",
       "a": false,
       "s": "nbcnewsnow-us",
-      "ms": 559
+      "ms": 418
     },
     {
       "n": "NDR Hamburg Ⓖ",
@@ -1510,7 +1530,7 @@
       "g": "Разное",
       "a": false,
       "s": "ndrfernsehenhamburg-de",
-      "ms": 1013
+      "ms": 1321
     },
     {
       "n": "NDR Mecklenburg-Vorpommern Ⓖ",
@@ -1520,7 +1540,7 @@
       "g": "Разное",
       "a": false,
       "s": "ndrfernsehenmecklenburgvorpommern-de",
-      "ms": 347
+      "ms": 444
     },
     {
       "n": "NDR Niedersachsen Ⓖ",
@@ -1530,7 +1550,7 @@
       "g": "Разное",
       "a": false,
       "s": "ndrfernsehenniedersachsen-de",
-      "ms": 346
+      "ms": 441
     },
     {
       "n": "NDR Schleswig-Holstein Ⓖ",
@@ -1540,7 +1560,7 @@
       "g": "Разное",
       "a": false,
       "s": "ndrfernsehenschleswigholstein-de",
-      "ms": 347
+      "ms": 701
     },
     {
       "n": "NDTV Profit",
@@ -1550,7 +1570,7 @@
       "g": "Разное",
       "a": false,
       "s": "ndtvprofit-com",
-      "ms": 374
+      "ms": 850
     },
     {
       "n": "Newsmax TV",
@@ -1560,7 +1580,7 @@
       "g": "Разное",
       "a": false,
       "s": "newsmax-us",
-      "ms": 116
+      "ms": 153
     },
     {
       "n": "Nizhniy Novgorod 24 (1080p)",
@@ -1570,7 +1590,7 @@
       "g": "Базовые",
       "a": false,
       "s": "nizhniynovgorod24-ru-sd",
-      "ms": 1300
+      "ms": 1754
     },
     {
       "n": "NR SR",
@@ -1580,7 +1600,7 @@
       "g": "Разное",
       "a": false,
       "s": "nr-sr",
-      "ms": 1556
+      "ms": 1716
     },
     {
       "n": "NTI Canale 271",
@@ -1590,7 +1610,7 @@
       "g": "Разное",
       "a": false,
       "s": "nti-canale-271",
-      "ms": 2226
+      "ms": 2299
     },
     {
       "n": "NTK 21",
@@ -1600,7 +1620,7 @@
       "g": "Базовые",
       "a": false,
       "s": "ntk21-ru-hd",
-      "ms": 1658
+      "ms": 1932
     },
     {
       "n": "NTV Sledstviye veli (1080p)",
@@ -1610,7 +1630,7 @@
       "g": "Развлекательные",
       "a": false,
       "s": "ntvsledstviyeveli-ru-sd",
-      "ms": 2423
+      "ms": 2097
     },
     {
       "n": "Óčko Expres Ⓢ",
@@ -1620,7 +1640,7 @@
       "g": "Разное",
       "a": false,
       "s": "ockoexpres-cz",
-      "ms": 1376
+      "ms": 1552
     },
     {
       "n": "Óčko Ⓢ",
@@ -1630,7 +1650,7 @@
       "g": "Разное",
       "a": false,
       "s": "ocko-cz",
-      "ms": 753
+      "ms": 936
     },
     {
       "n": "Óčko Star Ⓢ",
@@ -1640,7 +1660,7 @@
       "g": "Разное",
       "a": false,
       "s": "ockostar-cz",
-      "ms": 593
+      "ms": 732
     },
     {
       "n": "oe24",
@@ -1650,7 +1670,7 @@
       "g": "Разное",
       "a": false,
       "s": "oe24tv-at",
-      "ms": 3234
+      "ms": 3282
     },
     {
       "n": "Ohotnik i rybolov (576i)",
@@ -1660,7 +1680,7 @@
       "g": "Познавательные",
       "a": false,
       "s": "ohotnikirybolov-ru-sd",
-      "ms": 778
+      "ms": 829
     },
     {
       "n": "Okhota i rybalka (1080p)",
@@ -1670,7 +1690,7 @@
       "g": "Познавательные",
       "a": false,
       "s": "okhotairybalka-ru-sd",
-      "ms": 768
+      "ms": 820
     },
     {
       "n": "Omroep Flevoland Ⓢ",
@@ -1680,7 +1700,7 @@
       "g": "Разное",
       "a": false,
       "s": "omroepflevolandtv-nl",
-      "ms": 359
+      "ms": 484
     },
     {
       "n": "Omroep Gelderland",
@@ -1690,7 +1710,7 @@
       "g": "Разное",
       "a": false,
       "s": "omroepgelderlandtv-nl",
-      "ms": 329
+      "ms": 341
     },
     {
       "n": "Omroep West",
@@ -1700,7 +1720,7 @@
       "g": "Разное",
       "a": false,
       "s": "omroepwesttv-nl",
-      "ms": 275
+      "ms": 564
     },
     {
       "n": "Omrop Fryslân",
@@ -1710,7 +1730,7 @@
       "g": "Разное",
       "a": false,
       "s": "omropfryslantv-nl",
-      "ms": 392
+      "ms": 614
     },
     {
       "n": "Onda Novara Tv",
@@ -1720,7 +1740,7 @@
       "g": "Разное",
       "a": false,
       "s": "onda-novara-tv",
-      "ms": 928
+      "ms": 1031
     },
     {
       "n": "Onda Tv Sicilia",
@@ -1730,7 +1750,7 @@
       "g": "Разное",
       "a": false,
       "s": "onda-tv-sicilia",
-      "ms": 752
+      "ms": 850
     },
     {
       "n": "Orler Tv",
@@ -1740,7 +1760,7 @@
       "g": "Разное",
       "a": false,
       "s": "orler-tv",
-      "ms": 1001
+      "ms": 1168
     },
     {
       "n": "Otkritiy mir. Zdorove (576p)",
@@ -1750,7 +1770,7 @@
       "g": "Познавательные",
       "a": false,
       "s": "otkritiymirzdorove-ru-sd",
-      "ms": 1107
+      "ms": 1347
     },
     {
       "n": "OTV-Prim (720p)",
@@ -1760,7 +1780,7 @@
       "g": "Базовые",
       "a": false,
       "s": "otvprim-ru-sd",
-      "ms": 1771
+      "ms": 1228
     },
     {
       "n": "Oxygen Music",
@@ -1770,7 +1790,7 @@
       "g": "Музыка",
       "a": false,
       "s": "oxygen-music",
-      "ms": 1396
+      "ms": 1507
     },
     {
       "n": "Padre Pio Tv",
@@ -1780,7 +1800,7 @@
       "g": "Разное",
       "a": false,
       "s": "padre-pio-tv",
-      "ms": 700
+      "ms": 868
     },
     {
       "n": "Parole di Vita",
@@ -1790,7 +1810,7 @@
       "g": "Разное",
       "a": false,
       "s": "parole-di-vita",
-      "ms": 884
+      "ms": 1071
     },
     {
       "n": "Partenope Tv",
@@ -1800,7 +1820,7 @@
       "g": "Разное",
       "a": false,
       "s": "partenope-tv",
-      "ms": 939
+      "ms": 998
     },
     {
       "n": "Pella",
@@ -1810,7 +1830,7 @@
       "g": "Разное",
       "a": false,
       "s": "pellatv-gr",
-      "ms": 1480
+      "ms": 1668
     },
     {
       "n": "Pervyy Respublikanskiy (576p)",
@@ -1820,7 +1840,7 @@
       "g": "Базовые",
       "a": false,
       "s": "pervyyrespublikanskiy-ru-sd",
-      "ms": 2142
+      "ms": 3498
     },
     {
       "n": "Prima (Russia) (1080p)",
@@ -1830,7 +1850,7 @@
       "g": "Базовые",
       "a": false,
       "s": "prima-ru-sd",
-      "ms": 1643
+      "ms": 2063
     },
     {
       "n": "Prima (Russia) (1080p)",
@@ -1840,7 +1860,7 @@
       "g": "Базовые",
       "a": false,
       "s": "prima-ru-sd",
-      "ms": 1656
+      "ms": 2145
     },
     {
       "n": "Prima Tv Napoli",
@@ -1850,7 +1870,7 @@
       "g": "Базовые",
       "a": false,
       "s": "prima-tv-napoli",
-      "ms": 714
+      "ms": 833
     },
     {
       "n": "PrimaFREE",
@@ -1860,7 +1880,7 @@
       "g": "Базовые",
       "a": false,
       "s": "primafree",
-      "ms": 682
+      "ms": 894
     },
     {
       "n": "Primocanale",
@@ -1870,7 +1890,7 @@
       "g": "Разное",
       "a": false,
       "s": "primocanale",
-      "ms": 692
+      "ms": 739
     },
     {
       "n": "Pro Business (720p)",
@@ -1880,7 +1900,7 @@
       "g": "Познавательные",
       "a": false,
       "s": "probusiness-ru-sd",
-      "ms": 1090
+      "ms": 1539
     },
     {
       "n": "Pro TV",
@@ -1890,7 +1910,7 @@
       "g": "Разное",
       "a": false,
       "s": "protv-ro",
-      "ms": 1381
+      "ms": 1386
     },
     {
       "n": "QazSport (480p)",
@@ -1900,7 +1920,7 @@
       "g": "Спорт",
       "a": false,
       "s": "qazsport-kz-sd",
-      "ms": 2076
+      "ms": 2533
     },
     {
       "n": "Radio 1 (Russia) (720p)",
@@ -1910,7 +1930,7 @@
       "g": "Музыка",
       "a": false,
       "s": "radio1-ru-sd",
-      "ms": 1637
+      "ms": 1773
     },
     {
       "n": "Radio 51 Tv",
@@ -1920,7 +1940,7 @@
       "g": "Музыка",
       "a": false,
       "s": "radio-51-tv",
-      "ms": 551
+      "ms": 696
     },
     {
       "n": "Radio Arancia TV",
@@ -1930,7 +1950,7 @@
       "g": "Музыка",
       "a": false,
       "s": "radio-arancia-tv",
-      "ms": 1339
+      "ms": 1587
     },
     {
       "n": "Radio Bianconera TV",
@@ -1940,7 +1960,7 @@
       "g": "Музыка",
       "a": false,
       "s": "radio-bianconera-tv",
-      "ms": 1245
+      "ms": 1493
     },
     {
       "n": "Radio Birikina Tv",
@@ -1950,7 +1970,7 @@
       "g": "Музыка",
       "a": false,
       "s": "radio-birikina-tv",
-      "ms": 529
+      "ms": 596
     },
     {
       "n": "Radio Bruno Tv",
@@ -1960,7 +1980,7 @@
       "g": "Музыка",
       "a": false,
       "s": "radio-bruno-tv",
-      "ms": 1811
+      "ms": 2684
     },
     {
       "n": "Radio Digiesse TV",
@@ -1970,7 +1990,7 @@
       "g": "Музыка",
       "a": false,
       "s": "radio-digiesse-tv",
-      "ms": 970
+      "ms": 1163
     },
     {
       "n": "Radio Ibiza",
@@ -1980,7 +2000,7 @@
       "g": "Музыка",
       "a": false,
       "s": "radio-ibiza",
-      "ms": 666
+      "ms": 808
     },
     {
       "n": "Radio Juke Box TV",
@@ -1990,7 +2010,7 @@
       "g": "Спорт",
       "a": false,
       "s": "radio-juke-box-tv",
-      "ms": 745
+      "ms": 869
     },
     {
       "n": "Radio Kiss Kiss Italia TV",
@@ -2000,7 +2020,7 @@
       "g": "Музыка",
       "a": false,
       "s": "radio-kiss-kiss-italia-tv",
-      "ms": 685
+      "ms": 784
     },
     {
       "n": "Radio Kiss Kiss Napoli TV",
@@ -2010,7 +2030,7 @@
       "g": "Музыка",
       "a": false,
       "s": "radio-kiss-kiss-napoli-tv",
-      "ms": 548
+      "ms": 661
     },
     {
       "n": "Radio Mir (720p)",
@@ -2020,7 +2040,7 @@
       "g": "Музыка",
       "a": false,
       "s": "radiomir-by-sd",
-      "ms": 1296
+      "ms": 1927
     },
     {
       "n": "Radio Monte Kronio Tv (R.M.K.)",
@@ -2030,7 +2050,7 @@
       "g": "Музыка",
       "a": false,
       "s": "radio-monte-kronio-tv-r-m-k",
-      "ms": 623
+      "ms": 745
     },
     {
       "n": "Radio Number One TV",
@@ -2040,7 +2060,7 @@
       "g": "Музыка",
       "a": false,
       "s": "radio-number-one-tv",
-      "ms": 678
+      "ms": 762
     },
     {
       "n": "Radio Padova TV",
@@ -2050,7 +2070,7 @@
       "g": "Музыка",
       "a": false,
       "s": "radio-padova-tv",
-      "ms": 745
+      "ms": 864
     },
     {
       "n": "Radio Punto Zero TV",
@@ -2060,7 +2080,7 @@
       "g": "Музыка",
       "a": false,
       "s": "radio-punto-zero-tv",
-      "ms": 581
+      "ms": 707
     },
     {
       "n": "Radio Ritmo 80 TV",
@@ -2070,7 +2090,7 @@
       "g": "Музыка",
       "a": false,
       "s": "radio-ritmo-80-tv",
-      "ms": 616
+      "ms": 711
     },
     {
       "n": "Radio Rossii (720p)",
@@ -2080,7 +2100,7 @@
       "g": "Музыка",
       "a": false,
       "s": "radiorossii-ru-hd",
-      "ms": 1071
+      "ms": 1450
     },
     {
       "n": "Radio Studio TV",
@@ -2090,7 +2110,7 @@
       "g": "Музыка",
       "a": false,
       "s": "radio-studio-tv",
-      "ms": 1540
+      "ms": 1673
     },
     {
       "n": "Radio Televisione Sarda",
@@ -2100,7 +2120,7 @@
       "g": "Музыка",
       "a": false,
       "s": "radio-televisione-sarda",
-      "ms": 1558
+      "ms": 1843
     },
     {
       "n": "Radio Tivù Azzurra",
@@ -2110,7 +2130,7 @@
       "g": "Музыка",
       "a": false,
       "s": "radio-tiv-azzurra",
-      "ms": 1010
+      "ms": 1204
     },
     {
       "n": "Radio ZETA",
@@ -2120,7 +2140,7 @@
       "g": "Музыка",
       "a": false,
       "s": "radiozetatv-it",
-      "ms": 1135
+      "ms": 1271
     },
     {
       "n": "Radio24-IlSole24OreTV",
@@ -2130,7 +2150,7 @@
       "g": "Музыка",
       "a": false,
       "s": "radio24tv-it",
-      "ms": 865
+      "ms": 716
     },
     {
       "n": "RadioFreccia",
@@ -2140,7 +2160,7 @@
       "g": "Музыка",
       "a": false,
       "s": "radiofrecciatv-it",
-      "ms": 879
+      "ms": 979
     },
     {
       "n": "Rai Italia Asia e Australia",
@@ -2150,7 +2170,7 @@
       "g": "Разное",
       "a": false,
       "s": "rai-italia-asia-e-australia",
-      "ms": 75
+      "ms": 491
     },
     {
       "n": "Rai Italia Europa e Africa",
@@ -2160,7 +2180,7 @@
       "g": "Разное",
       "a": false,
       "s": "rai-italia-europa-e-africa",
-      "ms": 39
+      "ms": 171
     },
     {
       "n": "Rai Italia Nord America",
@@ -2170,7 +2190,7 @@
       "g": "Разное",
       "a": false,
       "s": "raiitaliaamerica-it",
-      "ms": 836
+      "ms": 170
     },
     {
       "n": "Rai Italia Sud America",
@@ -2180,7 +2200,7 @@
       "g": "Разное",
       "a": false,
       "s": "rai-italia-sud-america",
-      "ms": 293
+      "ms": 182
     },
     {
       "n": "Rai World Premium",
@@ -2190,7 +2210,7 @@
       "g": "Разное",
       "a": false,
       "s": "rai-world-premium",
-      "ms": 346
+      "ms": 220
     },
     {
       "n": "Real Time",
@@ -2200,7 +2220,7 @@
       "g": "Разное",
       "a": false,
       "s": "real-time-it",
-      "ms": 401
+      "ms": 400
     },
     {
       "n": "Reggio Tv",
@@ -2210,7 +2230,7 @@
       "g": "Разное",
       "a": false,
       "s": "reggio-tv",
-      "ms": 298
+      "ms": 604
     },
     {
       "n": "Rete 55",
@@ -2220,7 +2240,7 @@
       "g": "Разное",
       "a": false,
       "s": "rete-55",
-      "ms": 1253
+      "ms": 1524
     },
     {
       "n": "Rete 8",
@@ -2230,7 +2250,7 @@
       "g": "Разное",
       "a": false,
       "s": "rete-8",
-      "ms": 664
+      "ms": 787
     },
     {
       "n": "Rete 8 Sport",
@@ -2240,7 +2260,7 @@
       "g": "Спорт",
       "a": false,
       "s": "rete-8-sport",
-      "ms": 726
+      "ms": 923
     },
     {
       "n": "Rete Biella Tv",
@@ -2250,7 +2270,7 @@
       "g": "Разное",
       "a": false,
       "s": "rete-biella-tv",
-      "ms": 1178
+      "ms": 1443
     },
     {
       "n": "Rete Sole",
@@ -2260,7 +2280,7 @@
       "g": "Разное",
       "a": false,
       "s": "rete-sole",
-      "ms": 716
+      "ms": 830
     },
     {
       "n": "Rete Tv Italia",
@@ -2270,7 +2290,7 @@
       "g": "Разное",
       "a": false,
       "s": "rete-tv-italia",
-      "ms": 689
+      "ms": 869
     },
     {
       "n": "RIK Sat",
@@ -2280,7 +2300,7 @@
       "g": "Разное",
       "a": false,
       "s": "riksattv-cy",
-      "ms": 1832
+      "ms": 2626
     },
     {
       "n": "RNE para todos",
@@ -2290,7 +2310,7 @@
       "g": "Разное",
       "a": false,
       "s": "rne-es",
-      "ms": 585
+      "ms": 545
     },
     {
       "n": "RT Documentary Russian (1080p)",
@@ -2300,7 +2320,7 @@
       "g": "Познавательные",
       "a": false,
       "s": "rtdocumentary-ru-russian",
-      "ms": 1435
+      "ms": 1868
     },
     {
       "n": "RTL 102.5",
@@ -2310,7 +2330,7 @@
       "g": "Разное",
       "a": false,
       "s": "rtl-102-5-hd-it",
-      "ms": 1125
+      "ms": 1393
     },
     {
       "n": "RTL 102.5 + Plus",
@@ -2320,7 +2340,7 @@
       "g": "Разное",
       "a": false,
       "s": "rtl1025plus-it",
-      "ms": 637
+      "ms": 823
     },
     {
       "n": "RTL Télé Lëtzebuerg",
@@ -2330,7 +2350,7 @@
       "g": "Разное",
       "a": false,
       "s": "rtlteleluxembourg-lu",
-      "ms": 994
+      "ms": 666
     },
     {
       "n": "RTN Napoli",
@@ -2340,7 +2360,7 @@
       "g": "Разное",
       "a": false,
       "s": "rtn-napoli",
-      "ms": 1215
+      "ms": 1265
     },
     {
       "n": "Rtp Tv",
@@ -2350,7 +2370,7 @@
       "g": "Разное",
       "a": false,
       "s": "rtp-tv",
-      "ms": 1502
+      "ms": 1517
     },
     {
       "n": "Rttr",
@@ -2360,7 +2380,7 @@
       "g": "Разное",
       "a": false,
       "s": "rttr",
-      "ms": 678
+      "ms": 768
     },
     {
       "n": "RTVi (576p)",
@@ -2370,7 +2390,7 @@
       "g": "Базовые",
       "a": false,
       "s": "rtvi-ru-sd",
-      "ms": 1188
+      "ms": 1583
     },
     {
       "n": "Russia-24 (1080p)",
@@ -2380,7 +2400,7 @@
       "g": "Базовые",
       "a": false,
       "s": "russia24-ru-sd",
-      "ms": 1091
+      "ms": 2155
     },
     {
       "n": "Russia-24 (1080p)",
@@ -2390,7 +2410,7 @@
       "g": "Базовые",
       "a": false,
       "s": "russia24-ru-sd",
-      "ms": 2762
+      "ms": 2454
     },
     {
       "n": "RÚV",
@@ -2400,7 +2420,7 @@
       "g": "Разное",
       "a": false,
       "s": "ruv-is",
-      "ms": 611
+      "ms": 1278
     },
     {
       "n": "RÚV 2",
@@ -2410,7 +2430,7 @@
       "g": "Разное",
       "a": false,
       "s": "ruv2-is",
-      "ms": 746
+      "ms": 1284
     },
     {
       "n": "Ryzhiy (576i)",
@@ -2420,7 +2440,7 @@
       "g": "Развлекательные",
       "a": false,
       "s": "ryzhiy-ru-sd",
-      "ms": 2257
+      "ms": 2652
     },
     {
       "n": "S1 (1080p)",
@@ -2430,7 +2450,7 @@
       "g": "Базовые",
       "a": false,
       "s": "s1-ru-sd",
-      "ms": 2069
+      "ms": 2032
     },
     {
       "n": "SABC News",
@@ -2440,7 +2460,7 @@
       "g": "Базовые",
       "a": false,
       "s": "sabcnews-gh",
-      "ms": 1281
+      "ms": 1439
     },
     {
       "n": "Salyam (576p)",
@@ -2450,7 +2470,7 @@
       "g": "Развлекательные",
       "a": false,
       "s": "salyam-ru-sd",
-      "ms": 1363
+      "ms": 2744
     },
     {
       "n": "Samara 24 (1080p)",
@@ -2460,7 +2480,7 @@
       "g": "Базовые",
       "a": false,
       "s": "samara24-ru-sd",
-      "ms": 1149
+      "ms": 1370
     },
     {
       "n": "Samara-GIS (1080p)",
@@ -2470,7 +2490,7 @@
       "g": "Базовые",
       "a": false,
       "s": "samaragis-ru-sd",
-      "ms": 2004
+      "ms": 2159
     },
     {
       "n": "Sankt-Peterburg HD (720p)",
@@ -2480,7 +2500,7 @@
       "g": "Базовые",
       "a": false,
       "s": "sanktpeterburg-ru-hd",
-      "ms": 1563
+      "ms": 1963
     },
     {
       "n": "Sankt-Peterburg HD (720p)",
@@ -2490,7 +2510,7 @@
       "g": "Базовые",
       "a": false,
       "s": "sanktpeterburg-ru-hd",
-      "ms": 823
+      "ms": 1309
     },
     {
       "n": "Savoir Média",
@@ -2500,7 +2520,7 @@
       "g": "Разное",
       "a": false,
       "s": "cftudt-ca",
-      "ms": 684
+      "ms": 401
     },
     {
       "n": "Set Tv Cilento",
@@ -2510,7 +2530,7 @@
       "g": "Разное",
       "a": false,
       "s": "set-tv-cilento",
-      "ms": 1178
+      "ms": 1354
     },
     {
       "n": "Sever",
@@ -2520,7 +2540,7 @@
       "g": "Базовые",
       "a": false,
       "s": "sever-ru-sd",
-      "ms": 1131
+      "ms": 1453
     },
     {
       "n": "Shopping Live (720p)",
@@ -2530,7 +2550,17 @@
       "g": "Развлекательные",
       "a": false,
       "s": "shoppinglive-ru-sd",
-      "ms": 1285
+      "ms": 1122
+    },
+    {
+      "n": "Silk Way Cinema (1080p)",
+      "u": "https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8",
+      "l": "https://www.cableman.ru/sites/default/files/Silk-way-CINEMA.png",
+      "c": "movies",
+      "g": "Кино",
+      "a": false,
+      "s": "silkwaycinema-kz-sd",
+      "ms": 1926
     },
     {
       "n": "Šlágr Muzika Ⓢ",
@@ -2540,7 +2570,7 @@
       "g": "Разное",
       "a": false,
       "s": "slagrmuzika-cz",
-      "ms": 823
+      "ms": 908
     },
     {
       "n": "Šlágr Originál Ⓢ",
@@ -2550,7 +2580,7 @@
       "g": "Разное",
       "a": false,
       "s": "slagroriginal-cz",
-      "ms": 805
+      "ms": 943
     },
     {
       "n": "Smotrim 100% Detskoe (1080p)",
@@ -2560,7 +2590,7 @@
       "g": "Детские",
       "a": false,
       "s": "smotrim100detskoe-ru-sd",
-      "ms": 630
+      "ms": 740
     },
     {
       "n": "Smotrim 100% Lyubov (1080p)",
@@ -2570,7 +2600,7 @@
       "g": "Развлекательные",
       "a": false,
       "s": "smotrim100lyubov-ru-sd",
-      "ms": 938
+      "ms": 2335
     },
     {
       "n": "Smotrim 100% Prazdnik (1080p)",
@@ -2580,7 +2610,7 @@
       "g": "Развлекательные",
       "a": false,
       "s": "smotrim100prazdnik-ru-sd",
-      "ms": 224
+      "ms": 371
     },
     {
       "n": "Smotrim 100% Serial (1080p)",
@@ -2590,7 +2620,7 @@
       "g": "Кино",
       "a": false,
       "s": "smotrim100serial-ru-sd",
-      "ms": 992
+      "ms": 1394
     },
     {
       "n": "Smotrim 100% Talk-show (1080p)",
@@ -2600,7 +2630,7 @@
       "g": "Развлекательные",
       "a": false,
       "s": "smotrim100talkshow-ru-sd",
-      "ms": 224
+      "ms": 394
     },
     {
       "n": "Smotrim Chestnyy Detektiv (1080p)",
@@ -2610,7 +2640,7 @@
       "g": "Кино",
       "a": false,
       "s": "smotrimchestnyydetektiv-ru-sd",
-      "ms": 2012
+      "ms": 2642
     },
     {
       "n": "Sophia Tv",
@@ -2620,17 +2650,7 @@
       "g": "Разное",
       "a": false,
       "s": "sophia-tv",
-      "ms": 674
-    },
-    {
-      "n": "Sportivnyy (1080p)",
-      "u": "https://live-3.otcnet.ru/sportivny/index.m3u8",
-      "l": "https://i.imgur.com/ujS6mMo.png",
-      "c": "sport",
-      "g": "Спорт",
-      "a": false,
-      "s": "sportivnyy-ru-sd",
-      "ms": 1346
+      "ms": 810
     },
     {
       "n": "Star Cinema",
@@ -2640,7 +2660,7 @@
       "g": "Кино",
       "a": false,
       "s": "starcinema-ru-sd",
-      "ms": 1389
+      "ms": 1578
     },
     {
       "n": "Star Family (1080p)",
@@ -2650,7 +2670,7 @@
       "g": "Кино",
       "a": false,
       "s": "starfamily-ru-sd",
-      "ms": 211
+      "ms": 241
     },
     {
       "n": "Stiletv",
@@ -2660,7 +2680,7 @@
       "g": "Разное",
       "a": false,
       "s": "stiletv",
-      "ms": 1828
+      "ms": 2125
     },
     {
       "n": "Strana FM (720p)",
@@ -2670,7 +2690,7 @@
       "g": "Музыка",
       "a": false,
       "s": "stranafm-ru-sd",
-      "ms": 924
+      "ms": 2792
     },
     {
       "n": "Studio 100",
@@ -2680,7 +2700,7 @@
       "g": "Разное",
       "a": false,
       "s": "studio-100",
-      "ms": 452
+      "ms": 568
     },
     {
       "n": "STV (Belarus) HD (720p)",
@@ -2690,7 +2710,7 @@
       "g": "Беларусь",
       "a": false,
       "s": "stv-by-hd",
-      "ms": 2531
+      "ms": 2749
     },
     {
       "n": "Super J Tv",
@@ -2700,7 +2720,7 @@
       "g": "Разное",
       "a": false,
       "s": "super-j-tv",
-      "ms": 163
+      "ms": 171
     },
     {
       "n": "Super!",
@@ -2710,7 +2730,7 @@
       "g": "Разное",
       "a": false,
       "s": "super-it",
-      "ms": 1059
+      "ms": 1229
     },
     {
       "n": "Surgut 24",
@@ -2720,7 +2740,7 @@
       "g": "Базовые",
       "a": false,
       "s": "surgut24-ru-sd",
-      "ms": 2061
+      "ms": 1885
     },
     {
       "n": "T13 en vivo",
@@ -2730,7 +2750,7 @@
       "g": "Разное",
       "a": false,
       "s": "t13-cl",
-      "ms": 758
+      "ms": 1095
     },
     {
       "n": "Tcf Tv",
@@ -2740,7 +2760,7 @@
       "g": "Разное",
       "a": false,
       "s": "tcf-tv",
-      "ms": 2318
+      "ms": 1859
     },
     {
       "n": "Tele Bari",
@@ -2750,7 +2770,7 @@
       "g": "Разное",
       "a": false,
       "s": "tele-bari",
-      "ms": 987
+      "ms": 1149
     },
     {
       "n": "Tele Belluno",
@@ -2760,7 +2780,7 @@
       "g": "Разное",
       "a": false,
       "s": "tele-belluno",
-      "ms": 699
+      "ms": 1023
     },
     {
       "n": "Tele Bruzzano",
@@ -2770,7 +2790,7 @@
       "g": "Разное",
       "a": false,
       "s": "tele-bruzzano",
-      "ms": 901
+      "ms": 1037
     },
     {
       "n": "Tele Foggia",
@@ -2780,7 +2800,7 @@
       "g": "Разное",
       "a": false,
       "s": "tele-foggia",
-      "ms": 687
+      "ms": 747
     },
     {
       "n": "Tele Friuli",
@@ -2790,7 +2810,7 @@
       "g": "Разное",
       "a": false,
       "s": "tele-friuli",
-      "ms": 972
+      "ms": 1220
     },
     {
       "n": "Tele Gela",
@@ -2800,7 +2820,7 @@
       "g": "Разное",
       "a": false,
       "s": "tele-gela",
-      "ms": 685
+      "ms": 805
     },
     {
       "n": "Tele Golfo RTG",
@@ -2810,7 +2830,7 @@
       "g": "Разное",
       "a": false,
       "s": "tele-golfo-rtg",
-      "ms": 830
+      "ms": 919
     },
     {
       "n": "Tele Laser",
@@ -2820,7 +2840,7 @@
       "g": "Разное",
       "a": false,
       "s": "tele-laser",
-      "ms": 925
+      "ms": 1052
     },
     {
       "n": "Tele Liguria Sud",
@@ -2830,7 +2850,7 @@
       "g": "Разное",
       "a": false,
       "s": "tele-liguria-sud",
-      "ms": 466
+      "ms": 539
     },
     {
       "n": "Tele Mantova",
@@ -2840,7 +2860,7 @@
       "g": "Разное",
       "a": false,
       "s": "tele-mantova",
-      "ms": 894
+      "ms": 821
     },
     {
       "n": "Tele Mia",
@@ -2850,7 +2870,7 @@
       "g": "Разное",
       "a": false,
       "s": "tele-mia",
-      "ms": 862
+      "ms": 925
     },
     {
       "n": "Tele Nord Genova",
@@ -2860,7 +2880,7 @@
       "g": "Разное",
       "a": false,
       "s": "tele-nord-genova",
-      "ms": 465
+      "ms": 541
     },
     {
       "n": "Tele One",
@@ -2870,7 +2890,7 @@
       "g": "Разное",
       "a": false,
       "s": "tele-one",
-      "ms": 624
+      "ms": 696
     },
     {
       "n": "Tele Pace Trento",
@@ -2880,7 +2900,7 @@
       "g": "Разное",
       "a": false,
       "s": "tele-pace-trento",
-      "ms": 900
+      "ms": 1159
     },
     {
       "n": "Tele Piadena",
@@ -2890,7 +2910,7 @@
       "g": "Разное",
       "a": false,
       "s": "tele-piadena",
-      "ms": 1739
+      "ms": 1969
     },
     {
       "n": "Tele Radio Pace 1",
@@ -2900,7 +2920,7 @@
       "g": "Музыка",
       "a": false,
       "s": "tele-radio-pace-1",
-      "ms": 448
+      "ms": 726
     },
     {
       "n": "Tele Radio Pace 2",
@@ -2910,7 +2930,7 @@
       "g": "Музыка",
       "a": false,
       "s": "tele-radio-pace-2",
-      "ms": 697
+      "ms": 781
     },
     {
       "n": "Tele Radio Pace 3",
@@ -2920,7 +2940,7 @@
       "g": "Музыка",
       "a": false,
       "s": "tele-radio-pace-3",
-      "ms": 414
+      "ms": 927
     },
     {
       "n": "Tele Radio Pace 4",
@@ -2930,7 +2950,7 @@
       "g": "Музыка",
       "a": false,
       "s": "tele-radio-pace-4",
-      "ms": 585
+      "ms": 467
     },
     {
       "n": "Tele Ritmo",
@@ -2940,7 +2960,7 @@
       "g": "Разное",
       "a": false,
       "s": "tele-ritmo",
-      "ms": 1203
+      "ms": 1460
     },
     {
       "n": "Télé Tchad Ⓢ",
@@ -2950,7 +2970,7 @@
       "g": "Разное",
       "a": false,
       "s": "teletchad-td",
-      "ms": 1782
+      "ms": 1871
     },
     {
       "n": "Tele Tricolore",
@@ -2960,7 +2980,7 @@
       "g": "Разное",
       "a": false,
       "s": "tele-tricolore",
-      "ms": 869
+      "ms": 928
     },
     {
       "n": "Telecity Lombardia",
@@ -2970,7 +2990,7 @@
       "g": "Разное",
       "a": false,
       "s": "telecity-lombardia",
-      "ms": 667
+      "ms": 764
     },
     {
       "n": "Telecity Piemonte",
@@ -2980,7 +3000,7 @@
       "g": "Разное",
       "a": false,
       "s": "telecity-piemonte",
-      "ms": 556
+      "ms": 705
     },
     {
       "n": "Telecity Valle D'Aosta",
@@ -2990,7 +3010,7 @@
       "g": "Разное",
       "a": false,
       "s": "telecity-valle-d-aosta",
-      "ms": 280
+      "ms": 316
     },
     {
       "n": "Telegenova",
@@ -3000,7 +3020,7 @@
       "g": "Разное",
       "a": false,
       "s": "telegenova",
-      "ms": 279
+      "ms": 316
     },
     {
       "n": "Telekanal Krasnodar (1080p)",
@@ -3010,7 +3030,7 @@
       "g": "Базовые",
       "a": false,
       "s": "telekanalkrasnodar-ru-hd",
-      "ms": 913
+      "ms": 2615
     },
     {
       "n": "TeleMajg",
@@ -3020,7 +3040,7 @@
       "g": "Разное",
       "a": false,
       "s": "telemajg",
-      "ms": 349
+      "ms": 403
     },
     {
       "n": "Telerama",
@@ -3030,7 +3050,7 @@
       "g": "Разное",
       "a": false,
       "s": "telerama",
-      "ms": 686
+      "ms": 802
     },
     {
       "n": "TeleRomaDue",
@@ -3040,7 +3060,7 @@
       "g": "Разное",
       "a": false,
       "s": "teleromadue",
-      "ms": 657
+      "ms": 739
     },
     {
       "n": "Teleromagna",
@@ -3050,7 +3070,7 @@
       "g": "Разное",
       "a": false,
       "s": "teleromagna",
-      "ms": 2163
+      "ms": 2487
     },
     {
       "n": "Teleromagna 24",
@@ -3060,7 +3080,7 @@
       "g": "Разное",
       "a": false,
       "s": "teleromagna-24",
-      "ms": 853
+      "ms": 923
     },
     {
       "n": "Televisión Canaria Ⓨ",
@@ -3070,7 +3090,7 @@
       "g": "Разное",
       "a": false,
       "s": "tvcanaria-es",
-      "ms": 237
+      "ms": 381
     },
     {
       "n": "Telplus (360p)",
@@ -3080,7 +3100,7 @@
       "g": "Базовые",
       "a": false,
       "s": "telplus-ru-sd",
-      "ms": 1161
+      "ms": 1341
     },
     {
       "n": "TGCOM 24",
@@ -3090,7 +3110,7 @@
       "g": "Разное",
       "a": false,
       "s": "tgcom-it",
-      "ms": 136
+      "ms": 219
     },
     {
       "n": "TGS Telegiornale di Sicilia",
@@ -3100,7 +3120,7 @@
       "g": "Разное",
       "a": false,
       "s": "tgs-telegiornale-di-sicilia",
-      "ms": 1716
+      "ms": 1768
     },
     {
       "n": "The Explorers (1080p)",
@@ -3110,7 +3130,7 @@
       "g": "Познавательные",
       "a": false,
       "s": "theexplorers-ru-sd",
-      "ms": 282
+      "ms": 660
     },
     {
       "n": "Tingvarp",
@@ -3120,7 +3140,7 @@
       "g": "Разное",
       "a": false,
       "s": "tingvarp-fo",
-      "ms": 1631
+      "ms": 2189
     },
     {
       "n": "Travel TV",
@@ -3130,7 +3150,7 @@
       "g": "Познавательные",
       "a": false,
       "s": "traveltv-it",
-      "ms": 901
+      "ms": 1143
     },
     {
       "n": "TRC Santeramo",
@@ -3140,7 +3160,7 @@
       "g": "Разное",
       "a": false,
       "s": "trc-santeramo",
-      "ms": 1435
+      "ms": 1618
     },
     {
       "n": "TRSP Tele Radio San Pietro",
@@ -3150,7 +3170,7 @@
       "g": "Музыка",
       "a": false,
       "s": "trsp-tele-radio-san-pietro",
-      "ms": 900
+      "ms": 1089
     },
     {
       "n": "TRT EBA Ortaokul",
@@ -3160,7 +3180,7 @@
       "g": "Разное",
       "a": false,
       "s": "trt-eba-ortaokul",
-      "ms": 874
+      "ms": 1657
     },
     {
       "n": "TRT Kurdî",
@@ -3170,7 +3190,7 @@
       "g": "Разное",
       "a": false,
       "s": "trtkurdi-tr",
-      "ms": 560
+      "ms": 1471
     },
     {
       "n": "TRT Türk",
@@ -3180,7 +3200,7 @@
       "g": "Разное",
       "a": false,
       "s": "trtturk-tr",
-      "ms": 943
+      "ms": 1852
     },
     {
       "n": "TSD Tv Arezzo(Tele San Domenico)",
@@ -3190,7 +3210,7 @@
       "g": "Разное",
       "a": false,
       "s": "tsd-tv-arezzo-tele-san-domenico",
-      "ms": 768
+      "ms": 793
     },
     {
       "n": "Turbo",
@@ -3200,7 +3220,7 @@
       "g": "Разное",
       "a": false,
       "s": "motor-trend-it",
-      "ms": 399
+      "ms": 721
     },
     {
       "n": "TV Centr (576p)",
@@ -3210,7 +3230,7 @@
       "g": "Базовые",
       "a": false,
       "s": "tvcentr-ru-sd",
-      "ms": 1422
+      "ms": 1388
     },
     {
       "n": "Tv Luna Napoli",
@@ -3220,7 +3240,7 @@
       "g": "Разное",
       "a": false,
       "s": "tv-luna-napoli",
-      "ms": 950
+      "ms": 1085
     },
     {
       "n": "Tv Prato",
@@ -3230,7 +3250,7 @@
       "g": "Разное",
       "a": false,
       "s": "tv-prato",
-      "ms": 698
+      "ms": 828
     },
     {
       "n": "Tv Qui Modena",
@@ -3240,7 +3260,7 @@
       "g": "Разное",
       "a": false,
       "s": "tv-qui-modena",
-      "ms": 634
+      "ms": 753
     },
     {
       "n": "TV Rain (1080p)",
@@ -3250,7 +3270,7 @@
       "g": "Базовые",
       "a": false,
       "s": "tvrain-nl-sd",
-      "ms": 477
+      "ms": 584
     },
     {
       "n": "TV7 Békéscsaba",
@@ -3260,7 +3280,7 @@
       "g": "Разное",
       "a": false,
       "s": "tv7-b-k-scsaba",
-      "ms": 1189
+      "ms": 1323
     },
     {
       "n": "TVL (TV Libera Pistoia)",
@@ -3270,7 +3290,7 @@
       "g": "Разное",
       "a": false,
       "s": "tvl-tv-libera-pistoia",
-      "ms": 546
+      "ms": 990
     },
     {
       "n": "TVR Timișoara Ⓖ",
@@ -3280,7 +3300,7 @@
       "g": "Базовые",
       "a": false,
       "s": "tvrtimisoara-ro",
-      "ms": 478
+      "ms": 379
     },
     {
       "n": "TVR Tîrgu-Mureș Ⓖ",
@@ -3290,7 +3310,7 @@
       "g": "Базовые",
       "a": false,
       "s": "tvrtargumures-ro",
-      "ms": 335
+      "ms": 406
     },
     {
       "n": "Tvrs Tv",
@@ -3300,7 +3320,7 @@
       "g": "Разное",
       "a": false,
       "s": "tvrs-tv",
-      "ms": 731
+      "ms": 408
     },
     {
       "n": "UCV Televisión",
@@ -3310,7 +3330,7 @@
       "g": "Познавательные",
       "a": false,
       "s": "ucvtv-cl",
-      "ms": 2283
+      "ms": 2336
     },
     {
       "n": "Ugra-TV (1080p)",
@@ -3320,7 +3340,7 @@
       "g": "Познавательные",
       "a": false,
       "s": "ugratv-ru-sd",
-      "ms": 1995
+      "ms": 1927
     },
     {
       "n": "Umbria Tv",
@@ -3330,7 +3350,7 @@
       "g": "Разное",
       "a": false,
       "s": "umbria-tv",
-      "ms": 1744
+      "ms": 1917
     },
     {
       "n": "Univer TV (1080p)",
@@ -3340,7 +3360,7 @@
       "g": "Познавательные",
       "a": false,
       "s": "univertv-ru-sd",
-      "ms": 1758
+      "ms": 1891
     },
     {
       "n": "Uno4 Tv",
@@ -3350,7 +3370,7 @@
       "g": "Разное",
       "a": false,
       "s": "uno4-tv",
-      "ms": 971
+      "ms": 1067
     },
     {
       "n": "Vesti FM (720p)",
@@ -3360,7 +3380,7 @@
       "g": "Музыка",
       "a": false,
       "s": "vestifm-ru-hd",
-      "ms": 1057
+      "ms": 1060
     },
     {
       "n": "Video Mediterraneo",
@@ -3370,7 +3390,7 @@
       "g": "Разное",
       "a": false,
       "s": "video-mediterraneo",
-      "ms": 1114
+      "ms": 1294
     },
     {
       "n": "Video Regione Sicilia",
@@ -3380,7 +3400,7 @@
       "g": "Разное",
       "a": false,
       "s": "video-regione-sicilia",
-      "ms": 1127
+      "ms": 1344
     },
     {
       "n": "Videonovara",
@@ -3390,7 +3410,7 @@
       "g": "Разное",
       "a": false,
       "s": "videonovara",
-      "ms": 1069
+      "ms": 1539
     },
     {
       "n": "Videotelecarnia",
@@ -3400,7 +3420,7 @@
       "g": "Разное",
       "a": false,
       "s": "videotelecarnia",
-      "ms": 1018
+      "ms": 1302
     },
     {
       "n": "Vitebsk (720p)",
@@ -3410,7 +3430,7 @@
       "g": "Беларусь",
       "a": false,
       "s": "vitebsk-by-sd",
-      "ms": 1606
+      "ms": 3072
     },
     {
       "n": "Vitrina TV (720p)",
@@ -3420,17 +3440,7 @@
       "g": "Развлекательные",
       "a": false,
       "s": "vitrinatv-ru-sd",
-      "ms": 2622
-    },
-    {
-      "n": "VIVA Russia (1080p)",
-      "u": "https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8",
-      "l": "https://i.imgur.com/OFhQQCD.png",
-      "c": "music",
-      "g": "Музыка",
-      "a": false,
-      "s": "vivarussia-ru-sd",
-      "ms": 324
+      "ms": 1883
     },
     {
       "n": "Vmeste-RF (1080p)",
@@ -3440,7 +3450,7 @@
       "g": "Базовые",
       "a": false,
       "s": "vmesterf-ru-sd",
-      "ms": 1179
+      "ms": 1385
     },
     {
       "n": "Volleyball (1080p)",
@@ -3450,7 +3460,7 @@
       "g": "Спорт",
       "a": false,
       "s": "volleyball-ru-sd",
-      "ms": 1619
+      "ms": 1924
     },
     {
       "n": "Vouli TV",
@@ -3460,7 +3470,7 @@
       "g": "Разное",
       "a": false,
       "s": "voulitv-gr",
-      "ms": 854
+      "ms": 1037
     },
     {
       "n": "WDR Ⓖ",
@@ -3470,7 +3480,7 @@
       "g": "Разное",
       "a": false,
       "s": "wdr-de",
-      "ms": 944
+      "ms": 1025
     },
     {
       "n": "ウェザーニュースLiVE",
@@ -3480,7 +3490,7 @@
       "g": "Разное",
       "a": false,
       "s": "rch-45",
-      "ms": 1473
+      "ms": 1257
     },
     {
       "n": "日テレNEWS",
@@ -3490,7 +3500,7 @@
       "g": "Базовые",
       "a": false,
       "s": "rch-47",
-      "ms": 874
+      "ms": 899
     }
   ]
 }
