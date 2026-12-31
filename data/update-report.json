@@ -1,55 +1,59 @@
 {
-  "updatedAt": "2026-12-30T13:01:54.326Z",
-  "checked": 349,
-  "quickAlive": 347,
-  "playingFast": 346,
+  "updatedAt": "2026-12-31T13:17:13.163Z",
+  "checked": 350,
+  "quickAlive": 342,
+  "playingFast": 342,
   "playingSlow": 0,
-  "broken": 1,
+  "broken": 0,
   "replaced": 0,
-  "added": 4,
-  "removed": 1,
-  "removedList": [
-    {
-      "name": "Pervyy Respublikanskiy (576p)",
-      "url": "https://streaming.televizor-24-tochka.ru/live/27.m3u8",
-      "why": "нет рабочего потока"
-    }
-  ],
+  "added": 6,
+  "removed": 0,
+  "removedList": [],
   "replacedList": [
     {
-      "name": "Pervyy Respublikanskiy (576p)",
-      "newUrl": "https://streaming.televizor-24-tochka.ru/live/27.m3u8",
+      "name": "Sportivnyy (1080p)",
+      "newUrl": "https://live-3.otcnet.ru/sportivny/index.m3u8",
       "replacedUrl": "добор для баланса категорий",
       "source": "Россия",
-      "ms": 3498
+      "ms": 1343
     },
     {
-      "name": "Silk Way Cinema (1080p)",
-      "newUrl": "https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8",
+      "name": "ANTENNA 70s Movies",
+      "newUrl": "https://live.antenna-tv.com/70s/index.m3u8",
       "replacedUrl": "добор для баланса категорий",
-      "source": "Казахстан",
-      "ms": 1926
+      "source": "Русскоязычные",
+      "ms": 5282
+    },
+    {
+      "name": "ANTENNA 80s Movies",
+      "newUrl": "https://live.antenna-tv.com/80s/index.m3u8",
+      "replacedUrl": "добор для баланса категорий",
+      "source": "Русскоязычные",
+      "ms": 4772
+    },
+    {
+      "name": "ANTENNA Action Comedy",
+      "newUrl": "https://live.antenna-tv.com/komedii-boeviki/index.m3u8",
+      "replacedUrl": "добор для баланса категорий",
+      "source": "Русскоязычные",
+      "ms": 5643
     },
     {
       "name": "ANTENNA Cartoons",
       "newUrl": "https://live.antenna-tv.com/multfilmy/index.m3u8",
       "replacedUrl": "добор для баланса категорий",
       "source": "Русскоязычные",
-      "ms": 4717
+      "ms": 2356
     },
     {
       "name": "ANTENNA Comedy",
       "newUrl": "https://live.antenna-tv.com/komedii/index.m3u8",
       "replacedUrl": "добор для баланса категорий",
       "source": "Русскоязычные",
-      "ms": 4432
+      "ms": 4165
     }
   ],
   "slowList": [],
-  "brokenList": [
-    {
-      "name": "Pervyy Respublikanskiy (576p)"
-    }
-  ],
-  "durationSec": 653
+  "brokenList": [],
+  "durationSec": 591
 }
