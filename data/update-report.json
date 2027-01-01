@@ -1,59 +1,24 @@
 {
-  "updatedAt": "2026-12-31T13:17:13.163Z",
-  "checked": 350,
-  "quickAlive": 342,
-  "playingFast": 342,
+  "updatedAt": "2027-01-01T13:51:31.789Z",
+  "checked": 348,
+  "quickAlive": 335,
+  "playingFast": 335,
   "playingSlow": 0,
   "broken": 0,
   "replaced": 0,
-  "added": 6,
+  "added": 1,
   "removed": 0,
   "removedList": [],
   "replacedList": [
     {
-      "name": "Sportivnyy (1080p)",
-      "newUrl": "https://live-3.otcnet.ru/sportivny/index.m3u8",
+      "name": "VIVA Russia (1080p)",
+      "newUrl": "https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8",
       "replacedUrl": "добор для баланса категорий",
       "source": "Россия",
-      "ms": 1343
-    },
-    {
-      "name": "ANTENNA 70s Movies",
-      "newUrl": "https://live.antenna-tv.com/70s/index.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Русскоязычные",
-      "ms": 5282
-    },
-    {
-      "name": "ANTENNA 80s Movies",
-      "newUrl": "https://live.antenna-tv.com/80s/index.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Русскоязычные",
-      "ms": 4772
-    },
-    {
-      "name": "ANTENNA Action Comedy",
-      "newUrl": "https://live.antenna-tv.com/komedii-boeviki/index.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Русскоязычные",
-      "ms": 5643
-    },
-    {
-      "name": "ANTENNA Cartoons",
-      "newUrl": "https://live.antenna-tv.com/multfilmy/index.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Русскоязычные",
-      "ms": 2356
-    },
-    {
-      "name": "ANTENNA Comedy",
-      "newUrl": "https://live.antenna-tv.com/komedii/index.m3u8",
-      "replacedUrl": "добор для баланса категорий",
-      "source": "Русскоязычные",
-      "ms": 4165
+      "ms": 282
     }
   ],
   "slowList": [],
   "brokenList": [],
-  "durationSec": 591
+  "durationSec": 690
 }
